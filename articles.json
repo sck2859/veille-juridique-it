@@ -2,6 +2,51 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
+    "titre": "Gestion des incidents majeurs et interruption de service Cloud : le cas Shadow",
+    "analyse": "La plateforme de cloud computing Shadow a subi un incident de sécurité majeur entraînant la suspension temporaire de ses services en ligne (Shadow PC et Shadow Drive) suite à des cyberattaques. Cette indisponibilité totale met en lumière l'exposition des fournisseurs SaaS face aux risques cyber et pose la question de l'exécution des obligations de disponibilité et de continuité de service souscrites auprès des clients professionnels.",
+    "impact": "Ce type d'incident rappelle la nécessité de négocier des engagements de niveau de service (SLA) stricts assortis de pénalités de retard ou d'indemnisation en cas d'indisponibilité prolongée. Il convient de veiller à l'intégration de clauses de réversibilité, de plans de reprise d'activité (PRA) robustes et d'une obligation stricte de notification sans délai des violations de sécurité dans les contrats Cloud et SaaS.",
+    "date": "2026-12-01"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
+    "titre": "Gestion des risques contractuels liés aux vulnérabilités de Tenable Enclave Security",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités dans Tenable Enclave Security, permettant l'exécution de code à distance, l'élévation de privilèges et des dénis de service. Ces failles compromettent la sécurité des infrastructures, engageant la responsabilité des fournisseurs dans le cadre des obligations légales et réglementaires de cybersécurité, notamment la directive NIS2 relative à la sécurité des réseaux et des systèmes d'information. Les gestionnaires de contrats doivent impérativement évaluer l'exposition de leur groupe à ces failles critiques.",
+    "impact": "Vérifiez immédiatement vos contrats SaaS et Cloud pour exiger des engagements stricts de réactivité en cas de faille et des pénalités en cas de non-respect des délais de patch (SLA de sécurité). Assurez-vous que la clause de responsabilité couvre les préjudices liés aux interruptions de service et aux atteintes à la sécurité des données induites par des logiciels tiers vulnérables.",
+    "date": "2026-11-25"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
+    "titre": "Gestion des risques liés aux vulnérabilités des logiciels Mozilla",
+    "analyse": "La découverte de multiples vulnérabilités dans les produits Mozilla, incluant l'exécution de code arbitraire et l'atteinte à la confidentialité, expose l'entreprise à des risques majeurs de compromission de son infrastructure. Ces failles de cybersécurité interpellent directement la responsabilité des éditeurs et prestataires quant à la fourniture de composants logiciels sûrs, conformément aux obligations implicites de sécurité inhérentes aux contrats IT. L'exploitation de ces failles pourrait également caractériser une violation des exigences de sécurité et de notification imposées par le RGPD en cas d'atteinte aux données personnelles.",
+    "impact": "Le gestionnaire de contrats IT doit veiller à renforcer les clauses de niveaux de service (SLA) relatives aux délais de correction (patch management) et exiger des fournisseurs des engagements stricts de réactivité face aux vulnérabilités critiques. Il est recommandé d'auditer l'utilisation des produits Mozilla au sein du groupe et d'intégrer des pénalités en cas de retard dans la remédiation des failles de sécurité signalées par le CERT-FR.",
+    "date": "2026-11-25"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
+    "titre": "Alerte CERT-FR : Vulnérabilité critique et risque de déni de service dans le framework Laravel",
+    "analyse": "Le CERT-FR a émis une alerte concernant une faille de sécurité majeure au sein du framework Laravel, exposant les applications concernées à un risque de déni de service (DoS) à distance. Cette situation engage directement la responsabilité des éditeurs et intégrateurs de solutions logicielles dans le cadre de leurs obligations de maintenance corrective et préventive. Elle met en lumière l'impératif de conformité aux exigences de cybersécurité applicables aux infrastructures critiques des groupes industriels cotés.",
+    "impact": "En tant que gestionnaire de contrats IT, vérifiez immédiatement les SLAs de correction des failles de sécurité dans vos contrats de TMA (Tierce Maintenance Applicative) et vos licences SaaS. Exigez l'intégration d'obligations renforcées de notification sans délai des vulnérabilités (alignées sur les standards NIS2) et l'application diligente des correctifs par les fournisseurs utilisant cette technologie.",
+    "date": "2026-11-25"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "RSS - Actualités CNIL",
+    "link": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
+    "titre": "Nouvelle charte de la CNIL : décryptage des procédures de contrôle",
+    "analyse": "La CNIL a publié une charte officielle visant à encadrer et expliciter les procédures de contrôle menées auprès des organismes traitant des données personnelles, conformément aux pouvoirs qui lui sont conférés par le RGPD (Règlement UE 2016/679). Ce document détaille les différentes modalités d'investigation (sur place, sur pièces, sur audition ou en ligne) afin de renforcer la transparence de ses actions. Il rappelle également les droits et devoirs des organismes soumis à ces contrôles tout au long de la procédure.",
+    "impact": "En tant que gestionnaire de contrats IT, il convient d'intégrer dans les contrats SaaS et Cloud des clauses d'assistance et de coopération claires en cas d'audit ou de contrôle par une autorité de protection des données. Veillez à négocier des délais de prévenance, des obligations d'information réciproque et une répartition précise des responsabilités (Rôle de responsable de traitement vs sous-traitant au sens de l'article 28 du RGPD). Anticipez contractuellement l'accès aux environnements techniques du fournisseur pour répondre aux exigences de traçabilité de la CNIL.",
+    "date": "2026-11-23"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/265780/google-precise-les-contours-de-son-datacenter-a-10-milliards-de-dollars-dans-lindre/",
     "titre": "Datacenter Google Indre : Implications pour les stratégies Cloud et la souveraineté des données",
     "analyse": "L'ouverture d'une phase de concertation par Google et RTE pour un datacenter majeur dans l'Indre souligne le processus réglementaire pour les grandes infrastructures. Ce projet, mobilisant 1,2 GW de puissance et 200 hectares, met en lumière les enjeux d'urbanisme, d'approvisionnement énergétique et d'impact environnemental. La mention de 'zones d'ombre' indique que des aspects du projet sont encore en cours de définition ou de négociation avec les autorités. Bien que l'article n'identifie pas de texte juridique spécifique, ces phases de concertation publique sont régies par le droit de l'environnement et de l'urbanisme.",
