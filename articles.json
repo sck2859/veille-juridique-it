@@ -9,6 +9,33 @@
     "date": "2026-12-01"
   },
   {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "RSS - Actualités CNIL",
+    "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+    "titre": "Guide CNIL et HAS sur l'IA en santé : impacts contractuels et conformité",
+    "analyse": "La CNIL et la Haute Autorité de santé ont publié un guide conjoint relatif au bon usage de l'intelligence artificielle en contexte de soins. Ce document précise les obligations de conformité applicables aux systèmes d'IA, notamment au regard du RGPD et du Règlement (UE) 2024/1689 sur l'intelligence artificielle (AI Act), qui qualifie souvent ces technologies à haut risque dans le secteur médical. Il rappelle la nécessité d'encadrer rigoureusement la traçabilité, la qualité des données de santé et la transparence des algorithmes.",
+    "impact": "Dans le cadre de l'acquisition de solutions SaaS ou Cloud intégrant des fonctionnalités d'IA pour le secteur médical, il convient d'exiger des fournisseurs des garanties contractuelles renforcées sur la conformité à l'AI Act et au RGPD. Veillez à insérer des clauses spécifiques relatives à la réversibilité des données de santé, aux audits de conformité des algorithmes et à la répartition des responsabilités en cas de non-conformité réglementaire.",
+    "date": "2026-11-27"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+    "titre": "Alerte Cybersécurité : Exploitation active de la vulnérabilité CVE-2026-136716 sous Drupal",
+    "analyse": "Le CERT-FR a émis une alerte concernant une vulnérabilité critique référencée CVE-2026-136716 affectant le système Drupal, permettant un contournement de la politique de sécurité. Cette faille fait l'objet d'exploitations actives documentées, nécessitant une remédiation immédiate par les équipes en charge des infrastructures web. Dans le contexte industriel et réglementaire actuel, notamment sous l'égide de la directive NIS2 relative à la sécurité des réseaux et des systèmes d'information, la gestion proactive des correctifs de vulnérabilités logicielles constitue une obligation de diligence essentielle pour les opérateurs.",
+    "impact": "En tant que gestionnaire de contrats IT, vous devez vérifier immédiatement auprès de vos prestataires d'hébergement, de TMA (tierce maintenance applicative) et d'intégration si des environnements du groupe utilisent Drupal. Il convient de s'assurer de l'application rapide des correctifs de sécurité par les fournisseurs conformément aux SLAs de correction des failles critiques. Enfin, anticipez dans vos futurs contrats SaaS et infogérance des obligations renforcées de notification d'incidents et de réactivité face aux vulnérabilités zero-day ou activement exploitées.",
+    "date": "2026-11-26"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
+    "titre": "Gestion des vulnérabilités critiques GitLab : enjeux de sécurité et contrats IT",
+    "analyse": "L'identification de vulnérabilités critiques dans la plateforme GitLab expose l'infrastructure informatique à des risques majeurs d'exécution de code à distance, de déni de service et de compromission des données. Ces failles impactent directement la sécurité des environnements de développement et de CI/CD gérés par les prestataires. En droit de la commande informatique et des contrats SaaS, ce type d'incident interroge la responsabilité du fournisseur au titre de ses obligations de sécurité et de résultat.",
+    "impact": "Le gestionnaire de contrats IT doit vérifier l'intégration de clauses SLA strictes imposant des délais de notification et de correction (patch management) en cas de faille critique. Il convient également de s'assurer que les contrats de TMA ou de cloud incluent des pénalités proportionnées et une obligation d'audit régulier de la chaîne logicielle (software supply chain).",
+    "date": "2026-11-26"
+  },
+  {
     "categorie": "Cybersécurité",
     "source": "CERT-FR",
     "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
@@ -33,6 +60,15 @@
     "titre": "Alerte CERT-FR : Vulnérabilité critique et risque de déni de service dans le framework Laravel",
     "analyse": "Le CERT-FR a émis une alerte concernant une faille de sécurité majeure au sein du framework Laravel, exposant les applications concernées à un risque de déni de service (DoS) à distance. Cette situation engage directement la responsabilité des éditeurs et intégrateurs de solutions logicielles dans le cadre de leurs obligations de maintenance corrective et préventive. Elle met en lumière l'impératif de conformité aux exigences de cybersécurité applicables aux infrastructures critiques des groupes industriels cotés.",
     "impact": "En tant que gestionnaire de contrats IT, vérifiez immédiatement les SLAs de correction des failles de sécurité dans vos contrats de TMA (Tierce Maintenance Applicative) et vos licences SaaS. Exigez l'intégration d'obligations renforcées de notification sans délai des vulnérabilités (alignées sur les standards NIS2) et l'application diligente des correctifs par les fournisseurs utilisant cette technologie.",
+    "date": "2026-11-25"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
+    "titre": "Vulnérabilités critiques dans Symfony : enjeux de sécurité logicielle",
+    "analyse": "Des vulnérabilités majeures ont été identifiées dans le framework Symfony, exposant les systèmes à des risques de déni de service à distance, de fuite de données et de contournement des politiques de sécurité. Ces failles impactent directement la robustesse des applications hébergées. Les prestataires utilisant cette technologie doivent garantir la conformité de leurs solutions aux exigences de sécurité applicables.",
+    "impact": "Dans vos contrats SaaS, TMA et de développement, vérifiez les engagements de niveau de service (SLA) relatifs aux délais de patch des composants open-source. Exigez une obligation stricte de remédiation rapide des failles critiques (SLA de correction) et l'auditabilité de la supply chain logicielle pour limiter le risque de rupture de service.",
     "date": "2026-11-25"
   },
   {
