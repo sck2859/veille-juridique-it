@@ -2,11 +2,56 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
+    "titre": "Incidents de sécurité chez Kubii et DoorDash : rappels sur la gestion des violations de données",
+    "analyse": "Les récentes failles de sécurité subies par Kubii et DoorDash illustrent l'exposition continue des entreprises aux exfiltrations de données exploitées à des fins de hameçonnage. En droit européen, ces incidents rappellent l'obligation stricte pour les responsables de traitement de notifier les violations de données personnelles à l'autorité de contrôle et aux personnes concernées, conformément aux articles 33 et 34 du RGPD.",
+    "impact": "Dans vos contrats SaaS et Cloud, veillez à renforcer les clauses relatives à la notification des failles de sécurité, en imposant des délais stricts (ex: 24 à 48 heures) inférieurs aux seuils légaux. Assurez-vous également que les contrats prévoient des obligations claires de coopération, d'assistance technique et d'indemnisation en cas de compromission de données industrielles ou personnelles.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "RSS - Actualités CNIL",
+    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+    "titre": "Actualités CNIL et RGPD : Enjeux de conformité et rôle du DPO",
+    "analyse": "La journée organisée par la CNIL à Poitiers, présidée par Marie-Laure Denis, a rassemblé plus de 200 professionnels pour faire le point sur l'application du Règlement Général sur la Protection des Données (RGPD - UE 2016/679). Les discussions ont souligné les intersections croissantes entre la protection des données personnelles, la cybersécurité et l'intégration d'outils d'intelligence artificielle. L'événement met également en lumière l'évolution des exigences réglementaires pesant sur les fonctions de Data Protection Officer (DPO).",
+    "impact": "Dans le cadre de la négociation de contrats SaaS, Cloud ou de TMA, veillez à auditer précisément les rôles et responsabilités entre sous-traitants et responsables de traitement, conformément à l'article 28 du RGPD. Soyez vigilants sur l'intégration des exigences de sécurité et de traçabilité, notamment lors du déploiement de fonctionnalités fondées sur l'intelligence artificielle. Enfin, documentez rigoureusement les interactions avec les DPO fournisseurs pour anticiper les contrôles de l'autorité de régulation.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
     "titre": "Gestion des incidents majeurs et interruption de service Cloud : le cas Shadow",
     "analyse": "La plateforme de cloud computing Shadow a subi un incident de sécurité majeur entraînant la suspension temporaire de ses services en ligne (Shadow PC et Shadow Drive) suite à des cyberattaques. Cette indisponibilité totale met en lumière l'exposition des fournisseurs SaaS face aux risques cyber et pose la question de l'exécution des obligations de disponibilité et de continuité de service souscrites auprès des clients professionnels.",
     "impact": "Ce type d'incident rappelle la nécessité de négocier des engagements de niveau de service (SLA) stricts assortis de pénalités de retard ou d'indemnisation en cas d'indisponibilité prolongée. Il convient de veiller à l'intégration de clauses de réversibilité, de plans de reprise d'activité (PRA) robustes et d'une obligation stricte de notification sans délai des violations de sécurité dans les contrats Cloud et SaaS.",
     "date": "2026-12-01"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+    "titre": "Alerte CERT-FR : Vulnérabilité critique et contournement de sécurité dans VMware Tanzu RabbitMQ",
+    "analyse": "La publication d'une alerte de sécurité par le CERT-FR concernant VMware Tanzu RabbitMQ met en lumière un risque de contournement des politiques de sécurité. Cette défaillance technique impacte directement la conformité des infrastructures cloud et SaaS hébergeant des composants de messagerie vulnérables, au regard des obligations de sécurité incombant aux prestataires. Les gestionnaires de contrats doivent analyser les exigences de diligence raisonnable et les standards de cybersécurité applicables dans les environnements sous-traités.",
+    "impact": "Vérifiez immédiatement vos contrats SaaS et Cloud pour identifier l'utilisation de VMware Tanzu RabbitMQ et exigez l'application des correctifs de sécurité dans les délais stricts fixés par les SLA. Assurez-vous que les clauses de réversibilité, de notification des incidents de sécurité et de mise en conformité continue permettent de contraindre le fournisseur à remédier rapidement à ce type de faille.",
+    "date": "2026-11-30"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+    "titre": "Alerte CERT-FR : Vulnérabilité critique dans Kaspersky Container Security",
+    "analyse": "Le CERT-FR a émis une alerte concernant une vulnérabilité critique affectant la solution Kaspersky Container Security, susceptible d'entraîner une atteinte directe à l'intégrité des données hébergées. Dans le cadre de la directive NIS2 et des obligations générales de sécurité applicables aux prestataires informatiques, ce type de faille expose l'entreprise à des risques majeurs de compromission de sa chaîne d'approvisionnement logicielle. Les gestionnaires de contrats doivent évaluer l'exposition de leur infrastructure à cette solution et vérifier la réactivité du fournisseur dans le cadre des SLA de support et de patching.",
+    "impact": "Il est impératif de vérifier l'application stricte des clauses de réversibilité, de notification d'incidents de sécurité et de mise en conformité aux standards de cybersécurité exigés dans vos contrats SaaS et Cloud. Assurez-vous que les contrats incluent des pénalités en cas de retard dans la fourniture des correctifs correctifs de sécurité (patches) et une obligation de certification des composants tiers.",
+    "date": "2026-11-30"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+    "titre": "Gestion des risques cyber : vulnérabilité critique sur les équipements HPE Aruba",
+    "analyse": "Une faille de sécurité critique a été identifiée dans les produits HPE Aruba Networking, exposant les infrastructures à des risques d'exécution de code arbitraire et de déni de service à distance. Cette alerte émanant du CERT-FR intervient dans le contexte du renforcement des obligations de cybersécurité, notamment sous l'égide de la directive NIS2 relative à la sécurité des réseaux et des systèmes d'information. Elle met en lumière l'impératif pour les organisations de maintenir une maîtrise rigoureuse de la sécurité de leurs composants matériels et logiciels.",
+    "impact": "Pour les gestionnaires de contrats IT, il convient de vérifier immédiatement les accords de maintenance (SLA/OLA) et les engagements de correction de failles (patch management) souscrits auprès des fournisseurs et intégrateurs. Il est recommandé de renforcer les clauses de réactivité en cas d'incidents de sécurité critiques et de s'assurer de l'applicabilité des pénalités en cas de retard de remédiation. Anticipez le risque contractuel en exigeant des audits de vulnérabilité réguliers et une obligation d'information immédiate en cas de faille zero-day.",
+    "date": "2026-11-30"
   },
   {
     "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
