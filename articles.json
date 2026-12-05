@@ -20,10 +20,37 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/",
+    "titre": "Cyberattaque au CHU de Bordeaux : réévaluation du volume de données compromises",
+    "analyse": "Suite à une cyberattaque survenue le 23 novembre, le CHU de Bordeaux a officialisé le 4 décembre une réévaluation à la hausse du volume de données de santé impactées, avec l'appui de son prestataire de réponse aux incidents. Cet événement met en lumière l'application stricte des obligations de notification et de transparence en cas de violation de données personnelles au sens du RGPD. Il rappelle l'exposition critique des entités publiques et de leurs sous-traitants face aux risques cyber.",
+    "impact": "Pour le gestionnaire de contrats IT, cet incident impose de renforcer les SLA relatifs aux délais de notification des failles de sécurité par les fournisseurs Cloud et SaaS. Il est crucial d'auditer les clauses de responsabilité, les plafonds d'indemnisation et les obligations de coopération en cas d'investigation post-incident menée par un tiers (PRIS). Enfin, la vigilance doit porter sur l'exactitude de la cartographie des données traitées par les sous-traitants pour évaluer l'exposition réelle du groupe.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
+    "titre": "RGPD et IA : Free invoque l'intérêt légitime pour l'entraînement de ses modèles",
+    "analyse": "Free a mis à jour sa politique de confidentialité afin de permettre l'utilisation des données personnelles de ses abonnés pour l'entraînement de ses intelligences artificielles, en se fondant sur l'intérêt légitime au sens de l'article 6.1.f du RGPD. La pratique implique également un partage potentiel de ces données avec des partenaires et prestataires tiers. Cette approche soulève des questions quant au respect des droits des personnes concernées, notamment le droit d'opposition prévu à l'article 21 du RGPD.",
+    "impact": "Dans le cadre de nos contrats SaaS et Cloud intégrant des fonctionnalités d'IA, veillez à auditer les bases légales retenues par les fournisseurs pour l'entraînement des modèles sur nos données. Il est impératif d'encadrer contractuellement l'interdiction pour les prestataires d'utiliser les données de l'entreprise pour leurs propres traitements ou l'entraînement de leurs IA génériques, sauf accord explicite et anonymisation stricte.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
     "titre": "Gestion des incidents majeurs et interruption de service Cloud : le cas Shadow",
     "analyse": "La plateforme de cloud computing Shadow a subi un incident de sécurité majeur entraînant la suspension temporaire de ses services en ligne (Shadow PC et Shadow Drive) suite à des cyberattaques. Cette indisponibilité totale met en lumière l'exposition des fournisseurs SaaS face aux risques cyber et pose la question de l'exécution des obligations de disponibilité et de continuité de service souscrites auprès des clients professionnels.",
     "impact": "Ce type d'incident rappelle la nécessité de négocier des engagements de niveau de service (SLA) stricts assortis de pénalités de retard ou d'indemnisation en cas d'indisponibilité prolongée. Il convient de veiller à l'intégration de clauses de réversibilité, de plans de reprise d'activité (PRA) robustes et d'une obligation stricte de notification sans délai des violations de sécurité dans les contrats Cloud et SaaS.",
+    "date": "2026-12-01"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+    "titre": "Gestion des risques cyber : vulnérabilités critiques dans les logiciels Foxit",
+    "analyse": "Le CERT-FR a émis une alerte concernant de multiples vulnérabilités dans les produits Foxit, permettant l'exécution de code arbitraire ainsi que des atteintes à la confidentialité et à l'intégrité des données. Ces failles exposent les systèmes d'information à des risques majeurs de compromission, nécessitant une application rapide des correctifs de sécurité par les éditeurs et les prestataires. Cette situation s'inscrit dans le cadre des obligations générales de sécurité des réseaux et des systèmes d'information, renforcées par la directive NIS 2 en matière de gestion des incidents et de sécurisation de la chaîne d'approvisionnement numérique.",
+    "impact": "En tant que gestionnaire de contrats IT, vérifiez immédiatement si les solutions logicielles Foxit sont intégrées dans le périmètre de vos infogérances ou postes de travail. Dans les futures négociations, veillez à renforcer les SLAs de correction des failles de sécurité et à imposer une obligation stricte de notification sans délai des vulnérabilités critiques par vos fournisseurs, conformément aux standards de la cybersécurité industrielle.",
     "date": "2026-12-01"
   },
   {
@@ -51,6 +78,24 @@
     "titre": "Gestion des risques cyber : vulnérabilité critique sur les équipements HPE Aruba",
     "analyse": "Une faille de sécurité critique a été identifiée dans les produits HPE Aruba Networking, exposant les infrastructures à des risques d'exécution de code arbitraire et de déni de service à distance. Cette alerte émanant du CERT-FR intervient dans le contexte du renforcement des obligations de cybersécurité, notamment sous l'égide de la directive NIS2 relative à la sécurité des réseaux et des systèmes d'information. Elle met en lumière l'impératif pour les organisations de maintenir une maîtrise rigoureuse de la sécurité de leurs composants matériels et logiciels.",
     "impact": "Pour les gestionnaires de contrats IT, il convient de vérifier immédiatement les accords de maintenance (SLA/OLA) et les engagements de correction de failles (patch management) souscrits auprès des fournisseurs et intégrateurs. Il est recommandé de renforcer les clauses de réactivité en cas d'incidents de sécurité critiques et de s'assurer de l'applicabilité des pénalités en cas de retard de remédiation. Anticipez le risque contractuel en exigeant des audits de vulnérabilité réguliers et une obligation d'information immédiate en cas de faille zero-day.",
+    "date": "2026-11-30"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+    "titre": "Vulnérabilités critiques Cisco : impacts sur la chaîne d'approvisionnement IT et gestion des risques",
+    "analyse": "La découverte de multiples failles permettant l'exécution de code à distance dans les équipements Cisco expose le groupe à des risques opérationnels majeurs. Dans le cadre de la directive NIS2 et des obligations de cybersécurité applicables aux infrastructures critiques industrielles, ces vulnérabilités nécessitent une traçabilité accrue des correctifs. L'absence de remédiation rapide par les prestataires expose l'entreprise à des manquements contractuels en matière de niveau de service et de sécurité.",
+    "impact": "Vérifiez immédiatement vos contrats de maintenance, d'infogérance et de TMA (Tierce Maintenance Applicative) pour exiger des délais d'intervention stricts (SLA de patch management) en cas de faille critique. Intégrez des clauses de réversibilité et de responsabilité renforcée en cas d'exploitation de vulnérabilités connues non corrigées par vos fournisseurs.",
+    "date": "2026-11-30"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+    "titre": "Vulnérabilités critiques dans Apache Struts : gestion des risques cyber",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités critiques dans Apache Struts, permettant notamment l'exécution de code à distance, des atteintes à la confidentialité et des injections XSS. Ces failles exposent les infrastructures informatiques à des compromissions majeures, engageant la responsabilité des fournisseurs de solutions logicielles intégrant ce composant. La directive (UE) 2022/2555 (NIS2) et les exigences de cybersécurité imposent aux opérateurs d'assurer la résilience et la sécurité de leur supply chain logicielle.",
+    "impact": "Vérifiez vos contrats de maintenance (TMA) et d'édition de logiciels pour exiger des SLAs stricts de correction des vulnérabilités critiques (patch management). Assurez-vous que les clauses de garantie couvrent les préjudices liés à une compromission par faille non corrigée et formalisez l'obligation pour le fournisseur d'auditer ses composants open source.",
     "date": "2026-11-30"
   },
   {
