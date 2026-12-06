@@ -99,12 +99,30 @@
     "date": "2026-11-30"
   },
   {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+    "titre": "Gestion des risques contractuels liés aux vulnérabilités de GLPI",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités au sein de l'outil GLPI, permettant notamment une élévation de privilèges et des injections de code (XSS). Ces failles exposent le système d'information du groupe à des compromissions majeures, engageant la responsabilité de l'entreprise au regard des obligations de sécurité inhérentes à la directive NIS2 et aux exigences de cybersécurité. Les prestataires maintenant ou intégrant cet outil doivent garantir un niveau de sécurisation renforcé et une réactivité accrue en cas de correctifs.",
+    "impact": "Dans le cadre de nos contrats SaaS, TMA et infogérance, il convient d'exiger des SLAs stricts de correction des failles de sécurité critiques et de vérifier l'application des correctifs par les fournisseurs. Il est recommandé de renforcer les clauses de réversibilité, de notification des incidents de sécurité sans délai, et de mise en conformité continue face aux vulnérabilités connues.",
+    "date": "2026-11-30"
+  },
+  {
     "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
     "source": "RSS - Actualités CNIL",
     "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
     "titre": "Guide CNIL et HAS sur l'IA en santé : impacts contractuels et conformité",
     "analyse": "La CNIL et la Haute Autorité de santé ont publié un guide conjoint relatif au bon usage de l'intelligence artificielle en contexte de soins. Ce document précise les obligations de conformité applicables aux systèmes d'IA, notamment au regard du RGPD et du Règlement (UE) 2024/1689 sur l'intelligence artificielle (AI Act), qui qualifie souvent ces technologies à haut risque dans le secteur médical. Il rappelle la nécessité d'encadrer rigoureusement la traçabilité, la qualité des données de santé et la transparence des algorithmes.",
     "impact": "Dans le cadre de l'acquisition de solutions SaaS ou Cloud intégrant des fonctionnalités d'IA pour le secteur médical, il convient d'exiger des fournisseurs des garanties contractuelles renforcées sur la conformité à l'AI Act et au RGPD. Veillez à insérer des clauses spécifiques relatives à la réversibilité des données de santé, aux audits de conformité des algorithmes et à la répartition des responsabilités en cas de non-conformité réglementaire.",
+    "date": "2026-11-27"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
+    "titre": "Gestion des vulnérabilités critiques IBM : implications contractuelles et cybersécurité",
+    "analyse": "La découverte de multiples vulnérabilités dans les produits IBM, permettant l'exécution de code à distance, un déni de service et des atteintes à la confidentialité, expose le groupe à des risques opérationnels majeurs. En tant qu'éditeur de logiciels et fournisseur Cloud, IBM est soumis aux obligations de sécurité découlant des contrats SaaS et de maintenance. Les gestionnaires doivent vérifier la conformité de ces services aux exigences de notification d'incidents de sécurité.",
+    "impact": "Exigez l'intégration de clauses de SLA renforcées sur les délais de correction (patch management) et l'application stricte des obligations de notification en cas de faille critique. Anticipez le risque de responsabilité pour inexécution en cas d'interruption de service liée à ces vulnérabilités et auditez les environnements TMA utilisant ces technologies.",
     "date": "2026-11-27"
   },
   {
@@ -1690,6 +1708,15 @@
     "analyse": "La Cour d'appel de Paris, par un arrêt du 4 décembre 2025, a qualifié de dénigrement fautif la dénonciation publique d’actes de contrefaçon par un éditeur licencié à l'encontre de son producteur. Cette démarche a été jugée constitutive d'un trouble manifestement illicite. La décision met en lumière le risque juridique lié à la communication publique de litiges avec un partenaire, même en présence d'allégations sérieuses de contrefaçon. Elle souligne la nécessité de privilégier des voies de résolution moins dommageables pour la réputation d'autrui.",
     "impact": "Pour les gestionnaires de contrats IT, cette affaire est un rappel à la prudence face à toute dénonciation publique de manquements d'un fournisseur (SaaS, Cloud, TMA). Privilégiez des clauses de non-dénigrement mutuel et de confidentialité dans les contrats, surtout concernant la propriété intellectuelle. En cas de litige, privilégiez les procédures contractuelles de résolution amiable ou les recours judiciaires formels plutôt que des communications publiques qui pourraient entraîner une condamnation pour dénigrement.",
     "date": "2025-12-22"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
+    "titre": "Publication de correctifs critiques pour la vulnérabilité Fortinet FortiManager",
+    "analyse": "Le CERT-FR rapporte la publication par Fortinet, le 14 janvier 2025, d'un avis de sécurité concernant la vulnérabilité CVE-2024-50566, faisant suite à une alerte sur une faille zero-day d'octobre/novembre 2024. Cette situation expose les organisations utilisatrices à des risques opérationnels majeurs nécessitant une application rapide des correctifs. Elle s'inscrit dans le cadre des obligations renforcées de cybersécurité, notamment sous l'égide de la directive NIS2 relative à la sécurité des réseaux et des systèmes d'information.",
+    "impact": "Vérifiez immédiatement les contrats de support, de maintenance et d'infogérance pour vous assurer que le fournisseur applique ces correctifs critiques dans les SLA (SLA de remédiation) convenus. Veillez à intégrer dans vos futurs contrats SaaS et Cloud des clauses strictes imposant une obligation de notification sans délai des failles de type zero-day et des délais d'immunisation garantis.",
+    "date": "2024-10-23"
   },
   {
     "categorie": "Cybersécurité",
