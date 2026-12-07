@@ -2,6 +2,15 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/",
+    "titre": "Gouvernance Open Source : Recommandations de l'ANSSI pour les contrats IT",
+    "analyse": "L'ANSSI souligne l'utilisation massive de logiciels open source au sein des organisations malgré une absence fréquente de gouvernance formalisée pour en piloter les risques. L'agence recommande de structurer une stratégie dédiée, de renforcer l'expertise interne et de clarifier les responsabilités associées à ces composants. Cette démarche s'inscrit dans un contexte réglementaire accru en matière de cybersécurité, notamment sous l'impulsion de la directive NIS2.",
+    "impact": "Dans vos contrats SaaS, Cloud ou de tierce maintenance applicative (TMA), veillez à imposer aux fournisseurs une obligation de transparence sur l'utilisation de composants open source et de leurs dépendances. Intégrez des clauses exigeant un audit régulier des vulnérabilités, le respect des licences associées et l'obligation de patcher rapidement les failles de sécurité identifiées dans ces briques logicielles.",
+    "date": "2026-12-07"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
     "titre": "Incidents de sécurité chez Kubii et DoorDash : rappels sur la gestion des violations de données",
     "analyse": "Les récentes failles de sécurité subies par Kubii et DoorDash illustrent l'exposition continue des entreprises aux exfiltrations de données exploitées à des fins de hameçonnage. En droit européen, ces incidents rappellent l'obligation stricte pour les responsables de traitement de notifier les violations de données personnelles à l'autorité de contrôle et aux personnes concernées, conformément aux articles 33 et 34 du RGPD.",
@@ -51,6 +60,33 @@
     "titre": "Gestion des risques cyber : vulnérabilités critiques dans les logiciels Foxit",
     "analyse": "Le CERT-FR a émis une alerte concernant de multiples vulnérabilités dans les produits Foxit, permettant l'exécution de code arbitraire ainsi que des atteintes à la confidentialité et à l'intégrité des données. Ces failles exposent les systèmes d'information à des risques majeurs de compromission, nécessitant une application rapide des correctifs de sécurité par les éditeurs et les prestataires. Cette situation s'inscrit dans le cadre des obligations générales de sécurité des réseaux et des systèmes d'information, renforcées par la directive NIS 2 en matière de gestion des incidents et de sécurisation de la chaîne d'approvisionnement numérique.",
     "impact": "En tant que gestionnaire de contrats IT, vérifiez immédiatement si les solutions logicielles Foxit sont intégrées dans le périmètre de vos infogérances ou postes de travail. Dans les futures négociations, veillez à renforcer les SLAs de correction des failles de sécurité et à imposer une obligation stricte de notification sans délai des vulnérabilités critiques par vos fournisseurs, conformément aux standards de la cybersécurité industrielle.",
+    "date": "2026-12-01"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+    "titre": "Vulnérabilités critiques dans Shibboleth Service Provider : impacts contractuels",
+    "analyse": "Le CERT-FR a émis le 1er décembre 2026 une alerte concernant de multiples vulnérabilités affectant Shibboleth Service Provider, permettant notamment des attaques par injection SQL (SQLi) et des contournements de politique de sécurité. Ces failles exposent les infrastructures hébergeant ou utilisant ce service d'authentification à des risques majeurs d'atteinte à la confidentialité et à l'intégrité des données. Au regard de la directive NIS2 et des obligations de sécurité incombant aux prestataires de services informatiques, ces défaillances techniques caractérisent un manquement potentiel aux standards de cybersécurité attendus.",
+    "impact": "En tant que gestionnaire de contrats IT, il convient de vérifier immédiatement auprès des fournisseurs concernés si les solutions SaaS ou Cloud intègrent Shibboleth Service Provider et d'exiger l'application des correctifs de sécurité dans les meilleurs délais. Dans les futures négociations, renforcez les SLAs relatifs aux délais de remédiation des failles de vulnérabilité critique et assurez-vous que les pénalités en cas de compromission de la sécurité des accès sont clairement stipulées.",
+    "date": "2026-12-01"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+    "titre": "Gestion des risques liés aux vulnérabilités d'OpenOffice dans la supply chain logicielle",
+    "analyse": "La découverte de multiples vulnérabilités dans OpenOffice expose les systèmes d'information à des risques de déni de service et d'atteinte à l'intégrité des données. Dans le cadre de la directive NIS2 et des obligations de cybersécurité imposées aux industriels, ces failles nécessitent une identification rapide des composants logiciels utilisés. L'éditeur ou le prestataire doit garantir la correction diligente de ces failles par des correctifs adaptés.",
+    "impact": "Vérifiez dans vos contrats de maintenance et de fourniture de logiciels (licences, TMA) l'existence d'engagements de niveau de service (SLA) stricts en matière de patching et de correction des vulnérabilités connues (CVE). Assurez-vous que les clauses de réversibilité et de garantie d'intégrité couvrent la mise à disposition rapide de correctifs de sécurité par les fournisseurs.",
+    "date": "2026-12-01"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+    "titre": "Alerte CERT-FR : Vulnérabilité Samba et intégrité des données",
+    "analyse": "Le CERT-FR a émis une alerte concernant une faille de sécurité critique affectant le logiciel Samba, susceptible de compromettre l'intégrité des données gérées par les systèmes vulnérables. Cette défaillance expose l'entreprise à des risques opérationnels majeurs, engageant la responsabilité des fournisseurs de solutions intégrant ce composant au titre de leurs obligations de sécurité. Dans le cadre de la directive NIS2 et des exigences de cybersécurité industrielle, l'exploitation de telles failles peut caractériser un manquement contractuel aux standards de l'art.",
+    "impact": "Vérifiez immédiatement vos contrats SaaS et d'infogérance pour identifier l'utilisation de Samba et exiger une remédiation rapide via les SLA de sécurité. Assurez-vous que vos contrats incluent des obligations strictes de notification des incidents (article L.O. et standards NIS2) et une clause de garantie couvrant les pertes de données par failles logicielles non patchées.",
     "date": "2026-12-01"
   },
   {
@@ -1762,23 +1798,5 @@
     "analyse": "La divulgation publique de preuves de concept pour la vulnérabilité Check Point et les tentatives de compromission avérées depuis le 7 avril 2024 accentuent l'urgence de la remédiation. Cet événement souligne les obligations de sécurité des systèmes d'information, notamment au regard du Règlement Général sur la Protection des Données (RGPD), qui impose des mesures techniques et organisationnelles appropriées (article 32). Il s'inscrit également dans le cadre de la Directive NIS2 qui renforce les exigences en matière de gestion des risques de cybersécurité et de notification d'incidents majeurs, applicables aux entités essentielles et importantes.",
     "impact": "Les gestionnaires de contrats IT doivent impérativement vérifier les clauses de sécurité et de maintenance des contrats impliquant des produits Check Point. Il convient d'exiger de la part des fournisseurs (intégrateurs, hébergeurs, fournisseurs de services managés) des preuves de mise à jour et de correction des vulnérabilités, ainsi que des plans de remédiation rapides. Lors de nouvelles négociations, renforcer les obligations contractuelles de sécurité, les délais de correction des failles critiques et les modalités de notification en cas d'incident de cybersécurité est essentiel pour limiter les risques juridiques et opérationnels.",
     "date": "2024-05-30"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2024-ALE-007/",
-    "titre": "Vulnérabilités Cisco critiques : implications pour les contrats IT et gestion des risques sécurité",
-    "analyse": "La publication par Cisco, le 24 avril 2024, d'avis de sécurité concernant des vulnérabilités activement exploitées (CVE-2024-20353, CVE-2024-20359) dans ses équipements ASA et FTD souligne l'importance des obligations de sécurité. Ces failles constituent un risque majeur de compromission des systèmes d'information, pouvant entraîner des incidents de sécurité au sens du Règlement (UE) 2016/679 (RGPD) en cas d'atteinte aux données personnelles. Pour les entités concernées, la Directive (UE) 2022/2555 (NIS2) impose des mesures de gestion des risques de cybersécurité et des obligations de notification en cas d'incident significatif. Ces textes renforcent les devoirs de diligence et de protection des systèmes pour tout fournisseur ou prestataire de services IT utilisant ces équipements.",
-    "impact": "Vérifier la solidité des clauses de sécurité des contrats IT existants (SaaS, Cloud, TMA) concernant l'application des correctifs, la gestion des vulnérabilités et la mise à jour des équipements critiques utilisés par nos fournisseurs. Lors des négociations, exiger des engagements précis sur les délais de déploiement des correctifs de sécurité et des processus clairs de gestion des incidents, incluant les obligations de notification. Veiller à ce que les responsabilités soient clairement définies en cas de manquement du prestataire face à de telles vulnérabilités, et prévoir des clauses de pénalités ou de résiliation pour non-respect des niveaux de service de sécurité.",
-    "date": "2024-04-25"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2024-ALE-006/",
-    "titre": "Vulnérabilité Palo Alto Networks : Ransomware, compromission et obligations contractuelles.",
-    "analyse": "Le CERT-FR rapporte une compromission par rançongiciel en France, exploitant une vulnérabilité pour une intrusion latérale dans un système d'information. Cet incident souligne l'importance des obligations de sécurité des traitements, notamment au regard de l'article 32 du Règlement Général sur la Protection des Données (RGPD). Une telle attaque pourrait entraîner une violation de données personnelles, imposant des notifications à la CNIL (article 33 RGPD) et potentiellement aux personnes concernées (article 34 RGPD). De plus, pour les entités concernées par la Directive NIS 2, des obligations de notification des incidents de sécurité s'appliquent également.",
-    "impact": "Les gestionnaires de contrats IT doivent s'assurer que les fournisseurs de solutions et services (SaaS, Cloud, TMA) intègrent des clauses robustes de cybersécurité, incluant des engagements sur la gestion des vulnérabilités, les audits de sécurité réguliers et la conformité aux normes sectorielles. Il est crucial d'exiger des garanties de responsabilité en cas de compromission et des clauses claires sur les obligations de notification en cas d'incident, en ligne avec le RGPD et la Directive NIS 2. Une vigilance particulière est requise pour les services impliquant des équipements comme ceux de Palo Alto Networks.",
-    "date": "2024-04-12"
   }
 ]
