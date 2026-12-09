@@ -2,6 +2,15 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/273085/affaire-spotify-apple-conteste-son-amende-de-184-milliard-deuros/",
+    "titre": "Contestation par Apple de son amende antitrust européenne devant le Tribunal de l'UE",
+    "analyse": "Apple a formellement saisi le Tribunal de l'Union européenne afin d'obtenir l'annulation de l'amende de 1,84 milliard d'euros prononcée à son encontre par la Commission européenne en 2024. Bruxelles reproche au géant technologique des abus de position dominante sur le marché de la diffusion de musique en streaming, notamment en interdisant aux développeurs d'informer les utilisateurs d'iOS de la présence d'offres moins onéreuses en dehors de l'App Store. Apple conteste la matérialité du préjudice allégué et refuse de s'acquitter de cette sanction pécuniaire dans l'attente de la décision juridictionnelle.",
+    "impact": "Ce litige illustre les risques liés aux restrictions d'accès aux plateformes et aux clauses de parité ou d'exclusivité imposées par les grands éditeurs (notamment les fournisseurs de solutions Cloud et SaaS). Lors de la négociation de contrats de distribution ou d'intégration de services tiers, les gestionnaires de contrats doivent veiller à maintenir la liberté d'information des clients finaux sur les tarifs alternatifs et auditer les conditions d'utilisation des places de marché pour anticiper d'éventuels contentieux antitrust.",
+    "date": "2026-12-09"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
     "titre": "Contentieux NYT contre SpaceX : Risques liés à l'entraînement des IA sur des contenus protégés",
     "analyse": "Le New York Times a déposé plainte contre SpaceX pour l'utilisation non autorisée de ses contenus protégés par le droit d'auteur lors de l'entraînement du modèle Grok, ainsi que pour la restitution directe de ces articles par le chatbot. Cette action s'inscrit dans une série de contentieux similaires menés par le média américain contre des acteurs majeurs de l'intelligence artificielle générative. Elle met en lumière les risques juridiques entourant l'exploitation de données tierces sans licence pour le machine learning, en violation des droits de propriété intellectuelle.",
@@ -60,6 +69,33 @@
     "titre": "RGPD et IA : Free invoque l'intérêt légitime pour l'entraînement de ses modèles",
     "analyse": "Free a mis à jour sa politique de confidentialité afin de permettre l'utilisation des données personnelles de ses abonnés pour l'entraînement de ses intelligences artificielles, en se fondant sur l'intérêt légitime au sens de l'article 6.1.f du RGPD. La pratique implique également un partage potentiel de ces données avec des partenaires et prestataires tiers. Cette approche soulève des questions quant au respect des droits des personnes concernées, notamment le droit d'opposition prévu à l'article 21 du RGPD.",
     "impact": "Dans le cadre de nos contrats SaaS et Cloud intégrant des fonctionnalités d'IA, veillez à auditer les bases légales retenues par les fournisseurs pour l'entraînement des modèles sur nos données. Il est impératif d'encadrer contractuellement l'interdiction pour les prestataires d'utiliser les données de l'entreprise pour leurs propres traitements ou l'entraînement de leurs IA génériques, sauf accord explicite et anonymisation stricte.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+    "titre": "Gestion des vulnérabilités critiques et failles de sécurité Synology DSM",
+    "analyse": "La découverte de multiples vulnérabilités au sein de Synology DSM expose les infrastructures hébergeant ces systèmes à des risques majeurs de déni de service, ainsi qu'à des atteintes à la confidentialité et à l'intégrité des données. Ces failles imposent une vigilance accrue au regard des obligations de sécurité applicables aux prestataires informatiques. Les gestionnaires de contrats doivent veiller au respect des standards de cybersécurité, notamment en lien avec les exigences de la directive NIS2 et les engagements contractuels de maintien en condition de sécurité.",
+    "impact": "Dans le cadre de la gestion des contrats IT, il convient d'exiger des fournisseurs des engagements stricts de notification des failles de sécurité et des délais maximaux d'application des correctifs (patch management). Il est recommandé d'auditer les clauses de responsabilité relatives aux incidents de sécurité et d'intégrer des pénalités en cas de manquement aux obligations de correction des vulnérabilités.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+    "titre": "Alerte Cybersécurité : Vulnérabilité Critique Exploitée dans Microsoft Azure (CVE-2026-139934)",
+    "analyse": "Le CERT-FR a émis une alerte concernant une vulnérabilité critique référencée CVE-2026-139934, affectant l'infrastructure Microsoft Azure et permettant une élévation de privilèges activement exploitée. Dans le cadre des services Cloud et SaaS, un tel incident de sécurité met en cause les obligations de niveau de service (SLA), de sécurité et de notification des incidents par le fournisseur. Les gestionnaires de contrats doivent analyser l'impact sur la chaîne de sous-traitance et la conformité aux exigences de cybersécurité en vigueur.",
+    "impact": "Vérifier immédiatement les clauses de réversibilité, de sécurité et les délais de notification de failles de sécurité dans les contrats Cloud/SaaS en cours. Exiger du fournisseur une attestation de correction de la faille CVE-2026-139934 et renforcer les pénalités en cas de manquement aux obligations de sécurisation des environnements hébergés.",
+    "date": "2026-12-04"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+    "titre": "Vulnérabilités critiques dans Synacor Zimbra Collaboration : gestion des risques cybersécurité",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités critiques dans la solution Synacor Zimbra Collaboration, permettant notamment une exécution de code à distance ainsi que des atteintes à la confidentialité et à l'intégrité des données. Ces failles font peser un risque opérationnel et de conformité majeur sur les infrastructures utilisant ce logiciel. Dans le cadre de la directive NIS2 et du RGPD, l'exploitation de telles failles de sécurité par des tiers peut engager la responsabilité de l'entreprise pour manquement à l'obligation de sécurisation des données.",
+    "impact": "Pour vos contrats IT (SaaS, Cloud ou TMA), veillez à renforcer les SLAs relatifs aux délais de correction (patch management) et à imposer une obligation stricte de notification sans délai des failles de sécurité par le fournisseur. Intégrez des pénalités en cas de non-respect des engagements de sécurité et vérifiez que les responsabilités en cas de violation de données consécutive à une faille non corrigée sont clairement plafonnées ou déplafonnées selon la criticité.",
     "date": "2026-12-04"
   },
   {
@@ -1762,41 +1798,5 @@
     "analyse": "L'article de l'INPI met en lumière l'importance d'intégrer la Propriété Industrielle (PI) dès les premières étapes du processus d'innovation pour sécuriser les créations. Le Code de la propriété intellectuelle (CPI) fournit le cadre légal pour protéger ces innovations par divers titres (brevets, marques, dessins et modèles). Une gestion stratégique de la PI est essentielle pour valoriser les investissements en R&D et maintenir un avantage concurrentiel. L'INPI encourage la sensibilisation continue sur ces sujets.",
     "impact": "Les gestionnaires de contrats IT doivent veiller à la clarté des clauses de propriété intellectuelle dans les contrats de services (développement logiciel, conseil, TMA) pour s'assurer de la titularité ou des licences d'exploitation des livrables. Il est crucial d'anticiper la protection des innovations co-développées avec des prestataires et de négocier des garanties solides contre d'éventuels risques de contrefaçon. Une due diligence PI est recommandée avant chaque engagement significatif lié à l'innovation.",
     "date": "2026-04-30"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/agression-sexuelle-sur-mineur-anonymisation-mais-pas-de-suppression/",
-    "titre": "Maintien d'informations judiciaires anciennes sur Wikipédia : le droit à l'oubli encadré",
-    "analyse": "Par un jugement du 8 avril 2026, le Tribunal Judiciaire de Paris a refusé la demande d'un ex-chef de chœur de supprimer de Wikipédia la mention de sa condamnation de 2007 pour agression sexuelle. Le tribunal a jugé que si l'anonymisation pouvait être envisagée, la suppression totale n'était pas justifiée. Cette décision souligne l'équilibre délicat entre le droit à l'oubli et le maintien d'informations d'intérêt public, même anciennes, sur des plateformes numériques. L'affaire met en lumière la persistance de certaines informations factuelles dans le domaine public digital.",
-    "impact": "Pour les gestionnaires de contrats IT, cette décision rappelle l'importance d'encadrer contractuellement les obligations des prestataires (SaaS, Cloud, hébergeurs) en matière de gestion du contenu. Il est essentiel de prévoir des clauses détaillant la procédure à suivre en cas de demande de suppression ou d'anonymisation d'informations, qu'elle émane d'un utilisateur ou d'une injonction judiciaire. Une vigilance s'impose sur les risques de réputation et les processus de modération ou de déréférencement, notamment pour les plateformes traitant des données potentiellement sensibles ou publiques.",
-    "date": "2026-04-21"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/meta-contraint-de-prevenir-la-diffusion-de-publicites-de-jeux-en-ligne/",
-    "titre": "Plateformes et propriété intellectuelle : Meta contraint de bloquer des publicités illicites.",
-    "analyse": "La Cour d'appel de Paris, par un arrêt du 28 janvier 2026, a confirmé une injonction dynamique prononcée contre Meta. Cette décision contraint la plateforme à bloquer la diffusion de publicités pour des jeux en ligne contrefaisant les marques des casinos du groupe Lucien Barrière. Cet arrêt réaffirme la responsabilité des intermédiaires techniques quant à la diffusion de contenus illicites et l'obligation d'agir préventivement.",
-    "impact": "Les gestionnaires de contrats IT doivent s'assurer que les accords avec les fournisseurs de plateformes ou de services (SaaS, Cloud) incluent des clauses robustes sur la modération du contenu et la lutte contre la contrefaçon. Il est crucial de vérifier les mécanismes de signalement et de retrait rapide des contenus illicites, en particulier pour les publicités ou contenus hébergés impliquant des marques. Anticipez la nécessité d'une collaboration contractuelle pour se conformer à d'éventuelles injonctions dynamiques visant à bloquer la diffusion de contenus contrefaisants.",
-    "date": "2026-02-02"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/lediteur-europeen-de-playboy-condamne-pour-denigrement/",
-    "titre": "Dénigrement fautif et contrefaçon : Risques des dénonciations publiques de manquements contractuels",
-    "analyse": "La Cour d'appel de Paris, par un arrêt du 4 décembre 2025, a qualifié de dénigrement fautif la dénonciation publique d’actes de contrefaçon par un éditeur licencié à l'encontre de son producteur. Cette démarche a été jugée constitutive d'un trouble manifestement illicite. La décision met en lumière le risque juridique lié à la communication publique de litiges avec un partenaire, même en présence d'allégations sérieuses de contrefaçon. Elle souligne la nécessité de privilégier des voies de résolution moins dommageables pour la réputation d'autrui.",
-    "impact": "Pour les gestionnaires de contrats IT, cette affaire est un rappel à la prudence face à toute dénonciation publique de manquements d'un fournisseur (SaaS, Cloud, TMA). Privilégiez des clauses de non-dénigrement mutuel et de confidentialité dans les contrats, surtout concernant la propriété intellectuelle. En cas de litige, privilégiez les procédures contractuelles de résolution amiable ou les recours judiciaires formels plutôt que des communications publiques qui pourraient entraîner une condamnation pour dénigrement.",
-    "date": "2025-12-22"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
-    "titre": "Publication de correctifs critiques pour la vulnérabilité Fortinet FortiManager",
-    "analyse": "Le CERT-FR rapporte la publication par Fortinet, le 14 janvier 2025, d'un avis de sécurité concernant la vulnérabilité CVE-2024-50566, faisant suite à une alerte sur une faille zero-day d'octobre/novembre 2024. Cette situation expose les organisations utilisatrices à des risques opérationnels majeurs nécessitant une application rapide des correctifs. Elle s'inscrit dans le cadre des obligations renforcées de cybersécurité, notamment sous l'égide de la directive NIS2 relative à la sécurité des réseaux et des systèmes d'information.",
-    "impact": "Vérifiez immédiatement les contrats de support, de maintenance et d'infogérance pour vous assurer que le fournisseur applique ces correctifs critiques dans les SLA (SLA de remédiation) convenus. Veillez à intégrer dans vos futurs contrats SaaS et Cloud des clauses strictes imposant une obligation de notification sans délai des failles de type zero-day et des délais d'immunisation garantis.",
-    "date": "2024-10-23"
   }
 ]
