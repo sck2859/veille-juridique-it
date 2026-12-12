@@ -2,6 +2,24 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+    "titre": "Projet de loi Résilience : transposition des directives NIS2, DORA et REC en CMP",
+    "analyse": "Le projet de loi Résilience, visant à transposer en droit national les directives européennes NIS2, DORA et REC relatives à la cybersécurité et à la résilience opérationnelle, a franchi l'étape de la commission mixte paritaire (CMP) après son examen par l'Assemblée nationale en novembre. Ce texte structurant redéfinit le cadre de la sécurité des réseaux et des systèmes d'information pour les entités concernées, incluant les acteurs industriels critiques et le secteur financier. L'examen fait suite à des ajustements parlementaires notables, notamment concernant l'ancien article 16bis.",
+    "impact": "Pour les gestionnaires de contrats IT, ce texte impose d'anticiper la mise en conformité des fournisseurs SaaS, Cloud et TMA avec les exigences accrues de NIS2 et DORA. Il convient d'intégrer dans les contrats en cours et à venir des clauses renforcées sur la notification des incidents de cybersécurité, les obligations de réversibilité, et la responsabilité opérationnelle des prestataires. Un audit des SLAs de sécurité des sous-traitants critiques est fortement recommandé pour parer aux risques de non-conformité réglementaire.",
+    "date": "2026-12-11"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "RSS - Actualités CNIL",
+    "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+    "titre": "Décisions automatisées et RGPD : application de l'article 22 aux logiciels IT",
+    "analyse": "La CNIL rappelle dans une FAQ que l'article 22 du RGPD encadre strictement les décisions prises exclusivement de manière automatisée, sans intervention humaine significative, dès lors qu'elles produisent des effets juridiques ou affectent de manière significative les personnes concernées. Cette exigence s'applique particulièrement aux outils logiciels utilisés pour le tri de données RH, l'attribution de prestations ou l'orientation des utilisateurs. Elle s'articule désormais avec le cadre du Règlement (UE) 2024/1689 (AI Act) régissant les systèmes d'intelligence artificielle.",
+    "impact": "Dans le cadre de l'achat ou du renouvellement de solutions logicielles (SaaS, RH, IA), le gestionnaire de contrats IT doit intégrer des clauses garantissant la transparence des algorithmes et prévoyant l'intervention humaine obligatoire pour toute décision critique. Il convient d'anticiper le risque de non-conformité RGPD dans la répartition des responsabilités (responsable de traitement vs sous-traitant) au sein des Data Processing Agreements (DPA).",
+    "date": "2026-12-11"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
     "titre": "Impact d'une ordonnance judiciaire belge sur la disponibilité des résolveurs DNS Cloudflare",
     "analyse": "Une ordonnance judiciaire en Belgique contraint Cloudflare à cesser l'accès à son résolveur DNS public 1.1.1.1 à compter du 2 janvier 2027, sous peine d'une astreinte de 100 000 euros. Cette décision fait suite à l'obligation de bloquer des sites IPTV pirates, illustrant les risques d'injonctions locales pesant sur les infrastructures réseau globales. Cette situation met en lumière la vulnérabilité des services Cloud et réseaux face aux injonctions judiciaires nationales croissantes.",
@@ -42,6 +60,33 @@
     "titre": "Contestation par Apple de son amende antitrust européenne devant le Tribunal de l'UE",
     "analyse": "Apple a formellement saisi le Tribunal de l'Union européenne afin d'obtenir l'annulation de l'amende de 1,84 milliard d'euros prononcée à son encontre par la Commission européenne en 2024. Bruxelles reproche au géant technologique des abus de position dominante sur le marché de la diffusion de musique en streaming, notamment en interdisant aux développeurs d'informer les utilisateurs d'iOS de la présence d'offres moins onéreuses en dehors de l'App Store. Apple conteste la matérialité du préjudice allégué et refuse de s'acquitter de cette sanction pécuniaire dans l'attente de la décision juridictionnelle.",
     "impact": "Ce litige illustre les risques liés aux restrictions d'accès aux plateformes et aux clauses de parité ou d'exclusivité imposées par les grands éditeurs (notamment les fournisseurs de solutions Cloud et SaaS). Lors de la négociation de contrats de distribution ou d'intégration de services tiers, les gestionnaires de contrats doivent veiller à maintenir la liberté d'information des clients finaux sur les tarifs alternatifs et auditer les conditions d'utilisation des places de marché pour anticiper d'éventuels contentieux antitrust.",
+    "date": "2026-12-09"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+    "titre": "Gestion des vulnérabilités critiques Microsoft Office et exigences de cybersécurité",
+    "analyse": "La découverte de multiples vulnérabilités dans la suite Microsoft Office expose l'infrastructure du groupe à des risques d'exécution de code à distance, d'élévation de privilèges et de compromission de la confidentialité des données. Ces failles impactent directement la sécurité des systèmes d'information, soumettant l'entreprise à des obligations renforcées en matière de gestion des risques opérationnels et de notification, notamment au regard de la directive NIS2 et du RGPD en cas de violation de données personnelles. Face à ces incidents de sécurité, la responsabilité de l'éditeur ou des prestataires de maintenance (TMA) peut être engagée sur le terrain contractuel si les délais de remédiation (patchs correctifs) ne sont pas respectés.",
+    "impact": "Vérifiez immédiatement vos contrats de licence SaaS et vos contrats de tierce maintenance applicative (TMA) pour auditer les SLA de correction des failles critiques et les plafonds de responsabilité associés. Exigez des fournisseurs des engagements stricts sur les délais de déploiement des correctifs de sécurité (patch management) et l'obligation d'une notification sans délai injustifié en cas d'incident. Anticipez le risque contractuel en refusant toute clause limitative de responsabilité de l'éditeur en cas de négligence avérée dans la sécurisation des logiciels fournis.",
+    "date": "2026-12-09"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+    "titre": "Vulnérabilités critiques dans Microsoft .Net : vigilance contractuelle et cybersécurité",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités critiques dans Microsoft .Net, permettant notamment l'exécution de code à distance, l'élévation de privilèges et des dénis de service. Ces failles impactent directement la sécurité des infrastructures Cloud et des applications hébergées. Les gestionnaires de contrats doivent évaluer l'exposition des environnements SaaS et TMA gérés par des tiers.",
+    "impact": "Exigez l'audit des fournisseurs tiers pour vérifier l'application des correctifs de sécurité dans les délais stricts imposés par les SLA. Veillez à renforcer les clauses de réversibilité, de notification des incidents de sécurité et de mise en conformité continue avec les standards NIS2.",
+    "date": "2026-12-09"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+    "titre": "Gestion des vulnérabilités critiques Microsoft et impacts sur la supply chain IT",
+    "analyse": "La découverte de multiples vulnérabilités dans les produits Microsoft expose les infrastructures du groupe à des risques d'exécution de code à distance, d'élévation de privilèges et de déni de service. Dans le cadre de la directive NIS 2 et du droit de la cybersécurité, ces failles nécessitent une gestion rigoureuse des correctifs de sécurité fournis par les éditeurs. Les contrats de licence et de maintenance doivent garantir des délais d'intervention stricts pour remédier à ces failles critiques.",
+    "impact": "Dans vos négociations avec les éditeurs et intégrateurs SaaS/Cloud, renforcez les SLA de sécurité et les obligations de notification rapide des failles zero-day. Veillez à intégrer des pénalités en cas de retard dans le déploiement des patchs correctifs et auditez la réactivité contractuelle des prestataires TMA face aux alertes du CERT-FR.",
     "date": "2026-12-09"
   },
   {
@@ -1753,50 +1798,5 @@
     "analyse": "Le CERT-FR a signalé de multiples vulnérabilités affectant les produits IBM, permettant des exécutions de code arbitraire à distance, des élévations de privilèges et des dénis de service. Ces failles de sécurité, si exploitées, posent un risque majeur pour l'intégrité et la disponibilité des systèmes d'information de l'entreprise. Elles soulignent l'importance des obligations de sécurité et de conformité du fournisseur, notamment au regard de la Directive (UE) 2022/2555 (NIS2) sur la résilience des entités critiques. Une compromission résultant de ces vulnérabilités pourrait également engager la responsabilité du fournisseur au titre du Règlement (UE) 2016/679 (RGPD) en cas de violation de données personnelles.",
     "impact": "Les gestionnaires de contrats IT doivent s'assurer que leurs fournisseurs utilisant des produits IBM ont mis en œuvre les correctifs nécessaires dans les délais contractuels et réglementaires. Il est crucial de vérifier les clauses de sécurité existantes relatives aux mises à jour, aux niveaux de service (SLA) en cas d'incident de sécurité, et aux obligations de notification rapide des vulnérabilités et de leurs résolutions. Lors des négociations, renforcez les clauses imposant des audits de sécurité réguliers et des plans de remédiation clairs en cas de découverte de failles critiques, afin de limiter les risques de responsabilité pour le groupe.",
     "date": "2026-10-02"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1257/",
-    "titre": "Urgence Cybersécurité : Exploitation Active d'une Vulnérabilité Critique Fortinet FortiMail",
-    "analyse": "Une vulnérabilité critique (CVE-2026-104286) affectant Fortinet FortiMail, permettant une exécution de code arbitraire à distance, est activement exploitée. Cette situation engage notre groupe, en tant qu'entité potentiellement concernée par la Directive NIS2 (Directive (UE) 2022/2555), à évaluer et renforcer ses mesures de cybersécurité. Elle soulève également des obligations contractuelles pour le fournisseur et des responsabilités pour notre groupe au titre de l'Article 32 du RGPD (Règlement (UE) 2016/679) si des données personnelles sont impactées. La non-correction rapide de cette faille par le fournisseur peut exposer notre entreprise à des risques opérationnels et de conformité.",
-    "impact": "Les gestionnaires de contrats IT doivent vérifier sans délai les clauses de garantie et de responsabilité dans les contrats Fortinet, notamment celles relatives à la gestion des vulnérabilités et aux délais de remédiation en cas d'exploitation active. Il est crucial d'évaluer les clauses de continuité de service et de cybersécurité afin de s'assurer que le fournisseur prend les mesures correctives nécessaires et fournit les indicateurs de compromission. Pour les futurs accords, renforcez les clauses exigeant une gestion proactive des vulnérabilités et des SLAs stricts pour la correction des failles critiques, ainsi que des obligations claires en matière d'information et de collaboration en cas d'incident.",
-    "date": "2026-10-02"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/condamnee-par-avoir-fait-indument-bloquer-des-videos/",
-    "titre": "Abus de droits de modération : sanction pour blocage indu de vidéos sur YouTube",
-    "analyse": "Le Tribunal judiciaire de Paris a condamné une société productrice de vidéos à verser 22 000 € de dommages et intérêts pour avoir fait bloquer indûment 22 vidéos sur la plateforme YouTube. Ce jugement du 19 juin 2026 rappelle la responsabilité des utilisateurs quant à l'exercice des droits de modération et de signalement. L'affaire souligne l'importance d'une justification légitime et non abusive lors de demandes de retrait de contenu auprès des hébergeurs ou des fournisseurs de services.",
-    "impact": "Les gestionnaires de contrats IT doivent être vigilants aux clauses régissant la modération et le retrait de contenu dans les contrats SaaS ou Cloud. Il est essentiel de s'assurer que les processus internes de l'entreprise respectent scrupuleusement les conditions d'utilisation des plateformes et la législation applicable lors de toute demande de blocage. Cela inclut la vérification de la légitimité des motifs pour éviter des actions abusives engageant la responsabilité de l'entreprise et des pénalités financières.",
-    "date": "2026-07-16"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/charge-de-la-preuve-qualifier-dabord-la-signature-electronique/",
-    "titre": "Contestation de signature électronique : la qualification, clé de la charge de la preuve",
-    "analyse": "La Cour de cassation a précisé les règles de charge de la preuve en cas de contestation d'une signature électronique. Elle établit qu'on ne peut imposer au signataire contestataire de prouver la non-conformité sans avoir préalablement vérifié si la signature était qualifiée. Si la signature n'est pas qualifiée, la partie qui se prévaut de l'acte doit elle-même prouver la fiabilité et l'intégrité du procédé utilisé.",
-    "impact": "Pour les gestionnaires de contrats IT, il est impératif de privilégier les solutions de signature électronique qualifiée pour les engagements critiques (contrats, avenants). Lors des négociations avec les fournisseurs, exigez contractuellement l'utilisation de signatures qualifiées pour la validité et l'opposabilité des actes. L'absence de qualification augmente notre risque juridique en cas de contestation, nous imposant la charge de prouver la fiabilité de la signature.",
-    "date": "2026-07-02"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/condamnation-pour-atteinte-au-droit-a-limage-dun-influenceur/",
-    "titre": "Droit à l'image : Une société condamnée pour la rediffusion de vidéos d'influenceur.",
-    "analyse": "Un jugement du 6 mai a condamné une société pour atteinte au droit à l’image d’un influenceur. La société avait rediffusé, sans autorisation, des vidéos de micro-trottoir où l'influenceur apparaissait. Cette décision souligne la nécessité d'obtenir le consentement des personnes pour l'utilisation et la diffusion de leur image, principe fondamental rappelé par l'article 9 du Code civil.",
-    "impact": "Les gestionnaires de contrats IT doivent intégrer une vigilance accrue quant aux clauses de droit à l'image et d'utilisation de contenu. Il est impératif de s'assurer que tout accord avec des prestataires (agences marketing, plateformes, influenceurs) inclut des autorisations claires et explicites pour la diffusion d'images de personnes physiques, y compris pour des finalités de communication. Des clauses de garantie et d'indemnisation solides sont essentielles pour protéger notre groupe contre les risques de litiges liés à la diffusion non autorisée de contenus.",
-    "date": "2026-06-11"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Legalis | L’actualité du droit des nouvelles technologies",
-    "link": "https://www.legalis.net/actualite/constat-ce-quun-huissier-ne-doit-pas-faire/",
-    "titre": "Constats d'huissier : les limites procédurales confirmées en contentieux IT",
-    "analyse": "La Cour d'appel de Paris, par un arrêt du 10 avril 2026, a confirmé un jugement du Tribunal de commerce de Nanterre du 31 janvier 2023. Cette décision concerne les limites des actions d'un huissier dans la réalisation d'un constat, un acte essentiel pour la collecte de preuves. Bien que les détails des demandes de la société Wuha contre Lefebvre Sarrut ne soient pas précisés, l'arrêt souligne l'importance du respect strict des règles de procédure lors de l'établissement de ces constats. Ce jugement renforce la jurisprudence sur la validité et l'encadrement de l'obtention de preuves.",
-    "impact": "Cette décision rappelle aux gestionnaires de contrats IT que la recevabilité des preuves, notamment issues de constats d'huissier, est primordiale en cas de litige. Un constat non conforme aux règles procédurales pourrait être écarté, affaiblissant la position de votre entreprise lors d'un contentieux (rupture de contrat, violation de licence IP, etc.). Il est donc crucial d'être vigilant sur la légalité des méthodes de collecte de preuves envisagées ou subies et de s'assurer, en amont, que les clauses de résolution des litiges prévoient des mécanismes probatoires robustes et valides.",
-    "date": "2026-05-18"
   }
 ]
