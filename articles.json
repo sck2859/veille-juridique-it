@@ -135,6 +135,15 @@
     "date": "2026-12-09"
   },
   {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+    "titre": "Gestion des vulnérabilités critiques de Node.js dans les contrats IT",
+    "analyse": "La découverte de multiples vulnérabilités dans l'environnement Node.js expose l'infrastructure logicielle à des risques de déni de service et de compromission des données. Dans le cadre de la directive NIS2 et des obligations de cybersécurité applicables aux opérateurs industriels, le maintien d'une sécurité rigoureuse des composants tiers est une exigence légale et opérationnelle fondamentale.",
+    "impact": "Exigez des fournisseurs de services SaaS, Cloud ou de TMA des engagements contractuels stricts de réactivité (SLA) pour le patching des failles de sécurité, incluant une obligation d'information sans délai en cas de faille critique. Intégrez des clauses d'audit et de garantie de conformité logicielle pour limiter l'exposition de la supply chain aux cyberattaques.",
+    "date": "2026-12-09"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
@@ -1788,15 +1797,6 @@
     "titre": "Alertes CERT-FR : Vulnérabilités critiques dans Google Chrome et gestion des risques IT",
     "analyse": "Cette alerte du CERT-FR signale des vulnérabilités non spécifiées dans Google Chrome, permettant à un attaquant de compromettre la sécurité des systèmes utilisateurs. Bien que l'article ne détaille pas les impacts spécifiques, de telles failles peuvent potentiellement entraîner des incidents de sécurité majeurs. Les entités traitant des données personnelles doivent évaluer le risque de violation de données au regard du Règlement (UE) 2016/679 (RGPD).",
     "impact": "Les gestionnaires de contrats IT doivent s'assurer que leurs fournisseurs intègrent des clauses robustes concernant la gestion des vulnérabilités et la mise à jour des logiciels utilisés dans les services. Il est crucial de vérifier la fréquence et les modalités de déploiement des correctifs de sécurité par les éditeurs et prestataires. Une vigilance accrue est requise sur les clauses de responsabilité en cas d'incident de sécurité lié à une faille non corrigée, notamment pour les services SaaS et Cloud.",
-    "date": "2026-10-05"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1260/",
-    "titre": "Vulnérabilités OpenOffice : Risque d'exécution de code à distance et obligations contractuelles",
-    "analyse": "La découverte de vulnérabilités critiques dans un logiciel tel qu'OpenOffice soulève des questions juridiques majeures en matière de cybersécurité. Une exécution de code arbitraire à distance représente une violation potentielle des obligations de sécurité des systèmes d'information. Conformément au Règlement Général sur la Protection des Données (RGPD), notamment son Article 32, les entités doivent mettre en œuvre des mesures techniques et organisationnelles appropriées pour garantir un niveau de sécurité adapté au risque. De plus, la Directive NIS 2 (UE 2022/2555), applicable dès octobre 2024, renforce ces exigences pour les entités essentielles et importantes, imposant une gestion proactive des risques de sécurité des réseaux et des systèmes d'information.",
-    "impact": "Pour les gestionnaires de contrats IT, il est impératif de revoir les clauses de sécurité des contrats existants (SaaS, Cloud, TMA, consulting). Vérifiez si les fournisseurs s'engagent à maintenir les logiciels à jour, à déployer rapidement les correctifs de sécurité et à notifier proactivement les vulnérabilités. Lors des négociations, intégrez des exigences claires concernant le patching régulier, les délais de correction des vulnérabilités critiques et les responsabilités en cas d'incident de sécurité résultant d'une faille logicielle non corrigée.",
     "date": "2026-10-05"
   }
 ]
