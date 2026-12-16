@@ -144,6 +144,15 @@
     "date": "2026-12-09"
   },
   {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+    "titre": "Vulnérabilités critiques dans le framework Laravel : impacts sur les applications Cloud et SaaS",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités dans le framework Laravel, permettant des attaques par déni de service, des atteintes à la confidentialité des données et des injections XSS. Dans le cadre de contrats de développement, de TMA (Tierce Maintenance Applicative) ou d'hébergement Cloud, ces failles soulignent la criticité des obligations de sécurité et de patching incombant aux prestataires. Les exigences de la directive NIS 2 et du RGPD en matière de sécurité des traitements et de notification des incidents sont directement concernées par ces défauts de conception ou de mise à jour.",
+    "impact": "Pour les gestionnaires de contrats IT, il est impératif de vérifier les SLA de correction des failles de sécurité et d'imposer des délais stricts de patch management dans les contrats de TMA et SaaS. Lors des négociations, veillez à renforcer les clauses de réversibilité, de réactivité face aux alertes du CERT-FR, ainsi que la responsabilité illimitée du fournisseur en cas de fuite de données consécutive à une vulnérabilité non corrigée.",
+    "date": "2026-12-09"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
@@ -1788,15 +1797,6 @@
     "titre": "Vulnérabilité critique dans Microsoft Exchange Server : Risques d'élévation de privilèges et vigilance contractuelle",
     "analyse": "Le CERT-FR a identifié une vulnérabilité critique dans Microsoft Exchange Server, permettant une élévation de privilèges. Cette faille technique est de nature à compromettre gravement la sécurité des systèmes d'information hébergeant des données sensibles. D'un point de vue juridique, elle actualise les obligations des entités en matière de cybersécurité et de protection des données, notamment celles découlant de la Directive NIS 2 (Directive (UE) 2022/2555), dont l'article 21 impose des mesures de gestion des risques de cybersécurité, et du RGPD (Règlement (UE) 2016/679), en particulier son article 32 relatif à la sécurité du traitement.",
     "impact": "Les gestionnaires de contrats IT doivent impérativement s'assurer que les contrats SaaS, Cloud ou de TMA incluent des clauses strictes sur la gestion des vulnérabilités, les délais de correction et les patchs de sécurité. Vérifiez la capacité du fournisseur à réagir rapidement aux alertes CERT-FR et exigez des garanties contractuelles concernant la mise à jour et la maintenance sécurisée des systèmes. Négociez des pénalités claires en cas de non-respect des obligations de sécurité, et une répartition des responsabilités en cas d'incident résultant d'une négligence du fournisseur à corriger de telles failles.",
-    "date": "2026-10-05"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1259/",
-    "titre": "Alertes CERT-FR : Vulnérabilités critiques dans Google Chrome et gestion des risques IT",
-    "analyse": "Cette alerte du CERT-FR signale des vulnérabilités non spécifiées dans Google Chrome, permettant à un attaquant de compromettre la sécurité des systèmes utilisateurs. Bien que l'article ne détaille pas les impacts spécifiques, de telles failles peuvent potentiellement entraîner des incidents de sécurité majeurs. Les entités traitant des données personnelles doivent évaluer le risque de violation de données au regard du Règlement (UE) 2016/679 (RGPD).",
-    "impact": "Les gestionnaires de contrats IT doivent s'assurer que leurs fournisseurs intègrent des clauses robustes concernant la gestion des vulnérabilités et la mise à jour des logiciels utilisés dans les services. Il est crucial de vérifier la fréquence et les modalités de déploiement des correctifs de sécurité par les éditeurs et prestataires. Une vigilance accrue est requise sur les clauses de responsabilité en cas d'incident de sécurité lié à une faille non corrigée, notamment pour les services SaaS et Cloud.",
     "date": "2026-10-05"
   }
 ]
