@@ -153,6 +153,15 @@
     "date": "2026-12-09"
   },
   {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+    "titre": "Gestion des vulnérabilités critiques de Curl : impacts sur les contrats IT",
+    "analyse": "La découverte de multiples vulnérabilités dans l'outil Curl expose les infrastructures à des risques de déni de service, de compromission de données et de contournement des politiques de sécurité. Ces failles impactent directement la sécurité de la chaîne d'approvisionnement logicielle et des services Cloud ou SaaS tiers. En matière de cybersécurité, ces incidents soulignent l'importance du respect des obligations de due diligence et de maintien en conditions de sécurité par les prestataires, conformément aux exigences croissantes de la directive NIS2 et aux standards contractuels de type SecOps.",
+    "impact": "Dans vos contrats SaaS, TMA et d'intégration, vérifiez les SLA de patch management et imposez l'obligation pour le fournisseur de notifier les vulnérabilités critiques (type CVE concernant Curl) dans les meilleurs délais. Assurez-vous que les coûts de remédiation et de mise à jour des composants open-source intégrés incombent au prestataire dans le cadre de sa garantie de conformité et de sécurité.",
+    "date": "2026-12-09"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
@@ -1789,14 +1798,5 @@
     "analyse": "Cette vulnérabilité dans Ceph, permettant l'exécution de code arbitraire à distance et l'élévation de privilèges, constitue un risque majeur pour la sécurité des systèmes d'information. Elle impose une vigilance accrue quant à l'intégrité et la confidentialité des données traitées par les systèmes utilisant Ceph. Conformément à la Directive NIS2 (Directive (UE) 2022/2555), les entités concernées doivent mettre en œuvre des mesures techniques et organisationnelles appropriées pour gérer ces risques.",
     "impact": "Pour les gestionnaires de contrats IT, cette vulnérabilité souligne la nécessité de vérifier si vos fournisseurs (SaaS, Cloud, TMA) utilisent Ceph et, le cas échéant, quelles sont leurs politiques de mise à jour et de gestion des vulnérabilités. Il est crucial d'inclure ou de renforcer dans les contrats des clauses relatives aux niveaux de service pour la correction des failles de sécurité et aux obligations d'information en cas d'incident. Une vigilance particulière s'impose lors des négociations pour garantir une responsabilité claire du fournisseur en cas de manquement entraînant une compromission.",
     "date": "2026-10-08"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1258/",
-    "titre": "Vulnérabilité critique dans Microsoft Exchange Server : Risques d'élévation de privilèges et vigilance contractuelle",
-    "analyse": "Le CERT-FR a identifié une vulnérabilité critique dans Microsoft Exchange Server, permettant une élévation de privilèges. Cette faille technique est de nature à compromettre gravement la sécurité des systèmes d'information hébergeant des données sensibles. D'un point de vue juridique, elle actualise les obligations des entités en matière de cybersécurité et de protection des données, notamment celles découlant de la Directive NIS 2 (Directive (UE) 2022/2555), dont l'article 21 impose des mesures de gestion des risques de cybersécurité, et du RGPD (Règlement (UE) 2016/679), en particulier son article 32 relatif à la sécurité du traitement.",
-    "impact": "Les gestionnaires de contrats IT doivent impérativement s'assurer que les contrats SaaS, Cloud ou de TMA incluent des clauses strictes sur la gestion des vulnérabilités, les délais de correction et les patchs de sécurité. Vérifiez la capacité du fournisseur à réagir rapidement aux alertes CERT-FR et exigez des garanties contractuelles concernant la mise à jour et la maintenance sécurisée des systèmes. Négociez des pénalités claires en cas de non-respect des obligations de sécurité, et une répartition des responsabilités en cas d'incident résultant d'une négligence du fournisseur à corriger de telles failles.",
-    "date": "2026-10-05"
   }
 ]
