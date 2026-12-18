@@ -2,6 +2,24 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
+    "titre": "Évolution du modèle économique de NVIDIA : transition vers la location et partage de revenus",
+    "analyse": "NVIDIA envisage de remplacer la vente sèche de ses puces d'intelligence artificielle par un modèle locatif adossé à un partage de revenus. Cette réorientation stratégique vise initialement à encadrer les flux transfrontaliers, notamment vers la Chine, et à exercer un contrôle accru sur les usages finaux du matériel. Dans le cadre de l'écosystème numérique européen, ce type de structure contractuelle soulève des questions relatives au droit de la concurrence et à la conformité avec les réglementations encadrant l'utilisation des technologies d'IA.",
+    "impact": "Pour le gestionnaire de contrats IT, ce changement de paradigme vers du Hardware-as-a-Service (HaaS) ou des redevances basées sur les revenus impose d'anticiper la révision des clauses financières et de sortie (exit management). Il convient de veiller particulièrement à l'auditabilité du partage de revenus, à la réversibilité des données et aux restrictions d'usage imposées unilatéralement par le fournisseur dans les conditions générales de location.",
+    "date": "2026-12-18"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "RSS - Actualités CNIL",
+    "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+    "titre": "Validation par le CEPD des critères de certification sous-traitant de la CNIL",
+    "analyse": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l'article 10 du RGPD concernant le traitement des données d'infractions pénales. Il a également validé les critères de certification sous-traitant de la CNIL comme label européen de protection des données, renforçant l'harmonisation des exigences de conformité pour les prestataires.",
+    "impact": "Dans vos contrats SaaS et Cloud, vous pouvez désormais exiger ou valoriser cette certification européenne de sous-traitant pour objectiver la conformité RGPD de vos fournisseurs. Il convient d'intégrer cette référence dans les annexes de traitement des données (DPA) pour simplifier les audits de sécurité et de conformité.",
+    "date": "2026-12-18"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
     "titre": "Cyberattaque à la Direction générale du Trésor : enseignements pour la gestion des risques fournisseurs",
     "analyse": "La Direction générale du Trésor a subi une cyberattaque exploitant une faille critique dans un logiciel Microsoft, entraînant une suspension préventive de ses services. Cet incident illustre la matérialisation du risque tiers et des vulnérabilités logicielles, soumis aux exigences croissantes de signalement et de cybersécurité, notamment dans le cadre de la directive NIS2 et du règlement DORA pour les entités concernées. Il met en lumière l'exposition des infrastructures critiques face à des failles zero-day ou des correctifs non appliqués par les éditeurs ou infogérants.",
@@ -159,6 +177,15 @@
     "titre": "Gestion des vulnérabilités critiques de Curl : impacts sur les contrats IT",
     "analyse": "La découverte de multiples vulnérabilités dans l'outil Curl expose les infrastructures à des risques de déni de service, de compromission de données et de contournement des politiques de sécurité. Ces failles impactent directement la sécurité de la chaîne d'approvisionnement logicielle et des services Cloud ou SaaS tiers. En matière de cybersécurité, ces incidents soulignent l'importance du respect des obligations de due diligence et de maintien en conditions de sécurité par les prestataires, conformément aux exigences croissantes de la directive NIS2 et aux standards contractuels de type SecOps.",
     "impact": "Dans vos contrats SaaS, TMA et d'intégration, vérifiez les SLA de patch management et imposez l'obligation pour le fournisseur de notifier les vulnérabilités critiques (type CVE concernant Curl) dans les meilleurs délais. Assurez-vous que les coûts de remédiation et de mise à jour des composants open-source intégrés incombent au prestataire dans le cadre de sa garantie de conformité et de sécurité.",
+    "date": "2026-12-09"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+    "titre": "Gestion des vulnérabilités critiques F5 : enjeux de cybersécurité pour les contrats Cloud",
+    "analyse": "Le CERT-FR a émis une alerte concernant de multiples vulnérabilités critiques dans les produits F5, permettant notamment l'exécution de code arbitraire à distance et des atteintes à la confidentialité des données. Ces failles exposent les infrastructures hébergées à des risques majeurs de compromission, nécessitant une application rapide des correctifs de sécurité par les prestataires. Cette situation s'inscrit dans le cadre des obligations renforcées de gestion des risques en matière de cybersécurité, notamment sous l'égide de la directive NIS2.",
+    "impact": "Dans vos contrats SaaS, Cloud et d'infogérance, vérifiez la présence d'engagements stricts de mise à jour et de correction des failles (SLA de remédiation). Exigez une obligation d'information immédiate du fournisseur en cas de faille critique et auditez les clauses de responsabilité pour plafonnement disproportionné en cas d'incident de sécurité.",
     "date": "2026-12-09"
   },
   {
@@ -474,6 +501,15 @@
     "titre": "Vulnérabilités critiques dans Symfony : enjeux de sécurité logicielle",
     "analyse": "Des vulnérabilités majeures ont été identifiées dans le framework Symfony, exposant les systèmes à des risques de déni de service à distance, de fuite de données et de contournement des politiques de sécurité. Ces failles impactent directement la robustesse des applications hébergées. Les prestataires utilisant cette technologie doivent garantir la conformité de leurs solutions aux exigences de sécurité applicables.",
     "impact": "Dans vos contrats SaaS, TMA et de développement, vérifiez les engagements de niveau de service (SLA) relatifs aux délais de patch des composants open-source. Exigez une obligation stricte de remédiation rapide des failles critiques (SLA de correction) et l'auditabilité de la supply chain logicielle pour limiter le risque de rupture de service.",
+    "date": "2026-11-25"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+    "titre": "Gestion des vulnérabilités critiques VMware et impacts contractuels",
+    "analyse": "La découverte de vulnérabilités critiques dans les infrastructures VMware expose le groupe à des risques majeurs d'exécution de code à distance, d'élévation de privilèges et de déni de service. Ces failles impactent directement la sécurité des environnements cloud et SaaS hébergés, nécessitant une application diligente des correctifs par les fournisseurs dans le cadre des obligations de maintien en condition de sécurité. Cette situation met en lumière la responsabilité opérationnelle des prestataires IT au regard des engagements de niveau de service (SLA) et des standards de cybersécurité applicables.",
+    "impact": "Dans les contrats de services cloud, SaaS ou de TMA en cours de négociation, il convient de renforcer les clauses relatives aux délais de notification des failles de sécurité et aux correctifs d'urgence (patch management). Le gestionnaire de contrats doit veiller à l'intégration d'engagements fermes sur les temps de remédiation (RTO/RPO) et à l'inclusion de pénalités en cas de manquement aux obligations de sécurisation des solutions logicielles.",
     "date": "2026-11-25"
   },
   {
@@ -1761,42 +1797,6 @@
     "titre": "Transfert de brevets VR Sony vers Meta : implications IP pour les contrats IT",
     "analyse": "Le transfert de dizaines de brevets de réalité virtuelle, augmentée et mixte de Sony à Meta constitue une cession de droits de propriété industrielle. Cette opération relève des dispositions du Code de la propriété intellectuelle français (articles L.613-8 et suivants) concernant la transmission des brevets, stipulant les formalités requises pour l'opposabilité aux tiers. Elle matérialise un désengagement stratégique de Sony du marché de la VR, la propriété des innovations techniques étant désormais entre les mains de Meta. Pour Meta, cela renforce significativement son portefeuille de propriété intellectuelle dans un domaine technologique clé et concurrentiel.",
     "impact": "Pour les gestionnaires de contrats IT, cet exemple souligne l'importance cruciale des clauses de propriété intellectuelle dans tous les contrats (SaaS, Cloud, développement spécifique). Il est essentiel de vérifier la propriété et le périmètre des licences des technologies sous-jacentes à vos services et produits, notamment en cas de cession de brevets par le fournisseur. Anticipez les risques liés à la modification des portefeuilles IP des fournisseurs en assurant une clause de garantie d'éviction robuste et la pérennité de vos droits d'usage même après un éventuel transfert de propriété intellectuelle.",
-    "date": "2026-10-08"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/260659/chez-anthropic-haiku-5-5-prend-la-releve-des-petits-modeles-rapides/",
-    "titre": "Nouveau modèle Haiku 5.5 d'Anthropic : Implications contractuelles pour les services d'IA",
-    "analyse": "L'introduction du modèle d'IA Haiku 5.5 par Anthropic, présenté comme rapide et économique, soulève des enjeux juridiques essentiels pour les entreprises utilisatrices. En tant que système d'intelligence artificielle, il est soumis aux dispositions du Règlement (UE) 2024/1689 (AI Act), imposant des obligations en matière de transparence, de gestion des risques et de gouvernance des données. Des considérations relatives à la protection des données personnelles (RGPD) pour les données traitées et à la propriété intellectuelle des contenus générés par l'IA sont également primordiales.",
-    "impact": "Pour un gestionnaire de contrats IT, l'intégration de services basés sur Haiku 5.5 ou tout autre modèle d'IA doit être encadrée par des clauses contractuelles rigoureuses. Il est crucial d'exiger des garanties de conformité au Règlement (UE) 2024/1689 (AI Act) et au RGPD de la part du fournisseur, ainsi que des précisions sur l'attribution des droits de propriété intellectuelle sur les outputs de l'IA. Une vigilance s'impose également sur les clauses de responsabilité en cas de biais, d'erreur du modèle, et sur la clarté des modèles de tarification liés à l'usage de l'IA.",
-    "date": "2026-10-08"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/260489/cyberattaques-et-fuites-de-donnees-on-na-pas-vu-le-pire-affirme-vincent-strubel/",
-    "titre": "Renforcement de la cybersécurité : les impératifs de transparence et double authentification",
-    "analyse": "Les appels à renforcer la cybersécurité, la transparence et le retour d'expérience rejoignent les obligations légales existantes. L'Article 32 du Règlement Général sur la Protection des Données (RGPD - Règlement (UE) 2016/679) impose des mesures techniques et organisationnelles appropriées pour la sécurité des traitements. L'accent mis sur la double authentification obligatoire est une illustration concrète de ces exigences, visant à prévenir les violations de données et alignée sur les principes de la Directive NIS2.",
-    "impact": "Pour les gestionnaires de contrats IT, il est impératif d'intégrer des clauses robustes sur la cybersécurité dans les contrats SaaS, Cloud et TMA. Il convient d'exiger des fournisseurs la mise en œuvre de mesures de sécurité avancées, comme la double authentification obligatoire, et de définir des obligations claires en matière de transparence et de partage d'expérience en cas d'incident. Une vigilance particulière doit être portée aux clauses d'audit et de responsabilité en cas de faille de sécurité ou de non-respect de ces exigences.",
-    "date": "2026-10-08"
-  },
-  {
-    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
-    "source": "RSS - Actualités CNIL",
-    "link": "https://www.cnil.fr/fr/cloture-injonction-france-travail",
-    "titre": "France Travail : Clôture d'une injonction CNIL suite à mise en conformité RGPD",
-    "analyse": "La CNIL, autorité de contrôle des données personnelles, a clôturé par délibération du 23 septembre 2026 une injonction prononcée le 22 janvier 2026 à l'encontre de France Travail. Cette décision intervient suite à la mise en conformité de l'organisme, démontrant son respect des obligations du Règlement Général sur la Protection des Données (RGPD). La non-liquidation de l'astreinte initialement prévue souligne l'importance d'une réaction rapide et efficace pour éviter des sanctions pécuniaires en cas de manquement.",
-    "impact": "Cet événement rappelle l'impératif pour notre groupe d'assurer une conformité continue au RGPD et de répondre proactivement à toute sollicitation ou injonction des autorités de contrôle comme la CNIL. Pour les contrats IT, il est essentiel d'intégrer des clauses claires sur la protection des données et la gestion des incidents, notamment avec les fournisseurs SaaS et Cloud. Nous devons également veiller à ce que nos partenaires contractuels s'engagent à nous accompagner dans le respect de nos obligations en tant que responsable de traitement.",
-    "date": "2026-10-08"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1280/",
-    "titre": "Vulnérabilité critique dans Ceph : Risques d'exécution de code à distance et élévation de privilèges",
-    "analyse": "Cette vulnérabilité dans Ceph, permettant l'exécution de code arbitraire à distance et l'élévation de privilèges, constitue un risque majeur pour la sécurité des systèmes d'information. Elle impose une vigilance accrue quant à l'intégrité et la confidentialité des données traitées par les systèmes utilisant Ceph. Conformément à la Directive NIS2 (Directive (UE) 2022/2555), les entités concernées doivent mettre en œuvre des mesures techniques et organisationnelles appropriées pour gérer ces risques.",
-    "impact": "Pour les gestionnaires de contrats IT, cette vulnérabilité souligne la nécessité de vérifier si vos fournisseurs (SaaS, Cloud, TMA) utilisent Ceph et, le cas échéant, quelles sont leurs politiques de mise à jour et de gestion des vulnérabilités. Il est crucial d'inclure ou de renforcer dans les contrats des clauses relatives aux niveaux de service pour la correction des failles de sécurité et aux obligations d'information en cas d'incident. Une vigilance particulière s'impose lors des négociations pour garantir une responsabilité claire du fournisseur en cas de manquement entraînant une compromission.",
     "date": "2026-10-08"
   }
 ]
