@@ -20,6 +20,15 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
+    "titre": "Contentieux copyright contre OpenAI : nouveaux risques pour l'IA générative",
+    "analyse": "Le magazine Newsweek a introduit une action en justice aux États-Unis contre OpenAI pour violation de droits d'auteur, s'ajoutant aux multiples contentieux ciblant les fournisseurs d'intelligence artificielle générative. Cette procédure met en cause l'utilisation non autorisée de contenus protégés pour l'entraînement des modèles de langage. En droit européen, ces pratiques entrent notamment en collision avec les exceptions de fouille de textes et de données (TDM) prévues par la directive sur le droit d'auteur dans le marché unique numérique.",
+    "impact": "Dans le cadre de nos contrats SaaS intégrant des fonctionnalités d'IA générative, il convient de renforcer les garanties d'indemnisation fournisseur contre les recours en contrefaçon de tiers. Il est impératif d'auditer la provenance des données d'entraînement et de contractualiser une obligation de transparence et de conformité aux réglementations IP et AI Act.",
+    "date": "2026-12-18"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
     "titre": "Cyberattaque à la Direction générale du Trésor : enseignements pour la gestion des risques fournisseurs",
     "analyse": "La Direction générale du Trésor a subi une cyberattaque exploitant une faille critique dans un logiciel Microsoft, entraînant une suspension préventive de ses services. Cet incident illustre la matérialisation du risque tiers et des vulnérabilités logicielles, soumis aux exigences croissantes de signalement et de cybersécurité, notamment dans le cadre de la directive NIS2 et du règlement DORA pour les entités concernées. Il met en lumière l'exposition des infrastructures critiques face à des failles zero-day ou des correctifs non appliqués par les éditeurs ou infogérants.",
@@ -78,6 +87,24 @@
     "titre": "Mise en demeure de la DGFIP par la CNIL : rappels sur la sécurité des données",
     "analyse": "Faisant suite à des investigations sur des violations de données, la CNIL a prononcé une mise en demeure publique à l'encontre du ministère de l'action et des comptes publics afin d'assurer la sécurité des fichiers de la DGFIP. Cette décision rappelle l'obligation fondamentale pour les responsables de traitement de garantir un niveau de sécurité approprié aux risques, conformément aux principes du RGPD. La publicité de la mesure souligne la sévérité des autorités de contrôle en cas de faille de sécurité.",
     "impact": "Pour le gestionnaire de contrats IT, cet évènement renforce la nécessité d'exiger des fournisseurs Cloud et SaaS des engagements contractuels stricts en matière de chiffrement, de traçabilité et de notification des violations de données. Lors des négociations, il convient de veiller à ce que les SLAs de sécurité et les pénalités associées soient clairement définis et auditables. Le risque contractuel à anticiper réside dans la mise en cause de la responsabilité de l'entreprise en cas de sous-traitance défaillante.",
+    "date": "2026-12-10"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+    "titre": "Vulnérabilités critiques Xen : impacts sur la sécurité des environnements Cloud et SaaS",
+    "analyse": "La découverte de multiples vulnérabilités dans l'hyperviseur Xen expose les infrastructures hébergées à des risques d'élévation de privilèges, de déni de service et de compromission de la confidentialité des données. Dans le cadre de la directive NIS2 et des obligations de cybersécurité applicables aux opérateurs, ces failles nécessitent une traçabilité rigoureuse des correctifs appliqués par les fournisseurs de services cloud. L'absence de diligence dans la remédiation expose l'industriel à des manquements en matière de sécurité des réseaux et des systèmes d'information.",
+    "impact": "Vérifiez immédiatement les engagements de niveau de service (SLA) et les délais de correction (patch management) dans vos contrats Cloud et SaaS s'appuyant sur Xen. Assurez-vous que les clauses de réversibilité et de sécurité imposent une notification sans délai en cas d'incident critique, et engagez vos fournisseurs sur l'application rapide des correctifs correctifs de sécurité pour limiter le risque de responsabilité contractuelle.",
+    "date": "2026-12-10"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+    "titre": "Gestion des vulnérabilités critiques dans Apache HTTP Server et impacts contractuels",
+    "analyse": "La découverte de multiples vulnérabilités critiques (exécution de code à distance, élévation de privilèges, déni de service) au sein d'Apache HTTP Server expose les infrastructures du groupe à des risques cyber majeurs. Dans le cadre des exigences de cybersécurité renforcées, notamment par la directive NIS2 et les obligations de sécurisation des chaînes d'approvisionnement logicielles, ces failles nécessitent une action immédiate. Les éditeurs et prestataires intégrant cette brique logicielle engagent leur responsabilité contractuelle en cas de défaut de mise en conformité ou de patch correctif.",
+    "impact": "Vérifiez immédiatement les contrats de TMA et d'hébergement (SaaS/Cloud) pour identifier les composants tiers exposés et auditer le respect des SLA de correction des failles de sécurité. Exigez de vos fournisseurs l'application diligente des correctifs (patch management) et renforcez les clauses de réversibilité, de notification des incidents et de garantie de sécurité dans vos futures négociations.",
     "date": "2026-12-10"
   },
   {
@@ -1771,32 +1798,5 @@
     "analyse": "L'article rapporte une cyberattaque par déni de service (DDoS) ciblant une plateforme IT opérée par un prestataire. Bien que l'attaque ralentisse le service sans le compromettre à ce stade, de tels événements soulignent l'importance cruciale des clauses de sécurité et de disponibilité dans les contrats IT. En droit européen, des cadres comme la directive NIS2 (Directive (UE) 2022/2555), en vigueur depuis janvier 2023, imposent des obligations de cybersécurité et de notification d'incidents aux entités fournissant des services essentiels ou importants. Ces principes de résilience et de gestion des incidents sont des standards attendus pour les prestataires de services numériques, et les contrats de service (SaaS, Cloud, TMA) doivent refléter ces exigences.",
     "impact": "Pour un gestionnaire de contrats IT, cet incident met en lumière la nécessité de clauses robustes en matière de cybersécurité, de résilience et de gestion des incidents dans les contrats avec les fournisseurs (SaaS, Cloud, TMA). Il est crucial d'auditer les clauses de Service Level Agreement (SLA) pour s'assurer qu'elles définissent clairement les niveaux de disponibilité attendus, les mesures correctives en cas d'attaque (ex: plan de reprise d'activité, mesures de mitigation DDoS), ainsi que les pénalités applicables en cas de non-respect. Une vigilance particulière doit être portée aux clauses d'audit de sécurité et de reporting d'incidents, exigeant du fournisseur une notification rapide et détaillée de toute cyberattaque ou menace impactant le service.",
     "date": "2026-10-09"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1283/",
-    "titre": "Alertes Cybersécurité : Vulnérabilités critiques affectant les solutions Nextcloud – Implications pour nos contrats IT.",
-    "analyse": "La découverte par le CERT-FR de multiples vulnérabilités critiques dans les produits Nextcloud, incluant des risques d'élévation de privilèges, de déni de service à distance et d'atteinte à la confidentialité des données, met en lumière des failles potentielles dans la sécurité des traitements. Ces incidents sont directement pertinents au regard des exigences de l'Article 32 du Règlement Général sur la Protection des Données (RGPD) relatif à la sécurité du traitement des données personnelles. Pour les entités concernées, ces vulnérabilités imposent également une vigilance quant au respect des mesures de gestion des risques de cybersécurité prévues par l'Article 21 de la Directive NIS 2 (UE 2022/2555).",
-    "impact": "Les gestionnaires de contrats IT doivent impérativement vérifier les clauses de sécurité et de responsabilité des contrats impliquant des solutions Nextcloud ou des services basés sur celles-ci. Une attention particulière doit être portée aux engagements du fournisseur en matière de gestion des vulnérabilités, de déploiement des correctifs (patch management) et de gestion des incidents de sécurité (SLA pour le rétablissement du service et la notification des incidents). Il est crucial d'anticiper les risques contractuels liés à la non-conformité (RGPD, NIS 2) et d'assurer une couverture adéquate en cas de défaillance entraînant des interruptions de service ou des fuites de données.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Cybersécurité",
-    "source": "CERT-FR",
-    "link": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1284/",
-    "titre": "Alerte cybersécurité : Vulnérabilité critique Tenable et implications pour les contrats IT.",
-    "analyse": "La découverte d'une vulnérabilité critique permettant une exécution de code arbitraire à distance dans les produits Tenable soulève des questions sur les obligations de cybersécurité des fournisseurs de logiciels et de services. Dans le cadre de la Directive (UE) 2022/2555 (NIS2), les entités concernées doivent garantir un niveau élevé de gestion des risques de cybersécurité, ce qui inclut la sécurisation de la chaîne d'approvisionnement. L'exigence de réinstallation d'un composant après la mise à jour, signalée le 09 octobre 2026, souligne la criticité de la vulnérabilité et la nécessité d'une intervention proactive de la part des utilisateurs et, par extension, des prestataires de services managés.",
-    "impact": "Il est crucial de vérifier la présence de clauses claires concernant la gestion des vulnérabilités, les délais de correction (SLA) et les modalités d'application des correctifs par le fournisseur dans les contrats SaaS, Cloud ou de TMA. Les gestionnaires de contrats doivent anticiper les discussions sur la responsabilité du fournisseur en cas de non-respect de ces obligations et s'assurer que les procédures de déploiement des mises à jour, incluant les réinstallations spécifiques, sont bien définies et couvertes par les accords de service.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/260528/sony-transfere-ses-brevets-vr-a-meta-le-psvr2-en-phase-terminale/",
-    "titre": "Transfert de brevets VR Sony vers Meta : implications IP pour les contrats IT",
-    "analyse": "Le transfert de dizaines de brevets de réalité virtuelle, augmentée et mixte de Sony à Meta constitue une cession de droits de propriété industrielle. Cette opération relève des dispositions du Code de la propriété intellectuelle français (articles L.613-8 et suivants) concernant la transmission des brevets, stipulant les formalités requises pour l'opposabilité aux tiers. Elle matérialise un désengagement stratégique de Sony du marché de la VR, la propriété des innovations techniques étant désormais entre les mains de Meta. Pour Meta, cela renforce significativement son portefeuille de propriété intellectuelle dans un domaine technologique clé et concurrentiel.",
-    "impact": "Pour les gestionnaires de contrats IT, cet exemple souligne l'importance cruciale des clauses de propriété intellectuelle dans tous les contrats (SaaS, Cloud, développement spécifique). Il est essentiel de vérifier la propriété et le périmètre des licences des technologies sous-jacentes à vos services et produits, notamment en cas de cession de brevets par le fournisseur. Anticipez les risques liés à la modification des portefeuilles IP des fournisseurs en assurant une clause de garantie d'éviction robuste et la pérennité de vos droits d'usage même après un éventuel transfert de propriété intellectuelle.",
-    "date": "2026-10-08"
   }
 ]
