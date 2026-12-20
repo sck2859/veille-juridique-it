@@ -216,6 +216,15 @@
     "date": "2026-12-09"
   },
   {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+    "titre": "Gestion des vulnérabilités critiques sous Microsoft Windows : enjeux contractuels et cybersécurité",
+    "analyse": "La découverte de multiples vulnérabilités dans Microsoft Windows permet à des tiers malveillants d'exécuter du code à distance, d'élever leurs privilèges et de compromettre la confidentialité des données industrielles. Dans le cadre des contrats IT et Cloud, ces failles soulignent l'impératif de respecter les obligations légales et contractuelles en matière de sécurité des systèmes d'information, notamment les exigences de la directive NIS2 et les standards de cybersécurité applicables aux environnements logiciels critiques. Les éditeurs et prestataires infogérants doivent garantir une réactivité optimale dans le déploiement des correctifs de sécurité.",
+    "impact": "Vérifiez les SLAs de correction des failles de sécurité et les obligations de patch management dans vos contrats SaaS, TMA et Cloud. Assurez-vous que les clauses de réversibilité, de support et de maintenance incluent des engagements stricts de notification et de remédiation rapide face à ce type de vulnérabilité pour limiter le risque de violation de données.",
+    "date": "2026-12-09"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
@@ -1788,15 +1797,6 @@
     "titre": "Microsoft LiteBox : Nouvel OS open source pour renforcer la cybersécurité des systèmes IT",
     "analyse": "L'initiative Microsoft LiteBox propose un système d'exploitation bibliothèque open source visant à réduire la surface d'attaque des systèmes, en concentrant les appels d'applications. Bien que la solution soit technique, elle s'inscrit dans le contexte des enjeux de cybersécurité, cruciaux pour les systèmes d'information des groupes industriels. Cette approche est en lien avec les exigences de robustesse des systèmes et de réduction des risques, notamment celles prévues par la Directive (UE) 2022/2555 (NIS 2) concernant les mesures pour un niveau élevé commun de cybersécurité, applicables à nos entités et à nos sous-traitants critiques.",
     "impact": "Ce type d'innovation, axé sur la réduction de la surface d'attaque, doit inciter les gestionnaires de contrats IT à renforcer les clauses de sécurité logicielle et de résilience dans les contrats SaaS, Cloud et de TMA. Il est crucial d'interroger les fournisseurs sur leur stratégie d'intégration des nouvelles architectures de sécurité et leur capacité à limiter les vecteurs d'attaque de leurs solutions. Anticiper ces évolutions techniques permettra de négocier des engagements plus robustes en matière de cybersécurité et de gestion des risques contractuels liés aux incidents de sécurité.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/brief-article/attaque-par-deni-de-service-sur-la-plateforme-de-vote-pour-la-primaire-de-la-gauche/",
-    "titre": "Cyberattaque DDoS : Disponibilité et obligations de sécurité des prestataires IT",
-    "analyse": "L'article rapporte une cyberattaque par déni de service (DDoS) ciblant une plateforme IT opérée par un prestataire. Bien que l'attaque ralentisse le service sans le compromettre à ce stade, de tels événements soulignent l'importance cruciale des clauses de sécurité et de disponibilité dans les contrats IT. En droit européen, des cadres comme la directive NIS2 (Directive (UE) 2022/2555), en vigueur depuis janvier 2023, imposent des obligations de cybersécurité et de notification d'incidents aux entités fournissant des services essentiels ou importants. Ces principes de résilience et de gestion des incidents sont des standards attendus pour les prestataires de services numériques, et les contrats de service (SaaS, Cloud, TMA) doivent refléter ces exigences.",
-    "impact": "Pour un gestionnaire de contrats IT, cet incident met en lumière la nécessité de clauses robustes en matière de cybersécurité, de résilience et de gestion des incidents dans les contrats avec les fournisseurs (SaaS, Cloud, TMA). Il est crucial d'auditer les clauses de Service Level Agreement (SLA) pour s'assurer qu'elles définissent clairement les niveaux de disponibilité attendus, les mesures correctives en cas d'attaque (ex: plan de reprise d'activité, mesures de mitigation DDoS), ainsi que les pénalités applicables en cas de non-respect. Une vigilance particulière doit être portée aux clauses d'audit de sécurité et de reporting d'incidents, exigeant du fournisseur une notification rapide et détaillée de toute cyberattaque ou menace impactant le service.",
     "date": "2026-10-09"
   }
 ]
