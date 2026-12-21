@@ -2,6 +2,33 @@
   {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/",
+    "titre": "Incident de sécurité chez l'hébergeur alwaysdata : compromission de secrets et gestion des risques Cloud",
+    "analyse": "L'hébergeur français alwaysdata a subi une intrusion informatique ayant permis à un tiers d'accéder aux secrets et fichiers de configuration de ses clients, nécessitant un renouvellement urgent des clés API et mots de passe. Cet événement caractérise un incident de sécurité affectant la confidentialité des données et des environnements hébergés, notions centrales encadrées par le RGPD (Articles 32 et 33) et les exigences de cybersécurité des contrats de type Cloud et SaaS.",
+    "impact": "Pour le gestionnaire de contrats IT, cet incident rappelle l'importance de renforcer les clauses de réversibilité, de notification des failles de sécurité et de révision des SLA. Il convient de vérifier l'exactitude des garanties de chiffrement des données au repos (notamment les clés d'API et identifiants) et d'exiger des plans de remédiation rapides en cas de compromission chez le fournisseur.",
+    "date": "2026-12-21"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/275003/leclerc-carrefour-belgique-yotpo-vague-dattaques-sur-les-donnees-des-comptes-fidelite/",
+    "titre": "Vague d'attaques sur les comptes fidélité : vigilance accrue sur la sécurité des prestataires SaaS",
+    "analyse": "Les récentes attaques subies par des acteurs de la grande distribution et leur prestataire Yotpo mettent en lumière l'exposition des données personnelles des utilisateurs finaux via des services tiers. Ces incidents soulignent l'obligation pour le responsable de traitement de s'assurer de la conformité de ses sous-traitants aux exigences de sécurité du Règlement Général sur la Protection des Données (RGPD, notamment l'article 32 relatif à la sécurité du traitement). En cas de faille chez un tiers, la responsabilité du donneur d'ordre peut être mise en cause s'il est démontré un défaut de due diligence.",
+    "impact": "Lors de la négociation de contrats SaaS ou Cloud, renforcez systématiquement les clauses relatives à la sécurité de l'information et imposez des audits de sécurité réguliers ainsi qu'une obligation de notification d'incident dans des délais très stricts (ex: 24h). Veillez à contractualiser des engagements robustes sur la réversibilité et la traçabilité des accès aux API et bases de données partagées avec des tiers.",
+    "date": "2026-12-21"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "RSS - Actualités CNIL",
+    "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+    "titre": "Approbation de la certification européenne RGPD pour les sous-traitants par le CEPD",
+    "analyse": "Le Comité européen de la protection des données (CEPD) a validé un nouveau mécanisme de certification pour les sous-traitants, initié par la CNIL sur le fondement de l'article 42 du RGPD. Ce référentiel commun vise à attester officiellement de la conformité des prestataires aux exigences de protection des données imposées aux sous-traitants. Il constitue un standard européen unifié pour évaluer la fiabilité des fournisseurs sur le plan de la privacy.",
+    "impact": "Intégrez dès à présent cette certification dans vos grilles d'évaluation des fournisseurs SaaS et Cloud en tant qu'équivalence ou présomption de conformité à l'article 28 du RGPD. En phase de négociation, valorisez cette option pour alléger les audits de sécurité périodiques et demandez son obtention dans les clauses de réversibilité ou de mise en conformité.",
+    "date": "2026-12-21"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
     "titre": "Évolution du modèle économique de NVIDIA : transition vers la location et partage de revenus",
     "analyse": "NVIDIA envisage de remplacer la vente sèche de ses puces d'intelligence artificielle par un modèle locatif adossé à un partage de revenus. Cette réorientation stratégique vise initialement à encadrer les flux transfrontaliers, notamment vers la Chine, et à exercer un contrôle accru sur les usages finaux du matériel. Dans le cadre de l'écosystème numérique européen, ce type de structure contractuelle soulève des questions relatives au droit de la concurrence et à la conformité avec les réglementations encadrant l'utilisation des technologies d'IA.",
@@ -222,6 +249,15 @@
     "titre": "Gestion des vulnérabilités critiques sous Microsoft Windows : enjeux contractuels et cybersécurité",
     "analyse": "La découverte de multiples vulnérabilités dans Microsoft Windows permet à des tiers malveillants d'exécuter du code à distance, d'élever leurs privilèges et de compromettre la confidentialité des données industrielles. Dans le cadre des contrats IT et Cloud, ces failles soulignent l'impératif de respecter les obligations légales et contractuelles en matière de sécurité des systèmes d'information, notamment les exigences de la directive NIS2 et les standards de cybersécurité applicables aux environnements logiciels critiques. Les éditeurs et prestataires infogérants doivent garantir une réactivité optimale dans le déploiement des correctifs de sécurité.",
     "impact": "Vérifiez les SLAs de correction des failles de sécurité et les obligations de patch management dans vos contrats SaaS, TMA et Cloud. Assurez-vous que les clauses de réversibilité, de support et de maintenance incluent des engagements stricts de notification et de remédiation rapide face à ce type de vulnérabilité pour limiter le risque de violation de données.",
+    "date": "2026-12-09"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+    "titre": "Gestion des risques liés aux vulnérabilités critiques des produits Microsoft",
+    "analyse": "Le CERT-FR a émis une alerte concernant de multiples vulnérabilités dans les produits Microsoft, permettant une exécution de code à distance, un déni de service et un contournement des politiques de sécurité. Ces failles impactent directement la sécurité des infrastructures Cloud et SaaS. Dans le cadre de la directive NIS2 et des obligations de cybersécurité, ces incidents soulèvent la question de la conformité des environnements fournis par les tiers.",
+    "impact": "Vérifiez les SLAs de correction des failles de sécurité et les obligations de notification d'incidents dans vos contrats Cloud et SaaS avec Microsoft ou vos intégrateurs. Assurez-vous que les contrats TMA prévoient des délais d'intervention stricts (patch management) en cas d'alerte critique du CERT-FR pour limiter le risque de responsabilité contractuelle.",
     "date": "2026-12-09"
   },
   {
@@ -1761,42 +1797,6 @@
     "titre": "L'impact des agents IA sur la cybersécurité : implications pour les contrats IT",
     "analyse": "L'intégration croissante d'agents IA dans les stratégies de cybersécurité, qu'elles soient offensives ou défensives, soulève des questions juridiques cruciales. L'utilisation de ces technologies doit être conforme au Règlement (UE) 2024/1689 (AI Act), particulièrement si ces systèmes sont considérés à haut risque. Par ailleurs, la Directive (UE) 2022/2555 (NIS2) impose aux entités concernées de maîtriser les risques liés à la sécurité des systèmes d'information, ce qui inclut l'évaluation et l'encadrement des solutions IA. La protection des données traitées par ces agents IA doit également respecter les principes du Règlement (UE) 2016/679 (RGPD).",
     "impact": "Les gestionnaires de contrats IT doivent intégrer des clauses spécifiques concernant l'usage d'IA par les fournisseurs de services de cybersécurité. Il est essentiel d'exiger des garanties de conformité avec l'AI Act, NIS2 et le RGPD pour l'ensemble des systèmes d'IA utilisés, y compris les agents d'attaque et de défense. Une vigilance particulière s'impose sur les clauses de responsabilité en cas d'incident de sécurité impliquant une IA, et sur les droits d'audit des systèmes pour s'assurer de leur bonne configuration et du respect des obligations légales et contractuelles.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/260921/michelangelus-la-police-qui-sinspirait-de-lecriture-manuscrite-de-michel-ange/",
-    "titre": "Création de polices de caractères : enjeux de propriété intellectuelle et contrats de développement",
-    "analyse": "L'article traite de la création sur commande d'une police de caractères, un actif numérique relevant de la propriété intellectuelle. En France, une police de caractères peut bénéficier de la protection par le droit d'auteur en tant qu'œuvre graphique, à condition de présenter un caractère original reflétant la personnalité de son auteur (Article L. 112-1 du Code de la Propriété Intellectuelle). Le contrat de commande doit donc impérativement prévoir les modalités de cession ou de concession des droits d'auteur sur cette création, conformément aux Articles L. 131-1 et suivants du CPI, en détaillant précisément l'étendue des droits transférés et l'exploitation autorisée.",
-    "impact": "Lors de la commande de développements spécifiques (logiciels, interfaces, actifs graphiques), assurez-vous que les clauses de propriété intellectuelle du contrat de service prévoient une cession explicite et exhaustive de tous les droits d'auteur sur les livrables, y compris les éléments graphiques et les polices. Soyez vigilant sur l'étendue des droits cédés : assurez-vous qu'ils couvrent toutes les exploitations envisagées par notre groupe (interne, intégration dans nos produits, commercialisation). L'absence ou l'imprécision de ces clauses représente un risque majeur d'exploitation illicite et de litiges futurs avec le prestataire.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/260763/anthropic-interdit-de-torturer-claude/",
-    "titre": "Cadre contractuel des services d'IA : Anthropic précise l'interdiction des usages malveillants",
-    "analyse": "Anthropic mettra en œuvre de nouvelles Conditions Générales d'Utilisation (CGU) le 12 novembre, interdisant explicitement la « torture » ou les usages abusifs de son modèle d'IA, Claude. Cette initiative souligne la prérogative des fournisseurs de services d'intelligence artificielle de définir contractuellement les limites et les usages acceptables de leurs technologies. Bien que le statut juridique des IA n'implique ni droits ni sentiments, ces CGU visent à promouvoir une utilisation éthique et responsable, complétant les cadres réglementaires existants tels que le Règlement (UE) 2024/1689 (AI Act).",
-    "impact": "Les gestionnaires de contrats IT doivent impérativement revoir les Conditions Générales d'Utilisation des fournisseurs de services d'IA (SaaS, Cloud) afin d'identifier les clauses relatives aux usages prohibés ou aux politiques d'utilisation acceptable (AUP). Il est crucial de s'assurer que les pratiques internes d'utilisation des outils d'IA sont en parfaite conformité avec ces stipulations pour éviter toute rupture de service ou pénalité contractuelle. Lors des négociations, veillez à clarifier les définitions des usages abusifs et les conséquences d'un non-respect.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
-    "source": "RSS - Actualités CNIL",
-    "link": "https://www.cnil.fr/fr/ril-2026",
-    "titre": "CNIL 2026 : Protection des Données et Technologies Émergentes, Impacts Contractuels IT",
-    "analyse": "Les \"Rencontres Informatique & Libertés\" du 29 septembre 2026, organisées par la CNIL, ont mis en lumière l'importance de la protection des données face aux nouvelles technologies, notamment les lunettes connectées, ainsi que le rôle dissuasif des sanctions. Ces discussions rappellent les obligations découlant du Règlement Général sur la Protection des Données (RGPD) en matière de conception des systèmes et de gestion des risques liés aux traitements de données personnelles. L'essor de ces technologies implique une vigilance particulière quant à l'application des principes de \"privacy by design\" et de \"privacy by default\" exigés par le RGPD.",
-    "impact": "Pour les gestionnaires de contrats IT, il est impératif d'intégrer des clauses solides sur la conformité au RGPD et, le cas échéant, au Règlement (UE) 2024/1689 (AI Act) pour les solutions impliquant des technologies émergentes ou des traitements de données sensibles. Lors des négociations avec les fournisseurs de SaaS, Cloud ou de services de consulting, une attention particulière doit être portée à leurs engagements en matière de protection des données, de sécurité et de gestion des risques pour prévenir toute exposition à des sanctions de la CNIL. Cela inclut la diligence raisonnable sur la capacité du fournisseur à respecter les obligations de \"privacy by design\" pour tout nouveau déploiement technologique.",
-    "date": "2026-10-09"
-  },
-  {
-    "categorie": "Droit de l'IT & Numérique",
-    "source": "Next - Flux Complet",
-    "link": "https://next.ink/brief-article/microsoft-livre-une-ebauche-de-litebox-un-systeme-dexploitation-bibliotheque/",
-    "titre": "Microsoft LiteBox : Nouvel OS open source pour renforcer la cybersécurité des systèmes IT",
-    "analyse": "L'initiative Microsoft LiteBox propose un système d'exploitation bibliothèque open source visant à réduire la surface d'attaque des systèmes, en concentrant les appels d'applications. Bien que la solution soit technique, elle s'inscrit dans le contexte des enjeux de cybersécurité, cruciaux pour les systèmes d'information des groupes industriels. Cette approche est en lien avec les exigences de robustesse des systèmes et de réduction des risques, notamment celles prévues par la Directive (UE) 2022/2555 (NIS 2) concernant les mesures pour un niveau élevé commun de cybersécurité, applicables à nos entités et à nos sous-traitants critiques.",
-    "impact": "Ce type d'innovation, axé sur la réduction de la surface d'attaque, doit inciter les gestionnaires de contrats IT à renforcer les clauses de sécurité logicielle et de résilience dans les contrats SaaS, Cloud et de TMA. Il est crucial d'interroger les fournisseurs sur leur stratégie d'intégration des nouvelles architectures de sécurité et leur capacité à limiter les vecteurs d'attaque de leurs solutions. Anticiper ces évolutions techniques permettra de négocier des engagements plus robustes en matière de cybersécurité et de gestion des risques contractuels liés aux incidents de sécurité.",
     "date": "2026-10-09"
   }
 ]
