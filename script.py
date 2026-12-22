@@ -58,7 +58,6 @@ CATEGORIES = {
     ],
     "Droit des contrats": [
         "https://www.village-justice.com/articles/spip.php?page=backend",
-        "https://www.dalloz-actualite.fr/actualites/feed.xml",  # toutes matières
     ],
     "AI Act & Intelligence artificielle": [
         "https://artificialintelligenceact.eu/feed/",
