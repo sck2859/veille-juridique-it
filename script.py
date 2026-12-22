@@ -35,7 +35,7 @@ MAX_ARTICLES_STORED = 5000      # taille max de l'historique conservé dans arti
 MAX_ARTICLES_SHOWN = 400        # nb de fiches affichées dans index.html (page rapide)
 MAX_NEW_PER_CATEGORY = 3        # max de nouvelles fiches PAR catégorie et par matinée
 QUOTA_HOURS = 18                # durée sur laquelle ce maximum est compté (plusieurs passages)
-MAX_AGE_DAYS = 45               # on ignore les articles plus anciens
+MAX_AGE_DAYS = 365              # on ignore les articles plus anciens
 MAX_ENTRIES_PER_FEED = 8        # nb d'entrées récentes regardées par flux
 SECONDS_BETWEEN_CALLS = 5       # Gemini gratuit : 15 demandes par minute au maximum
 RETRY_WAITS = [30, 60]          # attentes avant de réessayer si Gemini est saturé
@@ -58,9 +58,10 @@ CATEGORIES = {
     ],
     "Droit des contrats": [
         "https://www.village-justice.com/articles/spip.php?page=backend",
+        "https://www.dalloz-actualite.fr/actualites/feed.xml",  # toutes matières
     ],
     "AI Act & Intelligence artificielle": [
-        "https://artificialintelligenceact.substack.com/feed",
+        "https://artificialintelligenceact.eu/feed/",
         "https://digital-strategy.ec.europa.eu/fr/taxonomy/term/119/feed",
     ],
     "Droit des Affaires & Sociétés (SA)": [
@@ -68,11 +69,11 @@ CATEGORIES = {
         "https://larevue.squirepattonboggs.com/feed/",
     ],
     "Fiscalité & Facturation Électronique": [
-        "https://www.economie.gouv.fr/rss.xml",
         "https://bofip.impots.gouv.fr/bofip/ext/rss/actus-rss.xml?maxR=10&maxJ=14",
     ],
     "Droit Européen & Compliance (RGPD / AI Act)": [
         "https://www.cnil.fr/fr/rss.xml",
+        "https://www.edpb.europa.eu/feed/news_en",
     ],
     "Propriété Intellectuelle (industrielle & intellectuelle)": [
         "https://www.inpi.fr/rss.xml",
@@ -139,8 +140,8 @@ def load_ignored():
 
 
 def save_ignored(ignored):
-    # au-delà de 6 mois, l'article n'est de toute façon plus dans les flux récents
-    limit = (datetime.now(timezone.utc) - timedelta(days=180)).strftime("%Y-%m-%d")
+    # plus vieux que MAX_AGE_DAYS : l'article ne sera de toute façon plus proposé
+    limit = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS + 30)).strftime("%Y-%m-%d")
     ignored = {link: day for link, day in ignored.items() if day >= limit}
     with open(IGNORED_FILE, "w", encoding="utf-8") as f:
         json.dump(ignored, f, ensure_ascii=False, indent=2)
