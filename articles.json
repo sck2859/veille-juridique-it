@@ -1,5 +1,49 @@
 [
   {
+    "categorie": "Cybersécurité",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
+    "titre": "Gestion des risques de cyberattaques et fuites de données massives",
+    "analyse": "L'année 2026 est marquée par une recrudescence des cyberattaques et des exfiltrations massives de données personnelles, illustrant la difficulté pour les organisations de mesurer l'impact réel des compromissions. Face à ces incidents, le respect des obligations de notification aux autorités et aux personnes concernées, telles que prévues par le Règlement Général sur la Protection des Données (RGPD), demeure un impératif légal strict. De surcroît, le renforcement de la directive NIS2 impose aux opérateurs essentiels et importants des standards élevés de sécurité des réseaux et des systèmes d'information.",
+    "impact": "Dans le cadre de la gestion de vos contrats IT (SaaS, Cloud, TMA), veillez à renforcer systématiquement les clauses relatives aux SLAs de sécurité, aux obligations de notification d'incidents dans les 24 à 48 heures, ainsi qu'aux audits de sécurité réguliers. Assurez-vous également que les plafonds de responsabilité des fournisseurs pour fuite de données soient dissociés du plafond général et adaptés au risque réel de compromission.",
+    "date": "2026-12-23",
+    "ajout": "2026-12-23T17:16:10+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "Propriété Intellectuelle (industrielle & intellectuelle)",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/",
+    "titre": "Grammarly : accord amiable à 3,5 millions de dollars pour exploitation non consentie de droits d'auteur par l'IA",
+    "analyse": "Grammarly a conclu un accord transactionnel de 3,5 millions de dollars pour indemniser des auteurs dont les noms et textes ont été exploités sans consentement ni rémunération par ses fonctionnalités d'intelligence artificielle. Cette affaire illustre les risques contentieux liés à l'utilisation non autorisée de données protégées par la propriété intellectuelle pour l'entraînement ou le fonctionnement des modèles génératifs. Elle rappelle que l'exploitation d'œuvres par des systèmes d'IA sans licence valide expose les fournisseurs à des recours pécuniaires majeurs pour contrefaçon et atteinte aux droits de la personnalité.",
+    "impact": "Dans vos contrats SaaS ou d'IA, exigez des garanties expresses du fournisseur quant à la licéité des données d'entraînement et des contenus générés. Intégrez des clauses d'indemnisation robuste couvrant spécifiquement les actions en contrefaçon ou en violation de droits de propriété intellectuelle intentées par des tiers.",
+    "date": "2026-12-23",
+    "ajout": "2026-12-23T17:17:16+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "AI Act & Intelligence artificielle",
+    "source": "Intelligence artificielle",
+    "link": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+    "titre": "Conclusions du Bureau de l'IA sur la robotique et l'IA aux frontières",
+    "analyse": "Le Bureau européen de l'IA a publié les conclusions d'un document de positionnement issu du projet GRAIL, portant sur l'IA physique et la robotique. Cette initiative s'inscrit dans le cadre du renforcement de la compétitivité et de l'autonomie stratégique de l'Union européenne dans les technologies d'intelligence artificielle avancées. L'analyse découle d'un atelier d'experts de haut niveau évaluant les applications de l'IA aux frontières, soumises aux exigences du Règlement (UE) 2024/1689 (AI Act).",
+    "impact": "Pour les gestionnaires de contrats IT, ce type de positionnement institutionnel rappelle l'importance de surveiller l'évolution des lignes directrices sur l'IA à haut risque et l'IA physique. Lors de la négociation de contrats portant sur des solutions robotiques ou des systèmes d'IA avancés, il conviendra d'anticiper l'évolution des exigences de conformité technique et de traçabilité imposées aux fournisseurs.",
+    "date": "2026-12-23",
+    "ajout": "2026-12-23T17:20:01+00:00",
+    "flux": "AI Act & Intelligence artificielle"
+  },
+  {
+    "categorie": "Fiscalité & Facturation Électronique",
+    "source": "BOFiP-Impôts - Actualités",
+    "link": "https://bofip.impots.gouv.fr/bofip/15242-PGP.html/ACTU-2026-00180",
+    "titre": "TVA et interfaces électroniques : précisions du BOFiP sur les diligences des fournisseurs",
+    "analyse": "Le BOFiP-Impôts a publié le 16 décembre 2026 un rescrit (identifiant ACTU-2026-00180) détaillant les diligences raisonnables attendues des interfaces électroniques facilitatrices. Ces précisions concernent la vérification du lieu d'établissement réel du fournisseur sous-jacent dans le cadre de la facturation et de la collecte de la TVA. L'administration fiscale clarifie ainsi le niveau de preuve requis pour sécuriser la chaîne de facturation en ligne.",
+    "impact": "Pour les contrats SaaS et Cloud impliquant des plateformes ou marketplaces tierces, veillez à auditer les procédures de vérification d'établissement des fournisseurs. Il convient d'introduire des garanties contractuelles exigeant que le prestataire documente ces diligences pour prévenir tout risque de mise en cause solidaire de la TVA.",
+    "date": "2026-12-23",
+    "ajout": "2026-12-23T17:22:33+00:00",
+    "flux": "Fiscalité & Facturation Électronique"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/",
@@ -52,6 +96,39 @@
     "analyse": "Le magazine Newsweek a introduit une action en justice aux États-Unis contre OpenAI pour violation de droits d'auteur, s'ajoutant aux multiples contentieux ciblant les fournisseurs d'intelligence artificielle générative. Cette procédure met en cause l'utilisation non autorisée de contenus protégés pour l'entraînement des modèles de langage. En droit européen, ces pratiques entrent notamment en collision avec les exceptions de fouille de textes et de données (TDM) prévues par la directive sur le droit d'auteur dans le marché unique numérique.",
     "impact": "Dans le cadre de nos contrats SaaS intégrant des fonctionnalités d'IA générative, il convient de renforcer les garanties d'indemnisation fournisseur contre les recours en contrefaçon de tiers. Il est impératif d'auditer la provenance des données d'entraînement et de contractualiser une obligation de transparence et de conformité aux réglementations IP et AI Act.",
     "date": "2026-12-18"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "EDPB News",
+    "link": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+    "titre": "Bilan de l'EDPB : focus sur le RGPD, l'IA générative et l'harmonisation transfrontalière",
+    "analyse": "Dans son message de fin d'année, l'EDPB (Comité européen de la protection des données) dresse le bilan de son action en faveur d'une application cohérente du RGPD (Règlement UE 2016/679) face aux défis technologiques. L'autorité rappelle la publication de lignes directrices majeures portant notamment sur le web scraping lié à l'intelligence artificielle générative, l'anonymisation et la blockchain. Par ailleurs, le Tribunal de l'Union européenne a confirmé pour la première fois la compétence de l'EDPB pour ordonner des mesures pan-européennes dans des circonstances spécifiques.",
+    "impact": "Pour vos contrats IT (SaaS, Cloud, IA), veillez à intégrer des clauses robustes garantissant la conformité RGPD des fournisseurs, notamment en matière de traitement des données par des modèles d'IA générative et de traçabilité des flux transfrontaliers. Soyez vigilants sur les engagements de réversibilité et d'auditabilité face au risque de sanctions harmonisées à l'échelle européenne.",
+    "date": "2026-12-18",
+    "ajout": "2026-12-23T17:23:22+00:00",
+    "flux": "Droit Européen & Compliance (RGPD / AI Act)"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "EDPB News",
+    "link": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+    "titre": "Sanction RGPD de 2,7 M€ contre DPD Poland : vigilance sur la chaîne de sous-traitance",
+    "analyse": "L'autorité polonaise de protection des données a infligé une amende de 2 728 232 € à DPD Poland pour violation des articles 5, 28, 29 et 32 du RGPD. Les manquements constatés portent sur l'absence d'accords de traitement des données (DPA) avec les transporteurs externes, des procédures d'habilitation automatisées non conformes et des failles dans la sécurité des traitements.",
+    "impact": "Lors de la rédaction de vos contrats SaaS, Cloud ou de prestations logistiques/services, auditez systématiquement la chaîne de sous-traitance en cascade pour exiger la signature de DPA conformes (art. 28 RGPD). Soyez particulièrement vigilants sur les mécanismes d'habilitation et de contrôle des accès aux données, en proscrivant les validations automatisées sans supervision réelle du responsable de traitement.",
+    "date": "2026-12-17",
+    "ajout": "2026-12-23T17:23:42+00:00",
+    "flux": "Droit Européen & Compliance (RGPD / AI Act)"
+  },
+  {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "EDPB News",
+    "link": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+    "titre": "Sanction de l'APD polonaise pour défaut de notification de violation de données",
+    "analyse": "L'autorité polonaise de protection des données a prononcé une amende administrative à l'encontre d'un responsable de traitement pour manquement à l'obligation de notification d'une violation de données personnelles, en violation de l'article 33 du RGPD. La décision rappelle que ni le faible nombre de personnes concernées (une seule personne) ni la nature des données divulguées ne dispensent le responsable du traitement d'évaluer rigoureusement le risque pour les droits et libertés des individus, même dans le cadre de l'exécution d'un contrat de gestion avec un tiers.",
+    "impact": "Pour le gestionnaire de contrats IT, ce cas illustre l'importance critique de maintenir des procédures strictes de notification d'incidents dans les accords de sous-traitance (DPA). Lors des négociations avec des fournisseurs gérant des données personnelles, il convient de s'assurer que les délais de remontée d'information contractuels permettent au groupe de respecter l'obligation légale de notification sous 72 heures, et ce, quelle que soit la criticité apparente de la fuite.",
+    "date": "2026-12-17",
+    "ajout": "2026-12-23T17:23:59+00:00",
+    "flux": "Droit Européen & Compliance (RGPD / AI Act)"
   },
   {
     "categorie": "Droit de l'IT & Numérique",
@@ -133,6 +210,39 @@
     "analyse": "La découverte de multiples vulnérabilités critiques (exécution de code à distance, élévation de privilèges, déni de service) au sein d'Apache HTTP Server expose les infrastructures du groupe à des risques cyber majeurs. Dans le cadre des exigences de cybersécurité renforcées, notamment par la directive NIS2 et les obligations de sécurisation des chaînes d'approvisionnement logicielles, ces failles nécessitent une action immédiate. Les éditeurs et prestataires intégrant cette brique logicielle engagent leur responsabilité contractuelle en cas de défaut de mise en conformité ou de patch correctif.",
     "impact": "Vérifiez immédiatement les contrats de TMA et d'hébergement (SaaS/Cloud) pour identifier les composants tiers exposés et auditer le respect des SLA de correction des failles de sécurité. Exigez de vos fournisseurs l'application diligente des correctifs (patch management) et renforcez les clauses de réversibilité, de notification des incidents et de garantie de sécurité dans vos futures négociations.",
     "date": "2026-12-10"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+    "titre": "Vulnérabilités critiques Palo Alto Networks : impacts sur les contrats SaaS et Cloud",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités dans les produits Palo Alto Networks, permettant notamment l'exécution de code à distance, des dénis de service et des atteintes à la confidentialité des données. Ces failles exposent les infrastructures hébergées et les services managés à des risques opérationnels majeurs. En cas de défaillance de sécurité, la responsabilité du fournisseur peut être engagée au titre de ses obligations de sécurité et de délivrance.",
+    "impact": "Vérifiez que vos contrats Cloud, SaaS et de TMA intègrent des engagements stricts de patching correctif à réception des alertes CERT-FR (SLA de remédiation). Renforcez les clauses de notification d'incidents de sécurité et auditez la couverture des risques cyber par l'assurance responsabilité civile professionnelle du fournisseur.",
+    "date": "2026-12-10",
+    "ajout": "2026-12-23T17:17:59+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+    "titre": "Vulnérabilités critiques dans Traefik : impacts sur les obligations de sécurité",
+    "analyse": "Des vulnérabilités multiples ont été identifiées dans Traefik, permettant le contournement des politiques de sécurité. Ces failles exposent les architectures cloud et les passerelles API du groupe à des risques d'intrusion et de compromission des flux de données. Elles rappellent l'obligation pour les prestataires de maintenir un haut niveau de cybersécurité conformément aux standards du marché et aux réglementations applicables.",
+    "impact": "Vérifiez que les contrats SaaS, Cloud et TMA intègrent des engagements stricts de correction des vulnérabilités (SLA de patching) et une obligation de notification sans délai des failles de sécurité. Assurez-vous que la responsabilité du fournisseur est engagée en cas de défaillance de ses composants logiciels tiers.",
+    "date": "2026-12-10",
+    "ajout": "2026-12-23T17:18:07+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+    "titre": "Vulnérabilité critique CVE-2026-131530 dans Cisco Secure Email Gateway",
+    "analyse": "Le CERT-FR a publié une alerte concernant une vulnérabilité critique référencée CVE-2026-131530 affectant Cisco Secure Email Gateway, permettant une exécution de code arbitraire à distance et faisant l'objet d'une exploitation active. L'éditeur fournit des indicateurs de compromission afin d'identifier d'éventuelles intrusions sur les infrastructures concernées. Ce type d'incident engage la responsabilité des fournisseurs et met en lumière les obligations de diligence en matière de sécurité des réseaux.",
+    "impact": "Vérifiez immédiatement auprès de vos fournisseurs si les solutions Cisco Secure Email Gateway sont déployées dans votre écosystème SaaS ou Cloud, et exigez l'application rapide des correctifs. Assurez-vous dans vos contrats IT que les SLAs de sécurité et les obligations de notification en cas d'incident ou de faille zero-day activement exploitée sont strictement respectés.",
+    "date": "2026-12-10",
+    "ajout": "2026-12-23T17:18:16+00:00",
+    "flux": "Cybersécurité"
   },
   {
     "categorie": "Droit de l'IT & Numérique",
@@ -313,6 +423,17 @@
     "analyse": "L'ANSSI souligne l'utilisation massive de logiciels open source au sein des organisations malgré une absence fréquente de gouvernance formalisée pour en piloter les risques. L'agence recommande de structurer une stratégie dédiée, de renforcer l'expertise interne et de clarifier les responsabilités associées à ces composants. Cette démarche s'inscrit dans un contexte réglementaire accru en matière de cybersécurité, notamment sous l'impulsion de la directive NIS2.",
     "impact": "Dans vos contrats SaaS, Cloud ou de tierce maintenance applicative (TMA), veillez à imposer aux fournisseurs une obligation de transparence sur l'utilisation de composants open source et de leurs dépendances. Intégrez des clauses exigeant un audit régulier des vulnérabilités, le respect des licences associées et l'obligation de patcher rapidement les failles de sécurité identifiées dans ces briques logicielles.",
     "date": "2026-12-07"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "La Revue",
+    "link": "https://larevue.squirepattonboggs.com/digital-fairness-act-lue-prevoit-de-nouvelles-regles-applicables-aux-pratiques-commerciales-numeriques-visant-les-consommateurs-de-lue.html",
+    "titre": "Proposition de Digital Fairness Act par la Commission européenne",
+    "analyse": "Le 11 novembre 2026, la Commission européenne a publié sa proposition de Règlement sur l'équité numérique (Digital Fairness Act, DFA). Ce texte vise à renforcer la régulation des pratiques commerciales numériques ciblant les consommateurs de l'Union européenne en adaptant le cadre existant. Cette initiative législative s'inscrit dans la continuité de la stratégie européenne de mise en conformité des plateformes et services numériques.",
+    "impact": "En tant que gestionnaire de contrats IT, il convient de suivre l'évolution de ce projet de règlement s'il s'applique indirectement aux solutions B2B2C commercialisées par le groupe. Aucun changement immédiat de clause contractuelle n'est requis à ce stade, mais une veille sur les futures obligations de transparence s'avère nécessaire pour les contrats B2C.",
+    "date": "2026-12-07",
+    "ajout": "2026-12-23T17:21:13+00:00",
+    "flux": "Droit des Affaires & Sociétés (SA)"
   },
   {
     "categorie": "Droit de l'IT & Numérique",
@@ -601,6 +722,28 @@
     "analyse": "Le CERT-FR a signalé de multiples vulnérabilités dans les produits Mitel, permettant l'exécution de code à distance, des dénis de service et des atteintes à la confidentialité des données. Ces failles exposent les infrastructures hébergeant ces solutions à des risques majeurs de compromission, nécessitant une application rapide des correctifs de sécurité. Dans le cadre de la directive NIS2 et des obligations de cybersécurité applicables aux opérateurs, la maîtrise de la chaîne d'approvisionnement logicielle est un impératif de conformité.",
     "impact": "Pour les contrats IT en cours, vérifiez l'utilisation de solutions Mitel et exigez du fournisseur une remédiation rapide conformément aux engagements de niveau de service (SLA) de sécurité. En phase de négociation, renforcez les clauses de réversibilité, les délais maximaux de notification des failles et d'application des correctifs critiques, ainsi que la responsabilité du fournisseur en cas de manquement à la sécurité.",
     "date": "2026-11-19"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "La Revue",
+    "link": "https://larevue.squirepattonboggs.com/le-kids-act-europeen-de-la-moderation-des-services-numeriques-a-des-exigences-de-securite-claires-des-leur-conception.html",
+    "titre": "Impact du projet de KIDS Act européen sur la sécurité et la conception des services numériques",
+    "analyse": "La Commission européenne a adopté le 17 septembre 2026 une proposition de règlement dite KIDS Act, visant à renforcer la modération des services numériques et à imposer des exigences strictes de sécurité dès la conception (privacy by design). Ce texte renforce les obligations en matière de vérification de l'âge et de protection des données pour les services en ligne. Il s'inscrit dans le prolongement de l'arsenal réglementaire européen encadrant le numérique.",
+    "impact": "Pour vos contrats IT, cette réglementation impose d'anticiper l'intégration d'exigences accrues de conformité et de sécurité dès la phase de conception (design) auprès de vos fournisseurs de services cloud et SaaS. Il conviendra d'introduire des clauses spécifiques garantissant la mise en conformité continue des solutions fournies avec les exigences du KIDS Act et d'engager la responsabilité du prestataire en cas de manquement.",
+    "date": "2026-11-18",
+    "ajout": "2026-12-23T17:21:33+00:00",
+    "flux": "Droit des Affaires & Sociétés (SA)"
+  },
+  {
+    "categorie": "AI Act & Intelligence artificielle",
+    "source": "EU Artificial Intelligence Act",
+    "link": "https://artificialintelligenceact.eu/prohibited-ai-practices-under-the-ai-act/",
+    "titre": "Interdiction des pratiques d'IA à haut risque selon l'AI Act",
+    "analyse": "Depuis le 2 février 2025, l'article 5 du Règlement (UE) 2024/1689 (AI Act) interdit huit catégories de pratiques d'IA présentant un risque inacceptable pour les droits fondamentaux. Deux interdictions supplémentaires ont ensuite été ajoutées par le Digital Omnibus pour s'appliquer à compter du 2 décembre 2026, renforçant le cadre répressif européen en la matière.",
+    "impact": "Dans le cadre de la gestion de contrats SaaS ou Cloud intégrant des fonctionnalités d'IA, veillez à auditer les solutions fournisseurs pour exclure toute IA aux pratiques prohibées. Introduisez des garanties contractuelles et des clauses de conformité à l'AI Act afin de prémunir le groupe contre les risques de sanctions et de résiliation de service.",
+    "date": "2026-11-13",
+    "ajout": "2026-12-23T17:19:19+00:00",
+    "flux": "AI Act & Intelligence artificielle"
   },
   {
     "categorie": "Droit de l'IT & Numérique",
@@ -1449,6 +1592,17 @@
     "date": "2026-10-16"
   },
   {
+    "categorie": "Droit des contrats",
+    "source": "La Revue",
+    "link": "https://larevue.squirepattonboggs.com/the-new-2026-icc-arbitration-rules-what-changed-what-remained-and-why-it-matters.html",
+    "titre": "Entrée en vigueur du nouveau Règlement d'arbitrage de la CCI en juin 2026",
+    "analyse": "La version actualisée des Règles d'arbitrage de la Chambre de Commerce Internationale (CCI) est entrée en vigueur le 1er juin 2026, s'inscrivant dans la continuité des révisions de 2017 et 2021 qui avaient notamment introduit la procédure accélérée. Ce règlement régit le règlement des litiges commerciaux internationaux par voie d'arbitrage institutionnel. Il vise à renforcer l'efficacité, la prévisibilité et la célérité des procédures arbitrales complexes.",
+    "impact": "Pour vos contrats IT stratégiques (SaaS, Cloud, TMA), il convient de revoir les clauses de résolution des litiges et de compromis d'arbitrage pour y intégrer la référence à ce nouveau règlement 2026 de la CCI. Soyez vigilants lors des négociations fournisseurs sur l'application des procédures accélérées et l'optimisation des coûts et délais en cas de contentieux transfrontalier.",
+    "date": "2026-10-16",
+    "ajout": "2026-12-23T17:22:01+00:00",
+    "flux": "Droit des Affaires & Sociétés (SA)"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/youtube-music-etiquete-a-son-tour-les-chansons-generees-par-ia/",
@@ -1798,5 +1952,27 @@
     "analyse": "L'intégration croissante d'agents IA dans les stratégies de cybersécurité, qu'elles soient offensives ou défensives, soulève des questions juridiques cruciales. L'utilisation de ces technologies doit être conforme au Règlement (UE) 2024/1689 (AI Act), particulièrement si ces systèmes sont considérés à haut risque. Par ailleurs, la Directive (UE) 2022/2555 (NIS2) impose aux entités concernées de maîtriser les risques liés à la sécurité des systèmes d'information, ce qui inclut l'évaluation et l'encadrement des solutions IA. La protection des données traitées par ces agents IA doit également respecter les principes du Règlement (UE) 2016/679 (RGPD).",
     "impact": "Les gestionnaires de contrats IT doivent intégrer des clauses spécifiques concernant l'usage d'IA par les fournisseurs de services de cybersécurité. Il est essentiel d'exiger des garanties de conformité avec l'AI Act, NIS2 et le RGPD pour l'ensemble des systèmes d'IA utilisés, y compris les agents d'attaque et de défense. Une vigilance particulière s'impose sur les clauses de responsabilité en cas d'incident de sécurité impliquant une IA, et sur les droits d'audit des systèmes pour s'assurer de leur bonne configuration et du respect des obligations légales et contractuelles.",
     "date": "2026-10-09"
+  },
+  {
+    "categorie": "AI Act & Intelligence artificielle",
+    "source": "EU Artificial Intelligence Act",
+    "link": "https://artificialintelligenceact.eu/ai-therapy-under-the-eu-ai-act/",
+    "titre": "IA thérapeutique et de soutien émotionnel sous l'angle de l'AI Act",
+    "analyse": "L'article analyse le régime juridique applicable aux systèmes d'intelligence artificielle, notamment les modèles d'IA à general-purpose (GPAI), lorsqu'ils sont utilisés à des fins de thérapie ou de soutien émotionnel. Il examine les obligations spécifiques imposées aux fournisseurs par le Règlement (UE) 2024/1689 (AI Act), tant au niveau du modèle global que du système final déployé. Ces usages sensibles nécessitent une attention particulière quant à la conformité réglementaire européenne en vigueur.",
+    "impact": "Dans le cadre de l'achat d'outils RH ou de bien-être intégrant de l'IA conversationnelle, le gestionnaire de contrats doit exiger des garanties sur la qualification exacte du système au regard de l'AI Act. Il convient d'introduire des clauses spécifiques de mise en conformité continue et d'auditabilité des modèles GPAI sous-traités par le fournisseur. Le risque de non-conformité réglementaire doit être couvert par des garanties et des plafonds de responsabilité adaptés.",
+    "date": "2026-08-07",
+    "ajout": "2026-12-23T17:20:19+00:00",
+    "flux": "AI Act & Intelligence artificielle"
+  },
+  {
+    "categorie": "Droit de l'IT & Numérique",
+    "source": "Legalis | L’actualité du droit des nouvelles technologies",
+    "link": "https://www.legalis.net/actualite/condamnee-par-avoir-fait-indument-bloquer-des-videos/",
+    "titre": "Responsabilité civile pour abus de signalement et blocage indu de contenus",
+    "analyse": "Par un jugement du 19 juin 2026, le tribunal judiciaire de Paris a condamné une société productrice à verser 22 000 euros de dommages-intérêts pour avoir fait bloquer indûment 22 vidéos sur YouTube depuis février 2024. Cette décision sanctionne l'usage abusif des mécanismes de notification de contenus mis à disposition par les plateformes d'hébergement. Le tribunal applique ainsi les principes généraux de la responsabilité civile délictuelle en cas d'exercice abusif d'un droit.",
+    "impact": "Lors de la négociation de contrats SaaS ou d'hébergement Cloud, veillez à encadrer strictement les procédures de notification et de retrait (notice and take down) pour limiter les risques d'abus. Il est recommandé d'intégrer des clauses de garantie contre les recours de tiers liés à des demandes de blocage infondées initiées par le client, ainsi qu'une répartition claire des responsabilités en cas de litige sur les contenus.",
+    "date": "2026-07-16",
+    "ajout": "2026-12-23T17:16:25+00:00",
+    "flux": "Droit de l'IT & Numérique"
   }
 ]
