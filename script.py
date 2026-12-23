@@ -11,20 +11,18 @@ Architecture :
    classique (pas d'IA sur la mise en page -> stable, pas de risque de
    casser le design).
 
-⚠️ À VÉRIFIER avant le premier run : certaines URLs de flux RSS ci-dessous
-sont données à titre indicatif (CNIL et CERT-FR confirmés fiables au moment
-de l'écriture ; Village Justice / INPI / Legalis / Next à tester et ajuster
-si le flux a changé d'adresse — le script est conçu pour ignorer un flux en
-erreur sans planter).
+Pour tester les flux sans appeler Gemini ni modifier le site :
+    python script.py --verifier-flux
+Un flux en erreur est signalé puis ignoré, il ne bloque pas la mise à jour.
 """
 
 import os
+import sys
 import json
 import time
 import feedparser
-from datetime import datetime, timezone
-from google import genai
-from google.genai import types
+from datetime import datetime, timedelta, timezone
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 # --------------------------------------------------------------------------
 # CONFIGURATION
@@ -32,27 +30,49 @@ from google.genai import types
 
 ARTICLES_FILE = "articles.json"
 OUTPUT_FILE = "index.html"
-MAX_ARTICLES_STORED = 200       # taille max de l'historique conservé
-MAX_NEW_PER_CATEGORY = 3        # max de nouvelles fiches PAR catégorie et par exécution
+IGNORED_FILE = "ignores.json"   # articles déjà jugés hors sujet, pour ne pas les redemander
+MAX_ARTICLES_STORED = 5000      # taille max de l'historique conservé dans articles.json
+MAX_ARTICLES_SHOWN = 400        # nb de fiches affichées dans index.html (page rapide)
+MAX_NEW_PER_CATEGORY = 3        # max de nouvelles fiches PAR catégorie et par matinée
+QUOTA_HOURS = 18                # durée sur laquelle ce maximum est compté (plusieurs passages)
+MAX_AGE_DAYS = 365              # on ignore les articles plus anciens
 MAX_ENTRIES_PER_FEED = 8        # nb d'entrées récentes regardées par flux
+SECONDS_BETWEEN_CALLS = 5       # Gemini gratuit : 15 demandes par minute au maximum
+RETRY_WAITS = [30, 60]          # attentes avant de réessayer si Gemini est saturé
+MAX_FAILURES_IN_A_ROW = 3       # Gemini en panne : on arrête, le passage suivant reprendra
 
+# Morceaux d'adresse à écarter (appels à projets et événements de la Commission)
+EXCLUDED_IN_LINK = ["/funding/", "/events/"]
+
+# Chaque flux a une rubrique par défaut. Gemini peut classer la fiche dans une
+# autre rubrique de cette liste (ex. un article de Next sur l'AI Act).
 CATEGORIES = {
     "Droit de l'IT & Numérique": [
         "https://next.ink/feed/",
         "https://www.legalis.net/feed/",
+        "https://www.dalloz-actualite.fr/taxonomy/term/13539/feed.xml",  # IP/IT
     ],
     "Cybersécurité": [
         "https://www.cert.ssi.gouv.fr/avis/feed/",
         "https://www.cert.ssi.gouv.fr/alerte/feed/",
     ],
+    "Droit des contrats": [
+        "https://www.village-justice.com/articles/spip.php?page=backend",
+    ],
+    "AI Act & Intelligence artificielle": [
+        "https://artificialintelligenceact.eu/feed/",
+        "https://digital-strategy.ec.europa.eu/fr/taxonomy/term/119/feed",
+    ],
     "Droit des Affaires & Sociétés (SA)": [
-        "https://www.village-justice.com/articles/backend.php3",
+        "https://www.dalloz-actualite.fr/taxonomy/term/329/feed.xml",  # Affaires
+        "https://larevue.squirepattonboggs.com/feed/",
     ],
     "Fiscalité & Facturation Électronique": [
-        "https://www.economie.gouv.fr/rss.xml",
+        "https://bofip.impots.gouv.fr/bofip/ext/rss/actus-rss.xml?maxR=10&maxJ=14",
     ],
     "Droit Européen & Compliance (RGPD / AI Act)": [
         "https://www.cnil.fr/fr/rss.xml",
+        "https://www.edpb.europa.eu/feed/news_en",
     ],
     "Propriété Intellectuelle (industrielle & intellectuelle)": [
         "https://www.inpi.fr/rss.xml",
@@ -68,12 +88,13 @@ Voici un article d'actualité juridique brut :
 Titre original : {titre}
 Source : {source}
 Résumé/contenu : {contenu}
-Catégorie : {categorie}
+Catégorie par défaut : {categorie}
 
 Rédige une fiche d'analyse au format STRICT JSON suivant (rien d'autre que le JSON,
 pas de balises markdown) :
 
 {{
+  "categorie": "la rubrique la plus adaptée, recopiée à l'identique parmi : {rubriques}",
   "titre": "titre reformulé, clair et professionnel (max 15 mots)",
   "analyse": "3-4 phrases d'analyse juridique factuelle et précise, avec référence
               aux articles de loi/règlement pertinents si identifiables",
@@ -86,6 +107,7 @@ RÈGLES IMPÉRATIVES :
 - Ne cite que des textes, juridictions et dates présents dans le contenu fourni ou
   que tu connais avec certitude. N'invente aucune juridiction, aucun numéro d'article.
 - Le Règlement (UE) 2024/1689 (AI Act) est DÉJÀ en vigueur : ne l'écris jamais "à venir".
+- Rédige toujours en français, même si l'article est en anglais.
 - Reste fidèle au contenu : ne présente pas comme juridique un article qui ne l'est pas.
 
 Réponds exactement {{"skip": true}} si l'article correspond à l'un de ces cas :
@@ -108,6 +130,22 @@ def load_articles():
     return []
 
 
+def load_ignored():
+    """Articles déjà écartés par Gemini : {lien: date du refus}."""
+    if os.path.exists(IGNORED_FILE):
+        with open(IGNORED_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_ignored(ignored):
+    # plus vieux que MAX_AGE_DAYS : l'article ne sera de toute façon plus proposé
+    limit = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS + 30)).strftime("%Y-%m-%d")
+    ignored = {link: day for link, day in ignored.items() if day >= limit}
+    with open(IGNORED_FILE, "w", encoding="utf-8") as f:
+        json.dump(ignored, f, ensure_ascii=False, indent=2)
+
+
 def save_articles(articles):
     with open(ARTICLES_FILE, "w", encoding="utf-8") as f:
         json.dump(articles, f, ensure_ascii=False, indent=2)
@@ -125,16 +163,31 @@ def entry_date(entry):
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
-def collect_new_entries(known_links):
-    """Parcourt tous les flux et retourne les entrées pas encore connues.
+def clean_link(link):
+    """Retire les paramètres de suivi (utm_...) pour reconnaître un article déjà vu."""
+    parts = urlsplit(link)
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+             if not k.startswith("utm_")]
+    return urlunsplit(parts._replace(query=urlencode(query)))
 
-    Les entrées sont regroupées par catégorie, avec un plafond PAR catégorie,
-    pour qu'aucune catégorie n'épuise le quota des autres.
-    """
+
+def alternate(lists):
+    """Prend un article de chaque source à tour de rôle : aucune n'écrase les autres."""
+    result = []
+    for i in range(max((len(l) for l in lists), default=0)):
+        result.extend(l[i] for l in lists if i < len(l))
+    return result
+
+
+def collect_new_entries(known_links):
+    """Parcourt tous les flux et retourne, par catégorie, les entrées pas encore connues."""
+    oldest = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    known_links = set(known_links)
     by_category = {}
     for categorie, urls in CATEGORIES.items():
-        found = []
+        by_source = []
         for url in urls:
+            found = []
             try:
                 feed = feedparser.parse(url)
                 if feed.bozo and not feed.entries:
@@ -142,9 +195,14 @@ def collect_new_entries(known_links):
                     continue
                 print(f"✅ Flux OK ({len(feed.entries)} entrées) : {url}")
                 for entry in feed.entries[:MAX_ENTRIES_PER_FEED]:
-                    link = entry.get("link", "")
+                    link = clean_link(entry.get("link", ""))
                     if not link or link in known_links:
                         continue
+                    if any(part in link for part in EXCLUDED_IN_LINK):
+                        continue
+                    if entry_date(entry) < oldest:
+                        continue
+                    known_links.add(link)  # un même article peut être dans deux flux
                     contenu = entry.get("summary", "") or entry.get("description", "")
                     found.append({
                         "categorie": categorie,
@@ -157,51 +215,70 @@ def collect_new_entries(known_links):
             except Exception as e:
                 print(f"⚠️  Erreur sur le flux {url} : {e}")
                 continue
-        # les plus récents d'abord, puis plafond par catégorie
-        found.sort(key=lambda e: e["date"], reverse=True)
-        by_category[categorie] = found
-
-    new_entries = []
-    for categorie, found in by_category.items():
-        print(f"   {categorie} : {len(found)} nouvelle(s) entrée(s) détectée(s)")
-        new_entries.extend(found)
-    return new_entries, by_category
+            found.sort(key=lambda e: e["date"], reverse=True)
+            by_source.append(found)
+        by_category[categorie] = alternate(by_source)
+        print(f"   {categorie} : {len(by_category[categorie])} nouvelle(s) entrée(s) détectée(s)")
+    return by_category
 
 
 # --------------------------------------------------------------------------
 # ÉTAPE 3 — Générer la fiche d'analyse via Gemini pour chaque nouvel article
 # --------------------------------------------------------------------------
 
+class GeminiIndisponible(Exception):
+    """Gemini n'a pas répondu, même après plusieurs essais."""
+
+
+def ask_gemini(client, prompt):
+    """Interroge Gemini, en patientant s'il est saturé (erreurs 429 et 503)."""
+    from google.genai import errors, types
+
+    for wait in RETRY_WAITS + [None]:
+        time.sleep(SECONDS_BETWEEN_CALLS)
+        try:
+            response = client.models.generate_content(
+                model="gemini-2.5-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                ),
+            )
+            return json.loads(response.text)
+        except errors.APIError as e:
+            if e.code not in (429, 503):
+                raise
+            if wait is None:
+                raise GeminiIndisponible(e) from e
+            print(f"   Gemini saturé (erreur {e.code}), nouvel essai dans {wait} s")
+            time.sleep(wait)
+
+
 def generate_fiche(client, entry):
+    """Retourne la fiche, ou None si Gemini juge l'article hors sujet."""
     prompt = PROMPT_TEMPLATE.format(
         titre=entry["titre"],
         source=entry["source"],
         contenu=entry["contenu"] or "(pas de résumé disponible, base-toi sur le titre)",
         categorie=entry["categorie"],
+        rubriques=" ; ".join(CATEGORIES),
     )
-    try:
-        response = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-            ),
-        )
-        data = json.loads(response.text)
-        if data.get("skip"):
-            return None
-        return {
-            "categorie": entry["categorie"],
-            "source": entry["source"],
-            "link": entry["link"],
-            "titre": data["titre"],
-            "analyse": data["analyse"],
-            "impact": data["impact"],
-            "date": entry["date"],
-        }
-    except Exception as e:
-        print(f"⚠️  Erreur de génération pour '{entry['titre']}' : {e}")
+    data = ask_gemini(client, prompt)
+    if data.get("skip"):
         return None
+    categorie = data.get("categorie")
+    return {
+        "categorie": categorie if categorie in CATEGORIES else entry["categorie"],
+        "source": entry["source"],
+        "link": entry["link"],
+        "titre": data["titre"],
+        "analyse": data["analyse"],
+        "impact": data["impact"],
+        "date": entry["date"],
+        # pour compter le maximum par matinée, malgré plusieurs passages
+        "ajout": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "flux": entry["categorie"],
+    }
 
 
 # --------------------------------------------------------------------------
@@ -270,7 +347,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
 
 def render_html(articles):
-    articles_sorted = sorted(articles, key=lambda a: a["date"], reverse=True)
+    articles_sorted = sorted(articles, key=lambda a: a["date"], reverse=True)[:MAX_ARTICLES_SHOWN]
     by_category = {}
     for a in articles_sorted:
         by_category.setdefault(a["categorie"], []).append(a)
@@ -298,7 +375,26 @@ def render_html(articles):
 # MAIN
 # --------------------------------------------------------------------------
 
+def verifier_flux():
+    """Affiche l'état de chaque flux. Retourne le nombre de flux en erreur."""
+    broken = 0
+    for categorie, urls in CATEGORIES.items():
+        print(categorie)
+        for url in urls:
+            feed = feedparser.parse(url)
+            if feed.entries:
+                latest = max(entry_date(e) for e in feed.entries)
+                print(f"  ✅ {len(feed.entries)} entrées, la plus récente du {latest} : {url}")
+            else:
+                broken += 1
+                reason = feed.get("status") or feed.get("bozo_exception") or "aucune entrée"
+                print(f"  ⚠️  En erreur ({reason}) : {url}")
+    return broken
+
+
 def main():
+    from google import genai
+
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise ValueError("GEMINI_API_KEY n'est pas configurée dans les Secrets GitHub.")
@@ -306,34 +402,52 @@ def main():
     client = genai.Client(api_key=api_key)
 
     articles = load_articles()
-    known_links = {a["link"] for a in articles}
+    ignored = load_ignored()
+    known_links = {clean_link(a["link"]) for a in articles} | set(ignored)
 
     print("Recherche de nouveaux articles sur les flux RSS...")
-    _, by_category = collect_new_entries(known_links)
+    by_category = collect_new_entries(known_links)
 
+    since = (datetime.now(timezone.utc) - timedelta(hours=QUOTA_HOURS)).isoformat(timespec="seconds")
     added = 0
+    failures = 0  # échecs de Gemini à la suite
     for categorie, entries in by_category.items():
-        kept = 0
+        kept = sum(1 for a in articles if a.get("flux") == categorie and a.get("ajout", "") >= since)
         for entry in entries:
-            if kept >= MAX_NEW_PER_CATEGORY:
+            if kept >= MAX_NEW_PER_CATEGORY or failures >= MAX_FAILURES_IN_A_ROW:
                 break
-            fiche = generate_fiche(client, entry)
+            try:
+                fiche = generate_fiche(client, entry)
+            except GeminiIndisponible as e:
+                failures += 1
+                print(f"⚠️  Gemini indisponible pour '{entry['titre']}' : {str(e)[:200]}")
+                continue
+            except Exception as e:
+                print(f"⚠️  Erreur de génération pour '{entry['titre']}' : {e}")
+                continue
+            failures = 0
             if fiche:
                 articles.append(fiche)
                 added += 1
                 kept += 1
-            time.sleep(1)  # éviter de spammer l'API
-        print(f"   {categorie} : {kept} fiche(s) retenue(s)")
+            else:
+                ignored[entry["link"]] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        print(f"   {categorie} : {kept} fiche(s) sur les {QUOTA_HOURS} dernières heures")
+    if failures >= MAX_FAILURES_IN_A_ROW:
+        print("⚠️  Gemini ne répond plus : les articles restants seront repris au prochain passage.")
 
     print(f"{added} fiche(s) générée(s) et ajoutée(s).")
 
-    # on garde seulement les N plus récents pour éviter que le fichier grossisse indéfiniment
+    # on garde les plus récents pour éviter que le fichier grossisse indéfiniment
     articles = sorted(articles, key=lambda a: a["date"], reverse=True)[:MAX_ARTICLES_STORED]
 
     save_articles(articles)
+    save_ignored(ignored)
     render_html(articles)
     print("index.html régénéré avec succès.")
 
 
 if __name__ == "__main__":
+    if "--verifier-flux" in sys.argv:
+        sys.exit(1 if verifier_flux() else 0)
     main()
