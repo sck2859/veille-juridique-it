@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!-- Modèle de la page. script.py remplace les mots entre doubles accolades
+     et enregistre le résultat dans index.html. Modifier ce fichier, pas index.html. -->
+<head>
+<meta charset="UTF-8">
+<title>Veille Juridique IT, Contrats & IA Act</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<script src="recherche.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="cadre">
+    <h1>Veille Juridique IT, Contrats &amp; IA Act</h1>
+    <p>Suivi réglementaire, gouvernance de l'IA et sécurisation des contrats informatiques</p>
+    <form id="recherche" role="search">
+      <label for="mots">Rechercher dans les fiches</label>
+      <input id="mots" type="search" placeholder="NIS2, réversibilité, CNIL, sous-traitant…" autocomplete="off">
+    </form>
+    <p class="maj">Page mise à jour le {{mise_a_jour}}</p>
+  </div>
+</header>
+
+<nav aria-label="Branches du droit">
+  <div class="cadre onglets">
+    {{onglets}}
+  </div>
+</nav>
+
+<main class="cadre">
+  <div class="filtres">
+    <p id="resultat" aria-live="polite">{{total}} fiches</p>
+    <label>Période
+      <select id="periode">
+        <option value="">Toutes les dates</option>
+        <option value="7">7 derniers jours</option>
+        <option value="30">30 derniers jours</option>
+        <option value="90">3 derniers mois</option>
+      </select>
+    </label>
+    <label>Source
+      <select id="source">
+        <option value="">Toutes les sources</option>
+        {{sources}}
+      </select>
+    </label>
+  </div>
+
+  <div id="fiches">
+    {{fiches}}
+  </div>
+
+  <div id="vide" hidden>
+    <h2>Aucune fiche ici</h2>
+    <p id="vide-texte"></p>
+    <button type="button" id="effacer">Effacer la recherche et les filtres</button>
+  </div>
+  <button type="button" id="plus" hidden>Afficher plus de fiches</button>
+</main>
+
+<footer>
+  <div class="cadre">
+    <p>Fiches rédigées par IA à partir du résumé des articles : à vérifier avec la source avant tout usage.</p>
+  </div>
+</footer>
+
+</body>
+</html>
