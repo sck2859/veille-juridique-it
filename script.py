@@ -7,9 +7,13 @@ Architecture :
    une fiche d'analyse structurée (JSON strict), au format Source/Rubrique/
    Analyse juridique/Impact opérationnel.
 3. On stocke ces fiches dans articles.json (base cumulative, jamais écrasée).
-4. On régénère index.html à partir de articles.json avec du code Python
-   classique (pas d'IA sur la mise en page -> stable, pas de risque de
-   casser le design).
+4. On régénère index.html à partir de articles.json et de deux modèles,
+   modele.html (la page) et modele-fiche.html (une fiche). Pas d'IA sur la
+   mise en page -> stable, pas de risque de casser le design.
+   Les couleurs sont dans style.css, la recherche dans recherche.js.
+
+Pour recréer index.html après avoir modifié un modèle, sans appeler Gemini :
+    python script.py --page
 
 Pour tester les flux sans appeler Gemini ni modifier le site :
     python script.py --verifier-flux
@@ -17,12 +21,15 @@ Un flux en erreur est signalé puis ignoré, il ne bloque pas la mise à jour.
 """
 
 import os
+import re
 import sys
 import json
 import time
-import feedparser
 from datetime import datetime, timedelta, timezone
+from html import escape
+from itertools import groupby
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from zoneinfo import ZoneInfo
 
 # --------------------------------------------------------------------------
 # CONFIGURATION
@@ -30,6 +37,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ARTICLES_FILE = "articles.json"
 OUTPUT_FILE = "index.html"
+PAGE_TEMPLATE_FILE = "modele.html"
+CARD_TEMPLATE_FILE = "modele-fiche.html"
 IGNORED_FILE = "ignores.json"   # articles déjà jugés hors sujet, pour ne pas les redemander
 MAX_ARTICLES_STORED = 5000      # taille max de l'historique conservé dans articles.json
 MAX_ARTICLES_SHOWN = 400        # nb de fiches affichées dans index.html (page rapide)
@@ -38,6 +47,7 @@ QUOTA_HOURS = 18                # durée sur laquelle ce maximum est compté (pl
 MAX_AGE_DAYS = 365              # on ignore les articles plus anciens
 MAX_ENTRIES_PER_FEED = 8        # nb d'entrées récentes regardées par flux
 SECONDS_BETWEEN_CALLS = 5       # Gemini gratuit : 15 demandes par minute au maximum
+FEED_RETRY_WAIT = 10            # attente avant de relire un flux qui a coupé la connexion
 RETRY_WAITS = [30, 60]          # attentes avant de réessayer si Gemini est saturé
 MAX_FAILURES_IN_A_ROW = 3       # Gemini en panne : on arrête, le passage suivant reprendra
 
@@ -78,6 +88,29 @@ CATEGORIES = {
         "https://www.inpi.fr/rss.xml",
     ],
 }
+
+# Onglets du site, dans l'ordre d'affichage. Une fiche va dans l'onglet de sa
+# rubrique, et aussi dans ceux dont un des "mots" figure dans son titre.
+# "sauf" : rubriques pour lesquelles on ne regarde pas les mots (les avis du
+# CERT-FR ont presque tous "impacts contractuels" dans leur titre).
+ONGLETS = [
+    {"id": "numerique", "nom": "Numérique et IT", "rubrique": "Droit de l'IT & Numérique"},
+    {"id": "cybersecurite", "nom": "Cybersécurité", "rubrique": "Cybersécurité",
+     "mots": r"cyber|NIS ?2|faille|vulnérabilité|incidents? de sécurité"},
+    {"id": "contrats", "nom": "Contrats", "rubrique": "Droit des contrats",
+     "mots": r"contrat|contractuel|clause", "sauf": ["Cybersécurité"]},
+    {"id": "ai-act", "nom": "AI Act et IA", "rubrique": "AI Act & Intelligence artificielle",
+     "mots": r"\bIA\b|AI Act|intelligence artificielle"},
+    {"id": "affaires", "nom": "Affaires", "rubrique": "Droit des Affaires & Sociétés (SA)",
+     "mots": r"antitrust|droit de la concurrence"},
+    {"id": "rgpd", "nom": "RGPD et Europe", "rubrique": "Droit Européen & Compliance (RGPD / AI Act)",
+     "mots": r"RGPD|CNIL|données personnelles"},
+    {"id": "fiscalite", "nom": "Fiscalité", "rubrique": "Fiscalité & Facturation Électronique",
+     "mots": r"facturation électronique"},
+    {"id": "propriete-intellectuelle", "nom": "Propriété intellectuelle",
+     "rubrique": "Propriété Intellectuelle (industrielle & intellectuelle)",
+     "mots": r"propriété intellectuelle|copyright|droits? d'auteur|brevet"},
+]
 
 PROMPT_TEMPLATE = """Tu es juriste spécialisé en droit des affaires, IP/IT, rattaché à une
 direction IT Contract Management dans un groupe industriel (fabricant de câbles,
@@ -179,6 +212,18 @@ def alternate(lists):
     return result
 
 
+def read_feed(url):
+    """Lit un flux, avec un second essai si le site coupe la connexion."""
+    import feedparser
+
+    try:
+        return feedparser.parse(url)
+    except Exception as e:
+        print(f"   Connexion coupée ({e}), nouvel essai dans {FEED_RETRY_WAIT} s : {url}")
+        time.sleep(FEED_RETRY_WAIT)
+        return feedparser.parse(url)
+
+
 def collect_new_entries(known_links):
     """Parcourt tous les flux et retourne, par catégorie, les entrées pas encore connues."""
     oldest = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
@@ -189,7 +234,7 @@ def collect_new_entries(known_links):
         for url in urls:
             found = []
             try:
-                feed = feedparser.parse(url)
+                feed = read_feed(url)
                 if feed.bozo and not feed.entries:
                     print(f"⚠️  Flux inaccessible ou invalide, ignoré : {url}")
                     continue
@@ -285,88 +330,82 @@ def generate_fiche(client, entry):
 # ÉTAPE 4 — Régénérer index.html à partir de articles.json (pas d'IA ici)
 # --------------------------------------------------------------------------
 
-CARD_TEMPLATE = """
-<div style="background: white; border-left: 5px solid #c5a059; padding: 1.5rem; border-radius: 0 8px 8px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 1.5rem;">
-    <div style="font-size: 0.8rem; color: #718096; margin-bottom: 0.5rem; display: flex; justify-content: space-between;">
-        <span>Source : {source}</span>
-        <span>{date}</span>
-    </div>
-    <h3 style="margin: 0 0 0.5rem 0; color: #1a2a3a; font-size: 1.25rem;">{titre}</h3>
-    <p style="margin: 0; color: #2d3748;"><b>Analyse juridique :</b> {analyse}</p>
-    <div style="background: #f7fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: 6px; margin-top: 1rem;">
-        <h4 style="margin: 0 0 0.5rem 0; color: #c5a059; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;">💼 Impact opérationnel & Pratique Contractuelle</h4>
-        <p style="margin: 0; font-size: 0.9rem; color: #4a5568;">{impact}</p>
-    </div>
-    <p style="margin: 0.8rem 0 0 0; font-size: 0.75rem; color: #a0aec0;">Fiche rédigée par IA à partir du résumé de l'article : à vérifier avec la source avant tout usage.</p>
-    <a href="{link}" target="_blank" style="font-size: 0.8rem; color: #c5a059;">Source originale →</a>
-</div>
-"""
+JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"]
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+        "septembre", "octobre", "novembre", "décembre"]
 
-PAGE_TEMPLATE = """<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<title>Veille Juridique IT, Contrats & IA Act</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style>
-  body {{ font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; background: #f4f6f8; color: #1a2a3a; }}
-  header {{ background: #0d1b2a; color: white; padding: 2.5rem 3rem; border-bottom: 4px solid #c5a059; }}
-  header .badge {{ background: #1e2d3f; color: #c5a059; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; }}
-  header h1 {{ margin: 0.8rem 0 0.3rem 0; font-size: 2.2rem; }}
-  header p {{ color: #a0aec0; margin: 0; }}
-  .layout {{ display: flex; max-width: 1400px; margin: 2rem auto; gap: 2rem; padding: 0 2rem; }}
-  .sidebar {{ width: 280px; flex-shrink: 0; }}
-  .sidebar h2 {{ font-size: 0.9rem; letter-spacing: 0.05em; border-bottom: 2px solid #c5a059; padding-bottom: 0.5rem; }}
-  .sidebar a {{ display: block; color: #2d3748; text-decoration: none; padding: 0.4rem 0; font-size: 0.9rem; }}
-  .sidebar a:hover {{ color: #c5a059; }}
-  main {{ flex: 1; }}
-  .category-block {{ margin-bottom: 3rem; }}
-  .category-block h2 {{ font-size: 1.4rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.8rem; }}
-  .last-update {{ color: #718096; font-size: 0.8rem; text-align: right; max-width: 1400px; margin: 0 auto; padding: 0 2rem; }}
-</style>
-</head>
-<body>
-<header>
-  <span class="badge">DIRECTION JURIDIQUE &amp; CONTRATS IT</span>
-  <h1>Veille Juridique IT, Contrats &amp; IA Act</h1>
-  <p>Suivi réglementaire, gouvernance de l'IA et sécurisation des contrats informatiques</p>
-</header>
-<p class="last-update">Dernière mise à jour automatique : {last_update}</p>
-<div class="layout">
-  <div class="sidebar">
-    <h2>PILIERS RÉGLEMENTAIRES IT</h2>
-    {sidebar_links}
-  </div>
-  <main>
-    {category_blocks}
-  </main>
-</div>
-</body>
-</html>
-"""
+
+def read_file(path):
+    with open(path, "r", encoding="utf-8") as f:
+        return f.read()
+
+
+def fill(template, values):
+    """Remplace chaque {{mot}} du modèle par sa valeur."""
+    return re.sub(r"\{\{(\w+)\}\}", lambda m: values[m.group(1)], template)
+
+
+def french_date(date):
+    """2026-12-21 -> Lundi 21 décembre 2026"""
+    d = datetime.strptime(date, "%Y-%m-%d")
+    day = "1er" if d.day == 1 else d.day
+    return f"{JOURS[d.weekday()]} {day} {MOIS[d.month - 1]} {d.year}"
+
+
+def tabs_of(article):
+    """Identifiants des onglets dans lesquels ranger la fiche."""
+    tabs = []
+    for tab in ONGLETS:
+        by_words = (
+            "mots" in tab
+            and article["categorie"] not in tab.get("sauf", [])
+            and re.search(tab["mots"], article["titre"], re.IGNORECASE)
+        )
+        if article["categorie"] == tab["rubrique"] or by_words:
+            tabs.append(tab["id"])
+    return tabs
+
+
+def render_card(template, article):
+    # les textes viennent de sites extérieurs et de l'IA : on neutralise tout code HTML
+    values = {key: escape(str(value)) for key, value in article.items()}
+    if not article["link"].startswith(("https://", "http://")):
+        values["link"] = "#"
+    values["onglets"] = " ".join(tabs_of(article))
+    return fill(template, values)
 
 
 def render_html(articles):
-    articles_sorted = sorted(articles, key=lambda a: a["date"], reverse=True)[:MAX_ARTICLES_SHOWN]
-    by_category = {}
-    for a in articles_sorted:
-        by_category.setdefault(a["categorie"], []).append(a)
+    shown = sorted(articles, key=lambda a: a["date"], reverse=True)[:MAX_ARTICLES_SHOWN]
 
-    sidebar_links = "\n".join(
-        f'<a href="#{cat.replace(" ", "-")}">{cat} ({len(items)})</a>'
-        for cat, items in by_category.items()
+    counts = {tab["id"]: 0 for tab in ONGLETS}
+    for article in shown:
+        for tab_id in tabs_of(article):
+            counts[tab_id] += 1
+    tabs = [("tout", "Tout", len(shown))]
+    tabs += [(tab["id"], tab["nom"], counts[tab["id"]]) for tab in ONGLETS]
+    tab_buttons = "\n    ".join(
+        f'<button type="button" data-onglet="{tab_id}" aria-pressed="{str(tab_id == "tout").lower()}">'
+        f'{escape(name)} <span>{count}</span></button>'
+        for tab_id, name, count in tabs
     )
 
-    category_blocks = ""
-    for cat, items in by_category.items():
-        cards = "\n".join(CARD_TEMPLATE.format(**item) for item in items)
-        category_blocks += f'<div class="category-block" id="{cat.replace(" ", "-")}"><h2>{cat}</h2>{cards}</div>\n'
+    card_template = read_file(CARD_TEMPLATE_FILE)
+    days = ""
+    for date, items in groupby(shown, key=lambda a: a["date"]):
+        cards = "".join(render_card(card_template, item) for item in items)
+        days += f'<section class="jour">\n<h2>{french_date(date)}</h2>\n<div>\n{cards}</div>\n</section>\n'
 
-    html = PAGE_TEMPLATE.format(
-        last_update=datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC"),
-        sidebar_links=sidebar_links,
-        category_blocks=category_blocks,
-    )
+    sources = sorted({a["source"] for a in shown}, key=str.lower)
+    now = datetime.now(ZoneInfo("Europe/Paris"))
+    html = fill(read_file(PAGE_TEMPLATE_FILE), {
+        "mise_a_jour": now.strftime("%d/%m/%Y à %H:%M"),
+        "total": str(len(shown)),
+        "onglets": tab_buttons,
+        "sources": "\n        ".join(
+            f'<option value="{escape(s)}">{escape(s)}</option>' for s in sources),
+        "fiches": days,
+    })
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(html)
 
@@ -381,7 +420,12 @@ def verifier_flux():
     for categorie, urls in CATEGORIES.items():
         print(categorie)
         for url in urls:
-            feed = feedparser.parse(url)
+            try:
+                feed = read_feed(url)
+            except Exception as e:
+                broken += 1
+                print(f"  ⚠️  En erreur ({e}) : {url}")
+                continue
             if feed.entries:
                 latest = max(entry_date(e) for e in feed.entries)
                 print(f"  ✅ {len(feed.entries)} entrées, la plus récente du {latest} : {url}")
@@ -450,4 +494,7 @@ def main():
 if __name__ == "__main__":
     if "--verifier-flux" in sys.argv:
         sys.exit(1 if verifier_flux() else 0)
+    if "--page" in sys.argv:
+        render_html(load_articles())
+        sys.exit()
     main()

@@ -1,0 +1,32 @@
+name: Régénérer la page
+# Quand la mise en page change sur main, recrée index.html tout de suite,
+# sans appeler Gemini ni attendre la prochaine mise à jour de la veille.
+on:
+  push:
+    branches: [main]
+    paths: ['modele.html', 'modele-fiche.html', 'script.py']
+  workflow_dispatch:
+concurrency:
+  group: veille
+  cancel-in-progress: false
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python script.py --page
+      - name: Commit and Push
+        run: |
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+          git add index.html
+          git commit -m "Régénérer la page" || exit 0
+          git pull --rebase origin main
+          git push
