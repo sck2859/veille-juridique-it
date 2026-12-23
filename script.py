@@ -47,6 +47,7 @@ QUOTA_HOURS = 18                # durée sur laquelle ce maximum est compté (pl
 MAX_AGE_DAYS = 365              # on ignore les articles plus anciens
 MAX_ENTRIES_PER_FEED = 8        # nb d'entrées récentes regardées par flux
 SECONDS_BETWEEN_CALLS = 5       # Gemini gratuit : 15 demandes par minute au maximum
+FEED_RETRY_WAIT = 10            # attente avant de relire un flux qui a coupé la connexion
 RETRY_WAITS = [30, 60]          # attentes avant de réessayer si Gemini est saturé
 MAX_FAILURES_IN_A_ROW = 3       # Gemini en panne : on arrête, le passage suivant reprendra
 
@@ -211,10 +212,20 @@ def alternate(lists):
     return result
 
 
-def collect_new_entries(known_links):
-    """Parcourt tous les flux et retourne, par catégorie, les entrées pas encore connues."""
+def read_feed(url):
+    """Lit un flux, avec un second essai si le site coupe la connexion."""
     import feedparser
 
+    try:
+        return feedparser.parse(url)
+    except Exception as e:
+        print(f"   Connexion coupée ({e}), nouvel essai dans {FEED_RETRY_WAIT} s : {url}")
+        time.sleep(FEED_RETRY_WAIT)
+        return feedparser.parse(url)
+
+
+def collect_new_entries(known_links):
+    """Parcourt tous les flux et retourne, par catégorie, les entrées pas encore connues."""
     oldest = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
     known_links = set(known_links)
     by_category = {}
@@ -223,7 +234,7 @@ def collect_new_entries(known_links):
         for url in urls:
             found = []
             try:
-                feed = feedparser.parse(url)
+                feed = read_feed(url)
                 if feed.bozo and not feed.entries:
                     print(f"⚠️  Flux inaccessible ou invalide, ignoré : {url}")
                     continue
@@ -405,13 +416,16 @@ def render_html(articles):
 
 def verifier_flux():
     """Affiche l'état de chaque flux. Retourne le nombre de flux en erreur."""
-    import feedparser
-
     broken = 0
     for categorie, urls in CATEGORIES.items():
         print(categorie)
         for url in urls:
-            feed = feedparser.parse(url)
+            try:
+                feed = read_feed(url)
+            except Exception as e:
+                broken += 1
+                print(f"  ⚠️  En erreur ({e}) : {url}")
+                continue
             if feed.entries:
                 latest = max(entry_date(e) for e in feed.entries)
                 print(f"  ✅ {len(feed.entries)} entrées, la plus récente du {latest} : {url}")
