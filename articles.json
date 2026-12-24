@@ -1,5 +1,16 @@
 [
   {
+    "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
+    "source": "Village de la Justice",
+    "link": "https://www.village-justice.com/articles/services-sur-jetons-monnaie-electronique-psd3-psr-allegent-double-agrement-sans,60742.html",
+    "titre": "PSD3 et PSR : aménagement du double agrément pour les services sur jetons de monnaie électronique",
+    "analyse": "Le paquet législatif PSD3 et PSR, approuvé par le Parlement européen le 15 décembre 2026, maintient mais organise le cumul d'agréments entre le statut de prestataire de services sur crypto-actifs (PSCA) au titre de MiCA et l'agrément de paiement découlant de la qualification d'EMT. Les textes instaurent une procédure allégée permettant au PSCA d'obtenir l'agrément de paiement, clarifiant ainsi le régime applicable aux services sur jetons de monnaie électronique identifié par l'Autorité bancaire européenne.",
+    "impact": "Pour les contrats IT intégrant des solutions de paiement ou des crypto-actifs (EMT), veillez à auditer la conformité réglementaire et les agréments de vos prestataires tiers. Il convient d'anticiper dans les clauses de responsabilité et de conformité réglementaire les impacts d'un éventuel refus ou retrait d'agrément découlant de ce double régime.",
+    "date": "2026-12-24",
+    "ajout": "2026-12-24T08:46:57+00:00",
+    "flux": "Droit des contrats"
+  },
+  {
     "categorie": "Cybersécurité",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/275357/des-centaines-de-fuites-de-donnees-en-2026-annus-horribilis-de-la-cybersecurite/",
