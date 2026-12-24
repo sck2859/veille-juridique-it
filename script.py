@@ -33,8 +33,8 @@ OUTPUT_FILE = "index.html"
 IGNORED_FILE = "ignores.json"   # articles déjà jugés hors sujet, pour ne pas les redemander
 MAX_ARTICLES_STORED = 5000      # taille max de l'historique conservé dans articles.json
 MAX_ARTICLES_SHOWN = 400        # nb de fiches affichées dans index.html (page rapide)
-MAX_NEW_PER_CATEGORY = 3        # max de nouvelles fiches PAR catégorie et par matinée
-QUOTA_HOURS = 18                # durée sur laquelle ce maximum est compté (plusieurs passages)
+MAX_NEW_PER_CATEGORY = 3        # max de nouvelles fiches PAR catégorie et par jour
+QUOTA_RESET_HOUR = 19           # heure UTC où ce maximum repart à zéro, avant les passages de nuit
 MAX_AGE_DAYS = 365              # on ignore les articles plus anciens
 MAX_ENTRIES_PER_FEED = 8        # nb d'entrées récentes regardées par flux
 SECONDS_BETWEEN_CALLS = 5       # Gemini gratuit : 15 demandes par minute au maximum
@@ -108,6 +108,8 @@ RÈGLES IMPÉRATIVES :
   que tu connais avec certitude. N'invente aucune juridiction, aucun numéro d'article.
 - Le Règlement (UE) 2024/1689 (AI Act) est DÉJÀ en vigueur : ne l'écris jamais "à venir".
 - Rédige toujours en français, même si l'article est en anglais.
+- AI Act : ne confonds pas les pratiques interdites (article 5) et les systèmes à haut
+  risque (article 6), qui sont autorisés sous conditions.
 - Reste fidèle au contenu : ne présente pas comme juridique un article qui ne l'est pas.
 
 Réponds exactement {{"skip": true}} si l'article correspond à l'un de ces cas :
@@ -275,7 +277,7 @@ def generate_fiche(client, entry):
         "analyse": data["analyse"],
         "impact": data["impact"],
         "date": entry["date"],
-        # pour compter le maximum par matinée, malgré plusieurs passages
+        # pour compter le maximum par jour, malgré plusieurs passages
         "ajout": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "flux": entry["categorie"],
     }
@@ -392,6 +394,12 @@ def verifier_flux():
     return broken
 
 
+def quota_start(now):
+    """Dernière remise à zéro du maximum de fiches : les passages de nuit sont servis d'abord."""
+    start = now.replace(hour=QUOTA_RESET_HOUR, minute=0, second=0, microsecond=0)
+    return start if start <= now else start - timedelta(days=1)
+
+
 def main():
     from google import genai
 
@@ -408,7 +416,7 @@ def main():
     print("Recherche de nouveaux articles sur les flux RSS...")
     by_category = collect_new_entries(known_links)
 
-    since = (datetime.now(timezone.utc) - timedelta(hours=QUOTA_HOURS)).isoformat(timespec="seconds")
+    since = quota_start(datetime.now(timezone.utc)).isoformat(timespec="seconds")
     added = 0
     failures = 0  # échecs de Gemini à la suite
     for categorie, entries in by_category.items():
@@ -432,7 +440,7 @@ def main():
                 kept += 1
             else:
                 ignored[entry["link"]] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-        print(f"   {categorie} : {kept} fiche(s) sur les {QUOTA_HOURS} dernières heures")
+        print(f"   {categorie} : {kept} fiche(s) depuis {since[11:16]} UTC")
     if failures >= MAX_FAILURES_IN_A_ROW:
         print("⚠️  Gemini ne répond plus : les articles restants seront repris au prochain passage.")
 
