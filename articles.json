@@ -22,6 +22,39 @@
     "flux": "Droit des contrats"
   },
   {
+    "categorie": "AI Act & Intelligence artificielle",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+    "titre": "Anthropic : collecte non autorisée de données système par Claude",
+    "analyse": "La découverte par rétro-ingénierie d'un module de collecte de données système dans l'application Claude d'Anthropic met en lumière des risques majeurs en matière de conformité. Cette pratique soulève des questions critiques au regard du RGPD concernant la minimisation des données et la transparence des traitements effectués par les systèmes d'intelligence artificielle. Face à ces révélations, l'éditeur a rapidement retiré le module incriminé de sa dernière version après les premiers signalements.",
+    "impact": "Pour vos contrats SaaS et IA, exigez des clauses strictes interdisant toute collecte de données de télémétrie non nécessaire et auditez les pratiques de rétro-ingénierie ou de sécurité des fournisseurs. Renforcez les obligations d'audit et de transparence dans les contrats de services cloud pour vous prémunir contre l'exfiltration non documentée de données de configuration système.",
+    "date": "2026-12-28",
+    "ajout": "2026-12-28T20:48:19+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
+    "titre": "Indisponibilité prolongée de la plateforme Springer Nature suite à un incident cyber",
+    "analyse": "L'éditeur scientifique Springer Nature subit une indisponibilité totale de ses services et outils de publication depuis le 24 décembre dernier consécutivement à un incident de cybersécurité. Cet événement met en lumière la criticité de la continuité des services cloud et des plateformes SaaS tierces pour l'accès aux ressources documentaires et scientifiques. Il rappelle l'importance de l'application stricte des obligations de notification d'incidents et de résilience opérationnelle renforcée par les réglementations européennes en vigueur comme la directive NIS2.",
+    "impact": "Pour vos contrats SaaS et Cloud, veillez à négocier des garanties de Plan de Reprise d'Activité (PRA) robustes, des seuils de RTO et RPO précis ainsi que des pénalités financières (SLA) dissuasives en cas d'indisponibilité prolongée. Anticipez contractuellement l'obligation pour le fournisseur de notifier tout incident de sécurité dans les plus brefs délais et d'auditer régulièrement ses mesures de cybersécurité.",
+    "date": "2026-12-28",
+    "ajout": "2026-12-28T20:48:48+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "Droit des contrats",
+    "source": "Village de la Justice",
+    "link": "https://www.village-justice.com/articles/garantie-des-vices-caches-faut-definir-usage-normal,60878.html",
+    "titre": "Garantie des vices cachés : la définition contractuelle de l'usage normal",
+    "analyse": "Dans un arrêt du 25 novembre 2026 (n°25-10.149), la Cour de cassation rappelle le pouvoir souverain des juges du fond pour apprécier l'usage normal de la chose au sens de l'article 1641 du Code civil. L'absence de critères légaux précis sur cette notion crée une incertuité juridique quant à la charge de la preuve et la prévisibilité de la garantie. Cette décision met en lumière la nécessité pour les parties de mieux encadrer contractuellement les contours de l'utilisation permise.",
+    "impact": "Dans vos contrats IT (SaaS, Cloud, progiciels), veillez à définir précisément dans les spécifications ou les conditions d'utilisation (SLA/Documentation) ce qui constitue un usage normal ou conforme du logiciel. Cette clause contractuelle permettra d'écarter la garantie des vices cachés en cas d'utilisation déviée ou non autorisée par le fournisseur.",
+    "date": "2026-12-28",
+    "ajout": "2026-12-28T20:49:39+00:00",
+    "flux": "Droit des contrats"
+  },
+  {
     "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
     "source": "Village de la Justice",
     "link": "https://www.village-justice.com/articles/services-sur-jetons-monnaie-electronique-psd3-psr-allegent-double-agrement-sans,60742.html",
@@ -288,6 +321,39 @@
     "date": "2026-12-11",
     "ajout": "2026-12-26T16:21:21+00:00",
     "flux": "AI Act & Intelligence artificielle"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+    "titre": "Vulnérabilité critique CVE-2026-105519 dans Microsoft Windows : vigilance sur les environnements Cloud",
+    "analyse": "Le CERT-FR a émis une alerte concernant une vulnérabilité critique référencée CVE-2026-105519 affectant Microsoft Windows, permettant une exécution de code arbitraire à distance et faisant l'objet d'une exploitation active. Cette faille expose directement les infrastructures informatiques, qu'elles soient hébergées en local (on-premise) ou déployées dans des environnements Cloud (IaaS/PaaS). Les éditeurs et intégrateurs doivent garantir la réactivité des correctifs de sécurité dans le cadre de leurs obligations de maintenance.",
+    "impact": "Vérifiez immédiatement auprès de vos fournisseurs de Cloud, d'infrastructure et de TMA (Tierce Maintenance Application) l'application des correctifs de sécurité fournis par Microsoft. Assurez-vous que vos contrats intègrent des SLAs stricts de correction des failles de vulnérabilité critique (Zero-Day et activement exploitées) et que la responsabilité des prestataires est clairement engagée en cas de défaillance.",
+    "date": "2026-12-11",
+    "ajout": "2026-12-28T20:48:58+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+    "titre": "Vulnérabilités critiques dans Siemens Desigo CC : impératifs contractuels",
+    "analyse": "De multiples vulnérabilités ont été identifiées dans la solution Siemens Desigo CC, permettant notamment l'exécution de code arbitraire à distance et des atteintes à la confidentialité des données. Ces failles font peser un risque critique sur la sécurité des infrastructures industrielles et des systèmes d'information, nécessitant des actions correctives immédiates de la part des exploitants. Face à de telles défaillances de sécurité, la responsabilité du fournisseur peut être engagée sur le terrain contractuel en cas de manquement à ses obligations de sécurité et de maintenance.",
+    "impact": "Dans vos contrats SaaS, Cloud ou de maintenance (TMA), veillez à renforcer les SLA de correction des failles de sécurité et à imposer des obligations strictes de notification des incidents. Assurez-vous que les clauses de limitation de responsabilité ne couvrent pas les préjudices résultant de failles exploitables par manque de diligence du fournisseur dans les correctifs.",
+    "date": "2026-12-11",
+    "ajout": "2026-12-28T20:49:08+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+    "titre": "Vulnérabilités critiques Citrix : impératifs de sécurisation et gestion des risques tiers",
+    "analyse": "Le CERT-FR a émis une alerte concernant de multiples vulnérabilités affectant les produits Citrix, permettant notamment l'exécution de code arbitraire à distance, l'élévation de privilèges et des dénis de service. Ces failles exposent les infrastructures hébergées et les environnements Cloud à des risques majeurs de compromission. Dans le cadre de la directive NIS2, les entités industrielles doivent impérativement exiger de leurs prestataires une réactivité accrue en matière de gestion des correctifs de sécurité.",
+    "impact": "Vérifiez immédiatement vos contrats de maintenance (TMA) et d'infogérance Cloud pour vous assurer que les délais de correction des failles critiques (SLA de patching) sont strictement encadrés et sanctionnés. Dans vos futures négociations SaaS et Cloud, imposez des obligations d'audit de vulnérabilité régulières et une notification immédiate en cas de faille zero-day ou critique affectant l'infrastructure du fournisseur.",
+    "date": "2026-12-11",
+    "ajout": "2026-12-28T20:49:14+00:00",
+    "flux": "Cybersécurité"
   },
   {
     "categorie": "Droit de l'IT & Numérique",
