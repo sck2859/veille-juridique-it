@@ -1,5 +1,27 @@
 [
   {
+    "categorie": "Cybersécurité",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+    "titre": "Incident de sécurité chez Mistral AI : impact sur les services Vibe",
+    "analyse": "La société Mistral AI a subi un piratage en novembre dernier, touchant spécifiquement ses sandboxes Vibe Code et Vibe Work. Un email de notification a été adressé le 24 décembre aux utilisateurs concernés, conformément aux obligations de notification des incidents de sécurité. Cet événement met en lumière les risques inhérents à l'utilisation d'environnements cloud et d'intelligence artificielle hébergés par des tiers.",
+    "impact": "Pour les gestionnaires de contrats IT, cet incident rappelle la nécessité de renforcer les clauses relatives aux délais et modalités de notification des failles de sécurité dans les contrats SaaS. Il est crucial de négocier des garanties robustes sur l'isolation des sandboxes et d'auditer les engagements de niveau de service (SLA) en matière de cybersécurité.",
+    "date": "2026-12-28",
+    "ajout": "2026-12-28T09:44:11+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "AI Act & Intelligence artificielle",
+    "source": "Village de la Justice",
+    "link": "https://www.village-justice.com/articles/sirh-que-juge-arret-decembre-2026-laisse-ouvert,60855.html",
+    "titre": "Impact d'un SIRH dopé à l'IA sur le droit d'expertise du CSE",
+    "analyse": "Par un arrêt du 9 décembre 2026 (Cass. soc., n° 24-22.856), la Cour de cassation a jugé que le CSE peut recourir à un expert habilité lors de l'introduction d'une nouvelle technologie, comme un SIRH basé sur l'intelligence artificielle, sans avoir à prouver l'existence préalable d'impacts sur la santé ou les conditions de travail. Cette décision renforce les prérogatives des représentants du personnel face aux déploiements technologiques majeurs dans l'entreprise.",
+    "impact": "Lors de l'achat ou du déploiement de solutions SaaS RH intégrant de l'IA, anticipez dans le calendrier contractuel les délais inhérents aux procédures d'information-consultation et d'expertise du CSE. Veillez à ce que les clauses de réversibilité, de documentation technique et d'auditabilité permettent de répondre aux demandes d'information légitimes des instances représentatives du personnel.",
+    "date": "2026-12-28",
+    "ajout": "2026-12-28T09:44:29+00:00",
+    "flux": "Droit des contrats"
+  },
+  {
     "categorie": "Droit Européen & Compliance (RGPD / AI Act)",
     "source": "Village de la Justice",
     "link": "https://www.village-justice.com/articles/services-sur-jetons-monnaie-electronique-psd3-psr-allegent-double-agrement-sans,60742.html",
