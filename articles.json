@@ -2,6 +2,28 @@
   {
     "categorie": "Cybersécurité",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+    "titre": "Violation de données chez Google : vol de code source de modèles d'IA",
+    "analyse": "Le 29 décembre, Google a officialisé une faille de sécurité survenue les 24 et 25 décembre dans un environnement cloud de test, suite à la compromission d'identifiants collaborateurs. Cet incident a permis l'exfiltration illicite de codes sources relatifs à des modèles d'intelligence artificielle. Cette violation de la sécurité des données met en lumière les risques inhérents à l'externalisation et à l'hébergement cloud de actifs informationnels stratégiques.",
+    "impact": "Pour nos contrats SaaS, Cloud et TMA, il convient de durcir systématiquement les clauses relatives à la sécurité des accès, l'authentification multifacteur (MFA) et la notification des incidents de sécurité (article 33 RGPD et exigences NIS2). Lors des négociations fournisseurs, veillez à auditer les environnements de test et à renforcer les pénalités et garanties en cas de compromission de la propriété intellectuelle.",
+    "date": "2026-12-29",
+    "ajout": "2026-12-29T17:57:17+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "Next - Flux Complet",
+    "link": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+    "titre": "Piratage de Citrix Endpoint Management : impacts et obligations post-incident",
+    "analyse": "La société Citrix a subi une cyberattaque le 24 décembre, compromettant des données client via son service Citrix Endpoint Management (CEM). Bien que la faille ait été corrigée, cet incident soulève des obligations critiques de notification de violation de données et de coopération avec les clients, conformément aux exigences du RGPD et des réglementations sectorielles applicables aux prestataires de services cloud.",
+    "impact": "En tant que gestionnaire de contrats IT, vérifiez immédiatement l'utilisation de la solution CEM et exigez du fournisseur le rapport d'incident détaillé ainsi que les garanties de remédiation. Veillez à renforcer les clauses relatives aux délais stricts de notification des failles de sécurité, aux obligations de réinitialisation des clés d'authentification, et à l'indemnisation en cas de préjudice consécutif à une compromission de la chaîne de services.",
+    "date": "2026-12-29",
+    "ajout": "2026-12-29T17:57:51+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
     "titre": "Incident de sécurité chez Mistral AI : impact sur les services Vibe",
     "analyse": "La société Mistral AI a subi un piratage en novembre dernier, touchant spécifiquement ses sandboxes Vibe Code et Vibe Work. Un email de notification a été adressé le 24 décembre aux utilisateurs concernés, conformément aux obligations de notification des incidents de sécurité. Cet événement met en lumière les risques inhérents à l'utilisation d'environnements cloud et d'intelligence artificielle hébergés par des tiers.",
