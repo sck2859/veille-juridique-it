@@ -378,6 +378,17 @@
     "flux": "Cybersécurité"
   },
   {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+    "titre": "Vulnérabilités critiques du noyau Linux Debian : enjeux contractuels",
+    "analyse": "De multiples vulnérabilités affectant le noyau Linux de Debian ont été identifiées, exposant les systèmes aux risques d'élévation de privilèges, de violation de la confidentialité des données et de déni de service. Dans le cadre de la directive NIS 2 et des obligations réglementaires de cybersécurité pesant sur les opérateurs industriels cotés, ces failles nécessitent une gestion rigoureuse des correctifs. L'absence de remédiation rapide par les prestataires expose l'entreprise à des manquements graves en matière de sécurité des réseaux et des systèmes d'information.",
+    "impact": "Exigez dans vos contrats SaaS, Cloud et TMA des SLAs stricts de mise à jour et de patching en cas de vulnérabilité critique, avec des délais d'intervention courts (patch management). Vérifiez que les fournisseurs intègrent une obligation de notification des failles de sécurité et d'auditabilité, et engagez leur responsabilité en cas de dommage consécutif à une exploitation de ces failles par manque de diligence.",
+    "date": "2026-12-11",
+    "ajout": "2026-12-30T09:17:35+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
     "categorie": "Droit de l'IT & Numérique",
     "source": "Next - Flux Complet",
     "link": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
