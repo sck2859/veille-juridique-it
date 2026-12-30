@@ -2,6 +2,17 @@
   {
     "categorie": "Cybersécurité",
     "source": "Next - Flux Complet",
+    "link": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/",
+    "titre": "Cyberattaques : l'État suspend préventivement ses services numériques critiques",
+    "analyse": "Face à la recrudescence des cyberattaques et des fuites de données, le gouvernement français intensifie ses mesures correctives et préventives, allant jusqu'à l'interruption unilatérale de services numériques. Cette posture illustre la mise en oeuvre d'une doctrine de gestion de crise stricte en matière de sécurité des systèmes d'information, alignée sur les exigences croissantes de résilience opérationnelle renforcée par la directive NIS 2. Les gestionnaires de contrats doivent intégrer le risque de coupure d'infrastructure pour motif de sécurité publique ou de cybermenace avérée.",
+    "impact": "Dans vos contrats SaaS, Cloud et TMA, auditez les clauses de continuité d'activité et de force majeure pour y intégrer explicitement les mesures d'interruption préventive ordonnées par les autorités. Veillez à clarifier la répartition des responsabilités et des impacts financiers en cas de suspension d'accès liée à une faille de sécurité ou à un ordre étatique de déconnexion.",
+    "date": "2026-12-30",
+    "ajout": "2026-12-30T17:41:09+00:00",
+    "flux": "Droit de l'IT & Numérique"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "Next - Flux Complet",
     "link": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
     "titre": "Violation de données chez Google : vol de code source de modèles d'IA",
     "analyse": "Le 29 décembre, Google a officialisé une faille de sécurité survenue les 24 et 25 décembre dans un environnement cloud de test, suite à la compromission d'identifiants collaborateurs. Cet incident a permis l'exfiltration illicite de codes sources relatifs à des modèles d'intelligence artificielle. Cette violation de la sécurité des données met en lumière les risques inhérents à l'externalisation et à l'hébergement cloud de actifs informationnels stratégiques.",
@@ -386,6 +397,28 @@
     "impact": "Exigez dans vos contrats SaaS, Cloud et TMA des SLAs stricts de mise à jour et de patching en cas de vulnérabilité critique, avec des délais d'intervention courts (patch management). Vérifiez que les fournisseurs intègrent une obligation de notification des failles de sécurité et d'auditabilité, et engagez leur responsabilité en cas de dommage consécutif à une exploitation de ces failles par manque de diligence.",
     "date": "2026-12-11",
     "ajout": "2026-12-30T09:17:35+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+    "titre": "Vulnérabilités critiques dans le noyau Linux Debian LTS : impacts et vigilance contractuelle",
+    "analyse": "Le CERT-FR a signalé de multiples vulnérabilités dans le noyau Linux de Debian LTS, exposant les systèmes à des risques d'élévation de privilèges, d'atteinte à la confidentialité et de déni de service. Ces failles nécessitent une application rapide des correctifs de sécurité par les infogérants et fournisseurs de services cloud. Dans le contexte réglementaire actuel, notamment avec la directive NIS 2, la gestion rigoureuse des vulnérabilités open source est une obligation critique pour la sécurité de la chaîne d'approvisionnement numérique.",
+    "impact": "Vérifiez que vos contrats de TMA, Cloud et SaaS incluent des engagements stricts de patch management et des SLAs de remédiation en cas de faille critique. Exigez des fournisseurs qu'ils notifient rapidement toute faille sur les composants open source utilisés et prévoyez des audits de sécurité pour vous assurer de la mise à jour des environnements.",
+    "date": "2026-12-11",
+    "ajout": "2026-12-30T17:42:28+00:00",
+    "flux": "Cybersécurité"
+  },
+  {
+    "categorie": "Cybersécurité",
+    "source": "CERT-FR",
+    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+    "titre": "Vulnérabilités critiques dans Samba : risques pour les infrastructures IT",
+    "analyse": "Le CERT-FR a alerté le 11 décembre 2026 sur de multiples vulnérabilités affectant le logiciel Samba, permettant l'exécution de code arbitraire à distance, des dénis de service et des atteintes à la confidentialité des données. Ces failles exposent les environnements cloud et sur site gérant le partage de fichiers à des risques majeurs de compromission. Dans le contexte de la directive NIS2, ce type d'incident renforce les obligations de gestion des vulnérabilités et de notification pour les opérateurs de services essentiels et fournisseurs numériques.",
+    "impact": "Vérifiez immédiatement auprès de vos fournisseurs d'infrastructures Cloud et de TMA si leurs environnements utilisent Samba et exiger l'application des correctifs de sécurité dans les meilleurs délais. Dans vos contrats en cours ou à venir, veillez à renforcer les SLA de remédiation des failles critiques et l'obligation d'information sans délai en cas d'incident de cybersécurité.",
+    "date": "2026-12-11",
+    "ajout": "2026-12-30T17:42:35+00:00",
     "flux": "Cybersécurité"
   },
   {
